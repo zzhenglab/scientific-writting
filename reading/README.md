@@ -16,7 +16,7 @@ Underline the object of maximize. Sketch a different evaluation for crystal coun
 
 ## Crystallinity as an endpoint
 
-“Optimizing the Crystallinity”
+“exploration and exploitation of synthesis parameters”
 
 Locate the experimental readout after the description of the assistants. Describe what would count as a failed optimization. [ChatGPT Research Group for Optimizing the Crystallinity of MOFs and COFs, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/23GPTGroup.pdf)
 

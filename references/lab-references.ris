@@ -21,6 +21,9 @@ AU  - Aspuru-Guzik, Alán
 AU  - Zheng, Zhiling
 PY  - 2026
 T2  - Nature Reviews Methods Primers
+VL  - 6
+IS  - 1
+SP  - 81
 DO  - 10.1038/s43586-026-00534-y
 UR  - https://doi.org/10.1038/s43586-026-00534-y
 ER  - 
@@ -49,6 +52,9 @@ AU  - Wexler, Robert
 AU  - Zheng, Zhiling
 PY  - 2026
 T2  - Matter
+VL  - 9
+IS  - 5
+SP  - 102748
 DO  - 10.1016/j.matt.2026.102748
 UR  - https://doi.org/10.1016/j.matt.2026.102748
 ER  - 
@@ -63,6 +69,10 @@ AU  - Chayes, Jennifer T.
 AU  - Yaghi, Omar M.
 PY  - 2025
 T2  - Nature Reviews Materials
+VL  - 10
+IS  - 5
+SP  - 369
+EP  - 381
 DO  - 10.1038/s41578-025-00772-8
 UR  - https://doi.org/10.1038/s41578-025-00772-8
 ER  - 
@@ -74,6 +84,8 @@ AU  - Chen, Yixin
 AU  - Zheng, Zhiling
 PY  - 2026
 T2  - Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2
+SP  - 6935
+EP  - 6945
 DO  - 10.1145/3770855.3817812
 UR  - https://doi.org/10.1145/3770855.3817812
 ER  - 
