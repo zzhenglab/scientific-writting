@@ -1,16 +1,24 @@
 # Scientific figure gallery
 
-Choose a plate by the evidence in hand. Eight core plates contain 48 labeled panel examples. Additional worked figures connect quantities to named molecular graphs and deposited coordinates. The [submitted reference collection](submissions.md) preserves the original order, source and corresponding public artwork for every supplied image. The [source credits](../assets/CREDITS.md) identify published material. Use the exported SVG for editing and the 600 dpi PNG for placement.
+Choose a plate by the evidence in hand. Start with a [published figure](published-figures.md) for the chemical comparison or an [original laboratory design board](design-boards.md) for its palette, layout and structural detail. The executable plates below connect those decisions to measurements, molecular graphs and coordinates. The [submitted reference collection](submissions.md) preserves the original order, source and corresponding public artwork for every supplied image. The [source credits](../assets/CREDITS.md) identify published material. Use the exported SVG for editing and the 600 dpi PNG for placement.
 
 ## Reproduce a plate
 
-Use Python 3.11 or newer and install the packages listed in [requirements](../examples/requirements.txt). For the gallery plots run `python examples/gallery_plots.py`. For the inferential examples run `python examples/statistics_plate.py`. For the workflow and molecular plates run `python examples/diagrams.py`. For coordinate scenes run `python examples/structures.py --cache coordinates`. The last command fetches the source CIFs on its first run and reuses the local files thereafter. [Plotting style module](../examples/figure_style.py)
+Use Python 3.11 or newer and install the packages listed in [requirements](../examples/requirements.txt). For the gallery plots run `python examples/gallery_plots.py`. For the inferential examples run `python examples/statistics_plate.py`. For the workflow and small-molecule plates run `python examples/diagrams.py`. To draw the complete COF pore run `python examples/reticular_drawing.py`. For coordinate scenes run `python examples/structures.py --cache coordinates`. The last command fetches the source CIFs on its first run and reuses the local files thereafter. [Plotting style module](../examples/figure_style.py)
 
 ## Plotting and atom colors
 
-![Four plotting palettes and a separate element color key](../assets/gallery/palettes.png)
+![Seven laboratory palettes and an independent element key for three-dimensional structures](../assets/gallery/palettes.png)
 
 Scheme 1 is the default. Reserve strong indigo and teal for foreground traces, with pale fills for secondary structure. Use shape for MOF/COF comparisons. For the GasoPhore demonstration use indigo for NO, mauve for CO and teal for H₂S. A gradient carrying a measured value needs its normalization and colorbar. A schematic wash carries no quantitative scale. [Editable palette card](../assets/gallery/palettes.svg) and [source](../examples/palettes.py).
+
+### The same chemistry in seven palettes
+
+![Empirical loading distributions, paired-density map, structure-selection workflow, organic precursor and zinc coordination environment in Scheme 1](../assets/gallery/palette-example-1.png)
+
+**Figure.** Color assignments across quantitative data and chemical illustrations. (a) Empirical loading distributions for 1,581 prepared structures at 298 K and 0.30 bar. (b) Counts for the same paired NO and CO calculations in bins of 0.05 mmol per gram. (c) The selection that connects a periodic CIF to its coordination shell. (d) The free triformylphloroglucinol precursor with its ring highlighted. (e) Four oxygen neighbors coordinate zinc in IRMOF-1. Zinc is slate blue, oxygen pink and carbon gray. Hydrogen atoms are omitted from the coordination view.
+
+Only the graphical encoding varies across these seven editions. Select an editable plate by palette: [Scheme 1](../assets/gallery/palette-example-1.svg) / [Scheme 2](../assets/gallery/palette-example-2.svg) / [Scheme 3](../assets/gallery/palette-example-3.svg) / [Scheme 4](../assets/gallery/palette-example-4.svg) / [Scheme 5](../assets/gallery/palette-example-5.svg) / [Scheme 6](../assets/gallery/palette-example-6.svg) / [Scheme 7](../assets/gallery/palette-example-7.svg). In a new figure, select a dark outline separately from the light interior of each group. Preserve the atom key across related structures. Run `python examples/palette_applications.py --scheme 4 --cache coordinates` to apply a chosen scheme. [Plotting source](../examples/palette_applications.py), [palette definitions](../examples/palettes.json) and [input loadings](../examples/paired-loadings.csv).
 
 ## Population comparisons
 
@@ -119,9 +127,17 @@ Coordinates come from the pinned RASPA2 prepared CIFs and deposited horse myoglo
 
 ## Molecular graphs and building blocks
 
-![Molecular graphs and building blocks, six labeled examples](../assets/gallery/molecular-graphs.png)
+![Verified Tp and Pa precursors, a complete COFdraw TpPa pore and the linked ketoenamine junction](../assets/gallery/molecular-graphs.png)
 
-RDKit parses each typed molecular graph, computes a two-dimensional layout and exports vector bond paths. Chemical colors in the molecular diagrams follow RDKit's element scheme. These graphs identify chemical entities, residue motifs or modifications; they are not crystallographic coordinates. [Editable plate](../assets/gallery/molecular-graphs.svg) and [reproduction source](../examples/diagrams.py).
+**Figure.** Building-unit connectivity in a TpPa-1 pore. (a) Triformylphloroglucinol and p-phenylenediamine supply the tritopic and ditopic units. (b) A representative pore drawn from the COFdraw graph retains six connections to the surrounding framework. (c) The enlarged junction preserves the carbonyl-bearing Tp residue and the enamine nitrogen bonded to the Pa ring. Mauve and blue fills track the two building units through the transformation.
+
+The reference graph distinguishes free aldehyde and amine precursors from the ketoenamine groups in the product. Use the dark bonds to trace a closed pore and the wavy bonds to find its drawing boundary. Each ring fill is a separate vector object. The same graph provides the local junction. Use an independently sourced CIF for a claim about layer spacing or guest positions. [Editable plate](../assets/gallery/molecular-graphs.svg), [MOL graph](../examples/tppa-pore.mol), [rendering source](../examples/reticular_drawing.py), [COFdraw implementation](https://github.com/zzhenglab/COFdraw/tree/fd0f658538d86988e2214d3b99b2710ed2c9c969), [TpPa-1 chemistry](https://doi.org/10.1021/ja308278w) and [preparative conditions, Supporting Information p. 2](https://doi.org/10.1021/acscatal.3c03857).
+
+### Matched small-molecule structures
+
+![Six chemically identified pairs with dark bonds, subdued ring fills and explicit functional groups](../assets/gallery/species-pairs.png)
+
+These six comparisons use typed molecular graphs. Follow the formal charge, connectivity, stereochemistry and state of incorporation before using a fragment beneath a distribution or beside a reaction step. [Editable species pairs](../assets/gallery/species-pairs.svg) and [source graphs](../examples/diagrams.py).
 
 | Panel and example | Data and independent unit | Encoding and reproduction decision |
 | --- | --- | --- |

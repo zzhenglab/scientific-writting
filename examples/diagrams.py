@@ -44,11 +44,8 @@ def molecular_graph(ax,smiles,box):
     if mol is None:raise ValueError(smiles)
     rdDepictor.Compute2DCoords(mol)
     x,y,w,h=box
-    drawer=rdMolDraw2D.MolDraw2DSVG(330,160)
-    drawer.drawOptions().clearBackground=False
-    drawer.DrawMolecule(mol)
-    drawer.FinishDrawing()
-    svg=drawer.GetDrawingText()
+    from reticular_drawing import colored_graph, six_rings, PA_COLOR
+    svg=colored_graph(mol, (330,160), lambda molecule: [(ring,PA_COLOR) for ring in six_rings(molecule)], existing_coords=True)
     with pymupdf.open(stream=svg.encode("utf8"),filetype="svg") as doc:
         pix=doc[0].get_pixmap(matrix=pymupdf.Matrix(3,3),alpha=True)
         with Image.open(BytesIO(pix.tobytes("png"))) as raster:
@@ -111,7 +108,7 @@ def fragments():
             artist.set_gid(key)
             vectors.append((ax,key,xml,box))
         label(ax,2.4,.54,s1);label(ax,7.55,.54,s2)
-    save_with_molecular_graphs(f,HERE.parent/"assets/gallery/molecular-graphs",vectors)
+    save_with_molecular_graphs(f,HERE.parent/"assets/gallery/species-pairs",vectors)
 
 
 def save_with_molecular_graphs(f,stem,vectors):
@@ -137,4 +134,5 @@ def save_with_molecular_graphs(f,stem,vectors):
 
 
 if __name__=="__main__":
-    set_style();process();fragments()
+    from reticular_drawing import render
+    set_style();process();fragments();render()

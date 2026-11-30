@@ -5,6 +5,8 @@ canvas, Arial text, editable SVG elements, and a 600-dpi PNG counterpart.
 """
 from pathlib import Path
 import re
+import json
+from cycler import cycler
 import xml.etree.ElementTree as ET
 
 import matplotlib
@@ -26,11 +28,15 @@ PANEL_SIZE = 12
 INK = "#283038"
 FRAME = "#4D535B"
 GRID = "#E8E9EC"
-COLORS = {
-    "gold": "#F5DDB5", "peach": "#F5CCBC", "pink": "#F5B5BF",
-    "mauve": "#CEA2B5", "lavender": "#9A9AB9", "periwinkle": "#728AB9",
-    "indigo": "#56669E", "teal": "#50B9AE",
-}
+SCHEMES = json.loads((Path(__file__).with_name("palettes.json")).read_text(encoding="utf8"))
+
+
+def palette(number=1):
+    """Return the published colors for one laboratory scheme, in the supplied order."""
+    return tuple(SCHEMES[str(number)]["colors"])
+
+
+COLORS = dict(zip(("gold", "peach", "pink", "mauve", "lavender", "periwinkle", "indigo", "teal"), palette()))
 DOMAIN_COLORS = {"General": COLORS["gold"], "Materials": COLORS["teal"],
                  "Chemistry": COLORS["peach"], "Biology": COLORS["lavender"]}
 GAS_COLORS = {"NO": COLORS["indigo"], "CO": COLORS["mauve"], "H2S": COLORS["teal"]}
@@ -42,7 +48,7 @@ POLICY_COLORS = {"agent": COLORS["indigo"], "ranking": COLORS["mauve"],
                  "diversity": COLORS["teal"], "random": "#6B7078"}
 
 
-def set_style():
+def set_style(scheme=1):
     """Fail rather than silently substituting a different publication font."""
     fonts = {}
     for weight in ("normal", "bold"):
@@ -52,6 +58,7 @@ def set_style():
             raise RuntimeError("Arial must be installed before publication export")
         fonts[weight] = str(p)
     plt.rcParams.update({
+        "axes.prop_cycle": cycler(color=palette(scheme)),
         "font.family": "Arial", "font.sans-serif": ["Arial"], "font.size": FONT_SIZE,
         "axes.labelsize": FONT_SIZE, "axes.titlesize": FONT_SIZE,
         "xtick.labelsize": FONT_SIZE, "ytick.labelsize": FONT_SIZE,

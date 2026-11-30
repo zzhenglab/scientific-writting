@@ -4,7 +4,7 @@ Twenty submissions appear in their original order. Submissions 10 and 11 repeat 
 
 ## 1. Palette and plot board
 
-Laboratory preference supplied with this collection. Four schemes cover 25 swatches. The original board pairs them with line, heatmap, violin, protein, embedding, density, bar, regression, box, stacked-proportion and MOF views. [Palette values and drawing code](../examples/palettes.py)
+The original laboratory board shows four schemes with 25 swatches. The current drawing specification covers seven palettes. The original board pairs them with line, heatmap, violin, protein, embedding, density, bar, regression, box, stacked-proportion and MOF views. [Palette values and drawing code](../examples/palettes.py)
 
 **Read the original.** Read a scheme across its four plots. A pale mark can fill a violin whose outline must stay legible against white. In the ordered heatmap the darkest cell belongs to the high end of the numerical scale. Keep those two uses of lightness distinct.
 
@@ -217,3 +217,7 @@ The sources for submissions 18–20 are the original journal plates. Zheng and c
 ## Zheng Icon Library
 
 The lab’s editable Illustrator library has three artboards. Artboard 1 contains individual glassware, automation and structure motifs. Artboard 2 contains assembled apparatus and complete laboratory scenes. Artboard 3 contains group branding. In the private local index, open an artboard preview and locate the matching vector in the native Illustrator file. An apparatus schematic must preserve actual connections, positions and scale where those properties enter the scientific interpretation. Identify the owner and applicable terms for any element selected for external distribution.
+
+## New public design references
+
+The subsequent submission adds [sixteen original PNG design boards](design-boards.md). These are available directly in the repository, including the transparent asset. The [published figure index](published-figures.md) locates primary artwork and rights separately from design references.

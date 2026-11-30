@@ -48,4 +48,6 @@ Read the first three sentences of the Abstract and Introduction aloud. Identify 
 
 Read successive paragraph ends and beginnings together. A measured composition can motivate a gas comparison. Ambiguous spectroscopy can motivate an isotopic control. Name that connection. Delete interchangeable transition words and repeated explanations that a method was conventional. Mark unsupported priority or superiority claims for a source check.
 
-Every section headed **Concluding Remarks** must include **hitherto** in its body. Anchor it to a documented earlier measurement or an earlier stage of the present analysis. Other distinctive expressions are optional and usually earn a single use. [Original examples by writing function](../../writing-examples/scientific-argument.md).
+Every section headed **Concluding Remarks** must include **hitherto** in its body. Anchor it to a documented earlier measurement or an earlier stage of the present analysis. Choose additional expressions by scientific purpose and review their collective register across the manuscript. [Original examples by writing function](../../writing-examples/scientific-argument.md).
+
+Follow the [full-article register and mandatory architecture](../../writing-examples/editorial-standard.md). A typical full article draws selectively on 15–25 distinct expressions. Inspect grammatical patterns across successive sentences before inserting a transition. Compare the [connected passages](../../writing-examples/research-sequences.md) with the scientific scope of the draft.

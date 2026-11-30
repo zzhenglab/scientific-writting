@@ -14,7 +14,7 @@ Start by identifying the requested deliverable, the strongest supported chemical
 | Raw data, plots or coordinates | Match the evidence to a plot or structural representation. Open the specific gallery example. | [Gallery](figure-examples/README.md), [plotting](skills/plot-figures/SKILL.md), [schematics](skills/draw-schematics/SKILL.md), [structures](skills/render-structures/SKILL.md) |
 | Word, SI or bibliography | Compare each caption with the compiled panel order, then test citation fields in Word. | [Captions](skills/caption-and-cite/SKILL.md), [Zotero](skills/manage-references/SKILL.md), [SI layout](templates/supporting-information.md), [verification](skills/verify-manuscript/SKILL.md) |
 
-In the Introduction, establish the chemical problem before its investigation. Open the second paragraph with **Herein** and use parallel (i), (ii) and (iii) where the contributions merit enumeration. Build Results paragraphs around a chemical observation and the comparison it motivates. End with **Concluding Remarks**. Place detailed methods and secondary evidence in the SI.
+In the Introduction, establish the chemical problem before its investigation. Begin the second paragraph with **Herein, we** and include the parallel contributions (i), (ii) and (iii) in that paragraph. Build Results paragraphs around a chemical observation and the comparison it motivates. End with **Concluding Remarks**. Place detailed methods and secondary evidence in the SI.
 
 Use 6.5-inch publication figures, Arial at 8 pt, independent bold lowercase panel letters at 12 pt, editable SVG and 600 dpi PNG. Keep the assay, structural model or sampled population identifiable. A source crop, a conditional calculation and a new measurement each have a different evidential role. Verify the exported figures and the document in which they appear.
 
@@ -25,3 +25,10 @@ Start with the chemical relationship the evidence makes accessible. In the Abstr
 Before delivery, read the last sentence of each Results paragraph with the first sentence of the next. Identify which observation drives the next question. Locate the strongest competing explanation and its discriminating measurement. Trace that reasoning through the exported figure and the compiled article. [Worked scientific arguments](writing-examples/scientific-argument.md) and [final verification](skills/verify-manuscript/SKILL.md).
 
 For visual analysis, open the [original figure source](figure-examples/submissions.md) and inspect its use of outline, fill, depth and scientific color. For Word, start with the [editable templates](templates/supporting-information.md). In the article, references to main or supporting figures and tables and the entire parenthetical **(Supporting Information, Section S1)** use **#294FA4**. Figure, table and section references in the SI use black.
+
+## Open the evidence and deliver the result
+
+1. Identify whether the input is a new article, a data update to author-polished text or a figure-only revision. Read the [mandatory article architecture and editorial register](writing-examples/editorial-standard.md).
+2. Find a comparable example with `python examples/resource_catalog.py "COF pore" --kind published --limit 3`. Inspect the artwork and its credit. Use the separate [design-board collection](figure-examples/design-boards.md) for fill, edge, depth and layout. Open the scientific skill returned by the search.
+3. Rebuild from the author’s tables, graphs, CIFs or PDBs. Match sample identity, physical conditions and the independent unit. Record a missing input beside the precise panel or claim it affects.
+4. Inspect the exported SVG, 600 dpi PNG and the actual Word or PDF placement. Return the files and a short account of changed claims, reproduced values and unresolved measurements. The [worked article](templates/worked-report.md) and [source table](examples/paired-loadings.csv) exercise this route offline.

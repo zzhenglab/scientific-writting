@@ -183,3 +183,5 @@ Each row is an original teaching example. Its conditions and outcomes illustrate
 | The results were promising. | A change in storage capacity can now be followed through release, partition and reporter response using separately measured quantities. | Close the scientific chain. |
 
 The [scientific argument collection](scientific-argument.md) pairs 39 sentence revisions and four paragraph revisions with primary passages for close reading.
+
+For a complete sequence, open the [two-paragraph Introductions, connected Results and Concluding Remarks](research-sequences.md). The [article standard](editorial-standard.md) defines the formal requirements and the separate scientific and stylistic checks.

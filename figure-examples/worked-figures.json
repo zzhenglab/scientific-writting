@@ -1,0 +1,134 @@
+[
+  {
+    "id": "paired-loadings",
+    "title": "Paired CO and NO loadings across prepared frameworks",
+    "kind": "worked",
+    "image": "examples/paired-loadings.png",
+    "lesson": "Plot one point per MOF or COF preparation and retain its paired gas difference.",
+    "inputs": "Material ID and matched NO and CO loading at 298 K, 0.30 bar.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/plot.py",
+    "source": "examples/paired-loadings.csv"
+  },
+  {
+    "id": "effect-thresholds",
+    "title": "When the sign of a CO or NO loading contrast changes with effect size",
+    "kind": "worked",
+    "image": "examples/effect-thresholds.png",
+    "lesson": "Count preparations on either side of explicit absolute difference thresholds. Distinguish a simulation contrast from a precision-qualified preference.",
+    "inputs": "Paired NO and CO loadings for each prepared framework.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/worked_report.py",
+    "source": "templates/worked-report.md"
+  },
+  {
+    "id": "population-methods",
+    "title": "Population scatter, marginal histograms and paired distributions",
+    "kind": "worked",
+    "image": "assets/gallery/population-methods.png",
+    "lesson": "Compare a dense joint distribution with its marginals and the signed within-preparation differences.",
+    "inputs": "Paired gas inventories, identical units and a declared independent unit.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/gallery_plots.py",
+    "source": "examples/paired-loadings.csv"
+  },
+  {
+    "id": "reticular-connectivity",
+    "title": "From Tp and Pa building blocks to a complete COF pore",
+    "kind": "worked",
+    "image": "assets/gallery/molecular-graphs.png",
+    "lesson": "Carry each monomer's pale ring fill into the repeating pore. Check the actual ketoenamine linkage in its enlarged chemical environment.",
+    "inputs": "Verified precursor graphs, COFdraw connectivity and source-supported conditions.",
+    "skill": "skills/render-structures/SKILL.md",
+    "procedure": "examples/reticular_drawing.py",
+    "source": "examples/tppa-pore.mol"
+  },
+  {
+    "id": "site-environments",
+    "title": "A periodic coordination shell and two deposited heme pockets",
+    "kind": "worked",
+    "image": "assets/gallery/coordination-environments.png",
+    "lesson": "Keep atom colors and radii constant as surrounding structure fades and named ligands come into view.",
+    "inputs": "Experimental 8HBH and 5UCU entries, prepared Co-DOBDC CIF and selection rules.",
+    "skill": "skills/render-structures/SKILL.md",
+    "procedure": "examples/coordination_environments.py",
+    "source": "examples/structures.py"
+  },
+  {
+    "id": "coordinate-views",
+    "title": "MOF polyhedra, stacked COF layers and a local heme environment",
+    "kind": "worked",
+    "image": "assets/gallery/coordinate-views.png",
+    "lesson": "Change the camera and representation to isolate coordination, a pore opening, stacked layers or a protein pocket.",
+    "inputs": "IRMOF-1, Cu-BTC, COF-1 CIFs and the 1DWR experimental entry.",
+    "skill": "skills/render-structures/SKILL.md",
+    "procedure": "examples/structures.py",
+    "source": "examples/heme.pml"
+  },
+  {
+    "id": "molecular-comparisons",
+    "title": "Matched molecular descriptors and anti and gauche conformers",
+    "kind": "worked",
+    "image": "assets/gallery/molecular-comparisons.png",
+    "lesson": "Place a representative structural graph under each descriptor distribution. Show conformer geometry with matched cameras.",
+    "inputs": "Matched graphs and MMFF-minimized molecular coordinates.",
+    "skill": "skills/render-structures/SKILL.md",
+    "procedure": "examples/molecular_comparisons.py",
+    "source": "examples/diagrams.py"
+  },
+  {
+    "id": "measurement-methods",
+    "title": "Isotherms, PXRD, spectroscopy and breakthrough",
+    "kind": "worked",
+    "image": "assets/gallery/measurement-methods.png",
+    "lesson": "Distinguish measured humidity-dependent capacities from analytical teaching traces.",
+    "inputs": "Source-linked capacities or explicit illustrative profiles and axes.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/gallery_plots.py",
+    "source": "figure-examples/README.md"
+  },
+  {
+    "id": "chemical-methods",
+    "title": "Matched site perturbations and kinetic identifiability",
+    "kind": "worked",
+    "image": "assets/gallery/chemical-methods.png",
+    "lesson": "Pair signed interventions with their controls and distinguish spatial weights from actual structures.",
+    "inputs": "Paired observations or defined analytical and synthetic scenarios.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/gallery_plots.py",
+    "source": "figure-examples/README.md"
+  },
+  {
+    "id": "evaluation-methods",
+    "title": "Acquisition histories, baselines, Pareto metrics and calibration",
+    "kind": "worked",
+    "image": "assets/gallery/evaluation-methods.png",
+    "lesson": "Read the objective alongside query cost. Track the independently evaluated objective on shared scales.",
+    "inputs": "Teaching campaign histories, matched budgets and independently defined metrics.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/gallery_plots.py",
+    "source": "figure-examples/README.md"
+  },
+  {
+    "id": "scientific-schematics",
+    "title": "Scientific workflows and experimental decisions",
+    "kind": "worked",
+    "image": "assets/gallery/scientific-schematics.png",
+    "lesson": "Label the material state or observation moving through an arrow and locate the feedback operation.",
+    "inputs": "Chemical identities, instruments, actor and independently returned evidence.",
+    "skill": "skills/draw-schematics/SKILL.md",
+    "procedure": "examples/diagrams.py",
+    "source": "figure-examples/README.md"
+  },
+  {
+    "id": "palette-applications",
+    "title": "Seven laboratory palettes across identical scientific displays",
+    "kind": "worked",
+    "image": "assets/gallery/palette-example-1.png",
+    "lesson": "Apply a palette to a quantitative distribution, heatmap, workflow, precursor ring and crystal polyhedron.",
+    "inputs": "Released gas loadings and the IRMOF-1 zinc environment.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/palette_applications.py",
+    "source": "examples/palettes.json"
+  }
+]

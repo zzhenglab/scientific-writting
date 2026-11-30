@@ -3,7 +3,7 @@ name: manage-references
 description: Verify the literature behind a scientific claim and preserve editable Zotero citations when revising Word, RIS or a numbered bibliography.
 ---
 
-# Verify and cite a source
+# Verify a source and cite it with Zotero
 
 Locate the exact measurement, population or method at the journal, proceeding or preprint. Record which sentence it supports. Compare title, authors in order, DOI, publication status, year, journal, volume and pages or article number. Updatable reviews are useful for context. Cite the original measurement for its numerical value.
 

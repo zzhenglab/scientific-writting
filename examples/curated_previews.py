@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 ART=ROOT/"assets"
 GALLERY=ART/"gallery"
 # Gallery-specific crops use panel grid coordinates in the final publication PNGs.
-SIZES={"scientific-schematics":(2,3),"molecular-graphs":(2,3),
+SIZES={"scientific-schematics":(2,3),"species-pairs":(2,3),
        "population-methods":(3,2),"measurement-methods":(3,2),"evaluation-methods":(3,2),
        "chemical-methods":(3,2),"statistical-methods":(3,2),"coordinate-views":(3,2)}
 
@@ -51,23 +51,21 @@ def catalytic_comparison():
 def main():
     catalytic_comparison()
     mapping={
-        4:[("molecular-graphs","c"),("molecular-graphs","d")],
-        5:[("molecular-graphs","a")],6:[("scientific-schematics","c")],
-        7:[("molecular-graphs","b")],8:[("measurement-methods","a")],
-        9:[("measurement-methods","d"),("molecular-graphs","c")],
+        4:[("species-pairs","c"),("species-pairs","d")],
+        5:[("species-pairs","a")],6:[("scientific-schematics","c")],
+        7:[("species-pairs","b")],8:[("measurement-methods","a")],
+        9:[("measurement-methods","d"),("species-pairs","c")],
         10:[("measurement-methods","c"),("coordinate-views","c"),("coordinate-views","d")],
-        12:[("molecular-graphs","e"),("evaluation-methods","f")],
+        12:[("species-pairs","e"),("evaluation-methods","f")],
         13:[("measurement-methods","b"),("evaluation-methods","c")],
         15:[("scientific-schematics","a"),("scientific-schematics","e")],
         16:[("scientific-schematics","d")]}
     for number,items in mapping.items():
         card=strip([tile(*item) for item in items],width=360 if len(items)==1 else 760,height=255)
         card.save(GALLERY/f"companion-{number:02}.png",optimize=True)
-    upper=strip([tile("population-methods","a"),tile("coordinate-views","d"),Image.open(ART/"guest-sites.png")],1000,190)
-    lower=strip([Image.open(ART/"heme-sites.png"),tile("scientific-schematics","a")],1000,175)
-    preview=Image.new("RGB",(1000,365),"white")
-    preview.paste(upper,(0,0));preview.paste(lower,(0,190))
-    preview.save(GALLERY/"collection-preview.png",optimize=True)
+    # The homepage preview uses complete plates, preserving their chemical context.
+    images = [Image.open(GALLERY/"molecular-graphs.png"), Image.open(GALLERY/"coordination-environments.png")]
+    strip(images, width=1200, height=400).save(GALLERY/"collection-preview.png",optimize=True)
 
 
 if __name__=="__main__":main()

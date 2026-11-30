@@ -1,36 +1,34 @@
 # Scientific writing and visualization for chemistry
 
-![Scientific writing collection, a node and a molecular trace](assets/gallery/banner.svg)
+Give an agent the [master skill](SKILL.md), your latest manuscript, and the data or coordinates behind its figures. This handbook covers research articles, Supporting Information, chemical illustrations and quantitative figures. [Browse the handbook](https://zzhenglab.github.io/scientific-writting/).
 
-Give a research agent this repository, a manuscript or dataset, and the available plotting scripts and structural files. The [master skill](SKILL.md) selects the guidance for the task. The collection covers experimental chemistry, reticular materials, computational screening and research with scientific agents.
-
-![Joint loading distributions and molecular, framework, protein and workflow examples from the collection](assets/gallery/collection-preview.png)
-
-Browse the [submitted figures](figure-examples/submissions.md) or choose an example from the [plotting and rendering gallery](figure-examples/README.md).
-
-> Read and apply the scientific writing and visualization skills at https://github.com/zzhenglab/scientific-writting. Use my manuscript, data, figures and structures to prepare a polished scientific article. Preserve my wording where the evidence permits, check each quantitative claim and inspect the exported figures in the compiled document.
-
-| To produce | Ask the agent to |
+| A supplied COF design reference | A published research workflow |
 | --- | --- |
-| A first manuscript | Identify the chemical finding supported by the records, design the figure sequence and draft the article and SI. |
-| A revision | Edit my latest saved article, preserve author wording and Zotero fields, and update the affected claims and captions. |
-| Figures only | Rebuild the indicated panels from the data and coordinates. Return editable artwork, publication-size PNGs and captions. |
+| [![Building units carried through a COF transformation](assets/inspiration/cof999-route.png)](figure-examples/design-boards.md) | [![Published workflow relating a research model to crystallization experiments](assets/published/crystallinity-2.png)](figure-examples/published-figures.md) |
 
+The left image comes from the laboratory design collection. The right is Figure 2 of Zheng and colleagues, *ACS Central Science* (2023), reproduced under CC BY 4.0. [Original figure and article](https://doi.org/10.1021/acscentsci.3c01087).
 
-## Examples to use
+## Give the agent a task
 
-| Find a model for | Open |
-| --- | --- |
-| A sentence, paragraph opening or hypothesis revision | [Before-and-after sentences](writing-examples/README.md) and [vocabulary by function](writing-examples/vocabulary.md) |
-| An abstract, two-paragraph Introduction or Concluding Remarks | [Worked manuscript sections](writing-examples/paragraphs.md) and [published page-level readings](reading/README.md) |
-| An isotherm, structure, spectrum, experiment or research workflow | [Illustrated gallery and reproducible examples](figure-examples/README.md) and [submitted reference plates](figure-examples/submissions.md) |
-| Plot export, structural rendering or document delivery | [Graphical standards](skills/plot-figures/SKILL.md), [coordinate-based rendering](skills/render-structures/SKILL.md) and [final proof](skills/verify-manuscript/SKILL.md) |
-| A figure caption, SI table or a claim needing a reference | [Caption examples](writing-examples/captions.md), [SI template](templates/supporting-information.md) and [Zotero-ready references](references/README.md) |
+> Read the master skill. Preserve the author's edited prose. Trace each changed claim to the underlying result. Open a supplied design reference and a published figure suited to the chemistry, then rebuild the requested panels from my files. Inspect the editable artwork at publication width and in the compiled manuscript. Return the edited document, figures, sources, and any unresolved scientific discrepancy.
 
-**Before** “The uptake improved.” **After** “At matched pressure and temperature, the functionalized framework retained more water per gram of activated solid.”
+| Material in hand | Read first | Deliverable |
+| --- | --- | --- |
+| Observations and a draft | [Writing](skills/write-manuscript/SKILL.md), [connected paragraph examples](writing-examples/research-sequences.md), [vocabulary](writing-examples/vocabulary.md) | An evidence-led Abstract, two-paragraph Introduction, Results and Concluding Remarks |
+| A personally edited article | [Revision](skills/revise-paper/SKILL.md), [language editing](skills/edit-language/SKILL.md), [verification](skills/verify-manuscript/SKILL.md) | A minimal revision with live citations and documented changes to claims |
+| Measurements or simulations | [Quantitative plates](figure-examples/README.md), [plotting skill](skills/plot-figures/SKILL.md), [seven palettes](examples/palettes.json) | An editable SVG, 600 dpi PNG and concise caption |
+| Graphs, CIFs, PDBs or instrument records | [Structures](skills/render-structures/SKILL.md), [schematics](skills/draw-schematics/SKILL.md), [TpPa pore drawing](assets/gallery/molecular-graphs.svg) | Identifiable molecules, crystals, local environments or a research workflow |
+| Word article, SI and references | [Captions](skills/caption-and-cite/SKILL.md), [Zotero](skills/manage-references/SKILL.md), [Word templates](templates/supporting-information.md) | Linked citations, section contents, callouts and publication proofs |
 
-**Before** “We then tested the mechanism.” **After** “The residual intensity at low angle prompted us to compare stacking models against the same diffraction pattern.”
+## Find a reference
 
-The [image credits](assets/CREDITS.md) identify original artwork and reuse terms. The source plates carry their published colors and lettering. New figures use the laboratory standard.
+Browse [16 original design boards](figure-examples/design-boards.md), [published figures with page-level credits](figure-examples/published-figures.md), [earlier supplied references](figure-examples/submissions.md), [35 published writing examples](reading/README.md), or [before-and-after sentences](writing-examples/README.md). Each visual entry identifies its scientific purpose, required inputs and relevant code. Search the collection offline from the repository root.
 
-Open the [39 scientific sentence revisions and four paragraph revisions](writing-examples/scientific-argument.md), the [35 additional revisions tied to 35 papers](reading/README.md), the [original figure index](figure-examples/submissions.md), or the [downloadable ACS manuscript and SI templates](templates/supporting-information.md).
+```sh
+python examples/resource_catalog.py "COF pore cross-section" --kind published --limit 3
+python examples/resource_catalog.py "paired CO NO loading" --kind worked --limit 2
+python examples/resource_catalog.py "reactivity" --kind design --json
+python examples/check_manuscript.py templates/worked-report.md --full-article
+```
+
+For a complete practice run, use `python examples/worked_report.py --pdf` to rebuild both plots, Word article and PDF from the [worked report](templates/worked-report.md) and its [paired adsorption data](examples/paired-loadings.csv). The [credits](assets/CREDITS.md) give reuse terms for the artwork.

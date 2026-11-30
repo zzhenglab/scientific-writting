@@ -110,3 +110,5 @@ Choose a phrase for its function and the evidence it requires. A distinctive exp
 | one can consider | One can consider a second measurement at the point where the predicted dissolved concentrations diverge. |
 
 Use **hitherto** once in the prose of **Concluding Remarks**. Identify what the earlier observation or analysis could establish. The other distinctive expressions in this collection remain selective choices.
+
+Across a conventional full article consider approximately 15–25 distinct expressions from this collection. Keep an expression when it names a real evidential or grammatical relationship. Ordinarily use it once, occasionally twice. Review consecutive paragraph openings and use one or two idioms at most. The [article standard](editorial-standard.md) distinguishes mandatory architecture from these preferences.

@@ -1,0 +1,90 @@
+{
+  "1": {
+    "name": "Soft pastel",
+    "colors": [
+      "#F5DDB5",
+      "#F5CCBC",
+      "#F5B5BF",
+      "#CEA2B5",
+      "#9A9AB9",
+      "#728AB9",
+      "#56669E",
+      "#50B9AE"
+    ],
+    "use": "Default for a mixed materials manuscript"
+  },
+  "2": {
+    "name": "Bright warm",
+    "colors": [
+      "#F9DB64",
+      "#EFC8B9",
+      "#ED867C",
+      "#DD808A",
+      "#794E83"
+    ],
+    "use": "Ordered comparisons and compact categorical plots"
+  },
+  "3": {
+    "name": "Blue, gold and rose",
+    "colors": [
+      "#80AFBF",
+      "#608595",
+      "#DFC286",
+      "#C07A92",
+      "#E2C3C9"
+    ],
+    "use": "Regression, paired groups and phase fractions"
+  },
+  "4": {
+    "name": "Orange, teal and gray",
+    "colors": [
+      "#E0977B",
+      "#D17E5E",
+      "#C0D7D6",
+      "#9EC7C5",
+      "#EFEEF1",
+      "#D9D9D9",
+      "#BBBABA"
+    ],
+    "use": "Contrasting materials with neutral reference states"
+  },
+  "5": {
+    "name": "Scientific AI and experimental automation",
+    "colors": [
+      "#DCE4F2",
+      "#90AAD3",
+      "#5C80B8",
+      "#F4C9C3",
+      "#B4D9D6",
+      "#D8DDE3",
+      "#566180"
+    ],
+    "use": "Instruments, acquisitions and feedback"
+  },
+  "6": {
+    "name": "Molecular reactivity and chemical selectivity",
+    "colors": [
+      "#FCE7AA",
+      "#93B5D5",
+      "#F3B0A1",
+      "#A5C9C7",
+      "#687DB4",
+      "#D98A99",
+      "#858585"
+    ],
+    "use": "Site-resolved predictions and matched reaction comparisons"
+  },
+  "7": {
+    "name": "Reticular chemistry and chemical transformations",
+    "colors": [
+      "#E9C6E5",
+      "#CADDF3",
+      "#83C9DE",
+      "#79BDA7",
+      "#F7E6A2",
+      "#B9B9BE",
+      "#414141"
+    ],
+    "use": "Precursor identity, incorporated linkages and local interventions"
+  }
+}

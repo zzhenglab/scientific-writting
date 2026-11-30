@@ -3,6 +3,7 @@ import argparse
 from collections import defaultdict
 from pathlib import Path
 import re
+import sys
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
@@ -22,7 +23,7 @@ DISTINCTIVE=["herein","hitherto","by virtue of","in light of","with respect to",
 WORD=re.compile(r"\b[\w]+(?:[’'−-][\w]+)*\b")
 CITATION=re.compile(r"\[[\d, –-]+\]|\[.+?\]\(.+?\)|\b(?:Fig\.?|Figure|Table|Scheme)\s+S?\d|10\.\d{4,9}/|\b(?:19|20)\d{2}[a-z]?\b")
 NUMBER=re.compile(r"\d(?:\.\d+)?\s*(?:%|mmol|mol\b|ppm|bar\b|kPa|Å|mg\b|K\b|frameworks?\b|candidates?\b)")
-CAPTION=re.compile(r"^(?:Figure|Fig\.|Table|Scheme)\s+S?\d+[.\s]",re.I)
+CAPTION=re.compile(r"^(?:Figure|Fig\.|Table|Scheme)\s+S?\d+[.:]\s+",re.I)
 HEADINGS={"abstract","introduction","results","discussion","results and discussion","methods",
           "concluding remarks","conclusion","conclusions","references","bibliography","acknowledgments",
           "acknowledgements","acknowledgment","associated content","supporting information","data availability",
@@ -119,10 +120,123 @@ def inspect(path):
     return notes
 
 
-if __name__=="__main__":
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument("manuscript",type=Path)
-    p.add_argument("--strict",action="store_true");args=p.parse_args()
-    findings=inspect(args.manuscript)
-    for loc,note in findings:print(f"{loc}: {note}")
+def article_sections(path):
+    """Collect prose by section while leaving captions, bibliography and linked file lists alone."""
+    sections = {}
+    active = None
+    for loc, raw, role, _ in paragraphs(path):
+        title = heading_text(raw)
+        if role == "heading" or title in HEADINGS:
+            if title in {"references", "bibliography"}:
+                break
+            active = title
+            sections[active] = {"loc": loc, "body": []}
+            continue
+        line = raw.replace("**", "").strip()
+        if not active or not line or role.startswith(("caption", "quotation", "quote")):
+            continue
+        if CAPTION.match(line) or line.startswith(("“", '"', "$$")):
+            continue
+        clean = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", line)
+        clean = re.sub(r"`[^`]*`|“[^”]*”|\"[^\"]*\"", "", clean)
+        sections[active]["body"].append((loc, clean))
+    return sections
+
+
+def full_article_notes(sections):
+    notes = []
+    for name in ("abstract", "introduction", "concluding remarks"):
+        if name not in sections:
+            notes.append((1, f"full article requires the {name.title()} heading"))
+    abstract = sections.get("abstract")
+    if abstract:
+        if not abstract["body"]:
+            notes.append((abstract["loc"], "the Abstract contains no prose"))
+        if len(abstract["body"]) > 1:
+            notes.append((abstract["loc"], "write the Abstract as one continuous paragraph"))
+        if any(re.search(r"\bherein\b", t, re.I) for _, t in abstract["body"]):
+            notes.append((abstract["loc"], "reserve Herein for the second Introduction paragraph"))
+    intro = sections.get("introduction")
+    if intro:
+        body = intro["body"]
+        if len(body) != 2:
+            notes.append((intro["loc"], "use two developed paragraphs in the Introduction"))
+        if len(body) >= 2:
+            loc, second = body[1]
+            if not re.match(r"^Herein,\s+we\b", second):
+                notes.append((loc, "begin the second Introduction paragraph with Herein, we"))
+            if re.findall(r"\((i{1,3}|iv)\)", second) != ["i", "ii", "iii"]:
+                notes.append((loc, "place the ordered (i), (ii) and (iii) in the second Introduction paragraph"))
+    closing = sections.get("concluding remarks")
+    if closing and closing["body"]:
+        loc, opening = closing["body"][0]
+        if re.match(r"^Conceptually\b", opening, re.I):
+            notes.append((loc, "open Concluding Remarks with the chemical finding"))
+        uses = sum(len(re.findall(r"\bhitherto\b", t, re.I)) for _, t in closing["body"])
+        if uses > 1:
+            notes.append((loc, "normally use hitherto once in Concluding Remarks"))
+    return notes
+
+
+def register_summary(sections):
+    library = Path(__file__).resolve().parents[1] / "writing-examples/vocabulary.md"
+    expressions = [line.split("|")[1].strip() for line in library.read_text(encoding="utf8").splitlines()
+                   if line.startswith("|") and not line.startswith(("| Expression", "| ---"))]
+    names = list(sections)
+    first = next((i for i, name in enumerate(names) if name in ("abstract", "introduction")), 0)
+    last = names.index("concluding remarks")+1 if "concluding remarks" in sections else len(names)
+    prose = " ".join(p for name in names[first:last] for _, p in sections[name]["body"])
+    found = {}
+    for phrase in expressions:
+        pattern = re.escape(phrase).replace("…", r"[\w -]{1,65}")
+        hits = re.findall(r"\b" + pattern + r"\b", prose, re.I)
+        if hits:
+            found[phrase] = len(hits)
+    return found
+
+
+def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf8")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("manuscript", type=Path)
+    parser.add_argument("--strict", action="store_true")
+    parser.add_argument("--full-article", action="store_true",
+                        help="Apply full-article section and enumeration requirements")
+    parser.add_argument("--continuity", action="store_true", help="Print adjacent Results paragraph boundaries")
+    args = parser.parse_args()
+    findings = inspect(args.manuscript)
+    sections = article_sections(args.manuscript)
+    if args.full_article:
+        findings.extend(full_article_notes(sections))
+        abstract = sections.get("abstract", {}).get("body", [])
+        words = sum(len(WORD.findall(t)) for _, t in abstract)
+        print(f"Abstract length: {words} words (usual target 150–200, subject to journal).")
+        found = register_summary(sections)
+        print(f"Vocabulary: {len(found)} distinct expressions (flexible full-article target 15–25).")
+        print(", ".join(f"{word} ({n})" for word, n in found.items()))
+    if args.continuity:
+        seen_intro, previous = False, None
+        for name, section in sections.items():
+            if name == "introduction":
+                seen_intro = True
+                continue
+            if name in ("concluding remarks", "references") or name.startswith("acknowledg"):
+                break
+            if not seen_intro:
+                continue
+            for loc, paragraph in section["body"]:
+                units = sentences(paragraph)
+                if previous and units:
+                    print(f"Prose {previous[0]} → {loc}: {previous[1]} | {units[0]}")
+                if units:
+                    previous = (loc, units[-1])
+    for loc, note in findings:
+        print(f"{loc}: {note}")
     print(f"{len(findings)} editorial leads")
-    if args.strict and findings:raise SystemExit(1)
+    if args.strict and findings:
+        raise SystemExit(1)
+
+
+if __name__ == "__main__":
+    main()

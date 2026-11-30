@@ -21,3 +21,9 @@ In the worked report, “Herein” introduces three comparisons that reappear in
 4. Locate **hitherto** inside the prose of every **Concluding Remarks** section. Identify its earlier comparator. Check its meaning even when the automatic presence test passes.
 5. Inspect Word and the exported PDF. In the article, verify **#294FA4** for main and supporting figure/table callouts and the full **(Supporting Information, Section S1)** phrase. In the SI, verify black callouts, S-prefixed page numbers, dot leaders on the first-page contents, new-page sections and a bold identifier followed by regular caption text. Check Associated Content, the available files, the actual deposit links and live Zotero fields. [Editable templates](../../templates/supporting-information.md).
 6. Read the original reference plate alongside the final publication-size export. Confirm what a washed edge, an uncertainty band, an element color or a highlighted site encodes. Use the [source-plate index](../../figure-examples/submissions.md).
+
+## Full-article delivery
+
+Run `python examples/check_manuscript.py article.docx --full-article --continuity`. Review the expected Herein paragraph, the ordered enumeration and the closing use of hitherto. The report also summarizes vocabulary use and paragraph boundaries. Match the scientific claims against the evidence first, then apply the [separate stylistic proof](../../writing-examples/editorial-standard.md).
+
+For a figure, compare the complete exported molecular graph with its source. Confirm preserved chemical bond order and stereo labels, uncropped COF continuation bonds, independent panel letters and the physical export width. Compare the final Word page or PDF at 100% with the submitted design and the [published reference](../../figure-examples/published-figures.md).

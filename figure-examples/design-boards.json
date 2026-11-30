@@ -1,0 +1,176 @@
+[
+  {
+    "id": "color-library",
+    "title": "Choosing line, edge and fill colors",
+    "kind": "design",
+    "image": "assets/inspiration/color-library.png",
+    "lesson": "Juxtaposes swatches with six applications to traces, heatmaps and structural views. Study the contrast between a dark mark, its pale fill and white space.",
+    "inputs": "A categorical or ordered variable and a color assignment for every series. Use the seven registered laboratory schemes in palettes.json for production.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/palettes.py"
+  },
+  {
+    "id": "mof808-capture",
+    "title": "A metal node and competing capture products",
+    "kind": "design",
+    "image": "assets/inspiration/mof808-capture.png",
+    "lesson": "A pale rear framework reveals the occupied cavity. The adjacent equations use atom identity and the humid or dry condition to carry the chemistry across panels.",
+    "inputs": "A prepared structure and independently assigned product species under each condition. Check protonation, charge and atom balance.",
+    "skill": "skills/render-structures/SKILL.md",
+    "procedure": "examples/structures.py",
+    "related_article": "https://doi.org/10.1021/jacs.1c13368"
+  },
+  {
+    "id": "cluster-geometry",
+    "title": "From molecule to coordination cluster",
+    "kind": "design",
+    "image": "assets/inspiration/cluster-geometry.png",
+    "lesson": "Shaded spheres keep the oxygen positions recognizable while the camera scale changes from a free molecule to a metal–oxo cluster.",
+    "inputs": "Atomic coordinates, an identified coordination shell and a consistent radius convention across equivalent atoms.",
+    "skill": "skills/render-structures/SKILL.md",
+    "procedure": "examples/coordination_environments.py",
+    "related_article": "https://doi.org/10.1142/S2529732525300034"
+  },
+  {
+    "id": "pore-isotherm",
+    "title": "A pore cross-section beside its adsorption isotherm",
+    "kind": "design",
+    "image": "assets/inspiration/pore-isotherm.png",
+    "lesson": "A cavity sphere orients the pore view. Open and filled markers distinguish the two branches at the same pressure.",
+    "inputs": "The deposited framework model, probe definition, activation history and paired uptake branches with units.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/structures.py",
+    "related_article": "https://doi.org/10.1142/S2529732525300034"
+  },
+  {
+    "id": "cof-building-units",
+    "title": "Following building units through framework formation",
+    "kind": "design",
+    "image": "assets/inspiration/cof-building-units.png",
+    "lesson": "A mauve node and blue edge persist through the reaction arrow into a complete pore. The orthogonal side view supplies the stacking direction.",
+    "inputs": "Free precursors, incorporated residue graphs and a structural model for any spacing or aperture. Recheck every quantity on this board.",
+    "skill": "skills/render-structures/SKILL.md",
+    "procedure": "examples/reticular_drawing.py",
+    "related_article": "https://doi.org/10.1038/s41586-024-08080-x"
+  },
+  {
+    "id": "reactivity-performance",
+    "title": "Reactive sites beside acquisition and classification results",
+    "kind": "design",
+    "image": "assets/inspiration/reactivity-performance.png",
+    "lesson": "Each product is aligned with its site marks and response plot. Hue groups a family while intensity distinguishes related bonds and measurements.",
+    "inputs": "Atom-mapped products, independent yields, query histories and the actual held-out score matrix.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/gallery_plots.py",
+    "related_article": "https://doi.org/10.1002/anie.202418074"
+  },
+  {
+    "id": "cof-modification",
+    "title": "Postsynthetic conversion and the chemical pore",
+    "kind": "design",
+    "image": "assets/inspiration/cof-modification.png",
+    "lesson": "The same two precursor colors carry from feed to incorporated pore. A reaction-site inset directs attention to the pendant group.",
+    "inputs": "An atom-mapped transformation, a reported reagent and an experimental linkage assignment. The triazine heading conflicts with the published olefin-linked COF-999.",
+    "skill": "skills/render-structures/SKILL.md",
+    "procedure": "examples/reticular_drawing.py",
+    "related_article": "https://doi.org/10.1038/s41586-024-08080-x"
+  },
+  {
+    "id": "local-environment",
+    "title": "A local environment beside its periodic context",
+    "kind": "design",
+    "image": "assets/inspiration/local-environment.png",
+    "lesson": "A translucent surface and a darker local site connect the skeletal transformation to three-dimensional chemistry.",
+    "inputs": "Use the exact CIF, atom labels and guest coordinates to recalculate distances. The two distances printed on this board are design placeholders.",
+    "skill": "skills/render-structures/SKILL.md",
+    "procedure": "examples/coordination_environments.py",
+    "related_article": "https://doi.org/10.1038/s41586-024-08080-x"
+  },
+  {
+    "id": "agent-feedback",
+    "title": "Research feedback and its physical implementation",
+    "kind": "design",
+    "image": "assets/inspiration/agent-feedback.png",
+    "lesson": "A return arrow identifies the consequence of a failed action. The apparatus and a grouped score plot identify two distinct evidence channels.",
+    "inputs": "An execution record, operator or agent identities, repeated evaluations and an apparatus photograph or drawing with known provenance.",
+    "skill": "skills/draw-schematics/SKILL.md",
+    "procedure": "examples/diagrams.py",
+    "related_article": "https://doi.org/10.1002/anie.202418074"
+  },
+  {
+    "id": "acquisition-products",
+    "title": "Matched acquisition histories and product identity",
+    "kind": "design",
+    "image": "assets/inspiration/acquisition-products.png",
+    "lesson": "Muted method-colored washes organize aligned step plots. Product structures underneath link the campaign to its chemical endpoint.",
+    "inputs": "Register the starting condition, query budget and independent trial unit. Derive scores and uncertainty from individual trials.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/gallery_plots.py",
+    "related_article": "https://doi.org/10.1002/anie.202418074"
+  },
+  {
+    "id": "transparent-texture",
+    "title": "Transparent dot-field asset",
+    "kind": "design",
+    "image": "assets/inspiration/transparent-texture.png",
+    "preview": "assets/inspiration/dot-field-preview.png",
+    "lesson": "The supplied alpha channel carries a white dot field. The preview uses a dark underlay so its pattern is visible. Reserve it for a nonquantitative background.",
+    "inputs": "An identified background layer and sufficient contrast. A scientific plot or density map requires measured values and a scale.",
+    "skill": "skills/draw-schematics/SKILL.md",
+    "procedure": "examples/figure_style.py"
+  },
+  {
+    "id": "apparatus-extraction",
+    "title": "An exploded reactor, evidence extraction and evaluation",
+    "kind": "design",
+    "image": "assets/inspiration/apparatus-extraction.png",
+    "lesson": "Thin parallel leaders connect the exploded apparatus to its parts. A separate flow follows source documents to classifications and measured performance.",
+    "inputs": "A component drawing or photograph, electrode identities, extraction labels and an independently defined evaluation set.",
+    "skill": "skills/draw-schematics/SKILL.md",
+    "procedure": "examples/diagrams.py",
+    "related_article": "https://doi.org/10.1002/anie.202418074"
+  },
+  {
+    "id": "site-transformation",
+    "title": "A site transformation beside a search trajectory",
+    "kind": "design",
+    "image": "assets/inspiration/site-transformation.png",
+    "lesson": "A shared orientation and selective halos make the changed bond legible. A charged surface and an acquisition plot use different color semantics.",
+    "inputs": "Verified molecular graphs and conditions, calculated surface values with units and measured query outcomes. Treat the proposed material and scores here as illustrative.",
+    "skill": "skills/render-structures/SKILL.md",
+    "procedure": "examples/reticular_drawing.py"
+  },
+  {
+    "id": "breakthrough-comparison",
+    "title": "Breakthrough, linked functional groups and cycling",
+    "kind": "design",
+    "image": "assets/inspiration/breakthrough-comparison.png",
+    "lesson": "A matched time axis relates an integrated area to a capacity. The molecular inset identifies which pore modification each trace belongs to.",
+    "inputs": "Outlet and inlet traces, flow, mass, humidity, normalization and cycles. Read the published measurement for actual capacities.",
+    "skill": "skills/plot-figures/SKILL.md",
+    "procedure": "examples/curated_previews.py",
+    "related_article": "https://doi.org/10.1021/jacs.3c14125"
+  },
+  {
+    "id": "agent-instrument",
+    "title": "Model feedback, matched tasks and a liquid handler",
+    "kind": "design",
+    "image": "assets/inspiration/agent-instrument.png",
+    "lesson": "The same task order connects the task definitions to performance. The instrument view supplies physical context for the final action.",
+    "inputs": "Task-level repeats, a source-identified instrument and an action record connecting a model output to its execution.",
+    "skill": "skills/draw-schematics/SKILL.md",
+    "procedure": "examples/diagrams.py",
+    "related_article": "https://doi.org/10.1002/anie.202418074"
+  },
+  {
+    "id": "cof999-route",
+    "title": "A full synthetic route around a representative pore",
+    "kind": "design",
+    "image": "assets/inspiration/cof999-route.png",
+    "lesson": "Dark bonds and two ring fills preserve the origins of the network. Selected pendant groups retain a separate accent through successive transformations.",
+    "inputs": "Source-resolved precursor and residue identities, reaction conditions, attachment points and the verified pore drawing. Obtain quantitative outcomes from the primary study.",
+    "skill": "skills/render-structures/SKILL.md",
+    "procedure": "examples/reticular_drawing.py",
+    "related_article": "https://doi.org/10.1038/s41586-024-08080-x"
+  }
+]

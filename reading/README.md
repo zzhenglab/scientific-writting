@@ -310,7 +310,7 @@ Connects an acquisition objective to a separately measured endpoint. [Opening, P
 
 ### Algorithmic iterative reticular synthesis of zeolitic imidazolate framework crystals
 
-Rong et al., *Nature Synthesis* **2025**, 5, 409-419. Discovery benchmark, Fig. 3. [Publication](https://doi.org/10.1038/s44160-025-00939-9) and [PDF page 5](https://yaghi.berkeley.edu/pdfPublications/25AIRES.pdf#page=5).
+Rong et al., *Nature Synthesis* **2026**, 5, 409-419 (published online in 2025). Discovery benchmark, Fig. 3. [Publication](https://doi.org/10.1038/s44160-025-00939-9) and [PDF page 5](https://yaghi.berkeley.edu/pdfPublications/25AIRES.pdf#page=5).
 
 A discovery count requires a definition of distinct products and a common experiment budget. Keep these conditions in the argument when comparing an iterative policy with random selection.
 
