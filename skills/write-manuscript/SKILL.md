@@ -9,11 +9,11 @@ Start by writing the observation, its closest alternative explanation and the me
 
 ## Abstract
 
-Open with the chemical opportunity, identify the obstacle and name the contribution. Spend the central sentences on the strongest quantitative comparison and the experiment that changed the interpretation. End with the scientific consequence. Move implementation counts, schedules and intermediate rankings into the SI. Give the denominator for a success rate and distinguish materials, preparations, trajectories and independent experiments.
+Aim for 150–200 words unless the journal specifies another limit. Reserve Herein for the Introduction. Select one to three results when numbers advance the argument. In an agent paper identify the scientific capability early. Open with the chemical opportunity, identify the obstacle and name the contribution. Spend the central sentences on the strongest quantitative comparison and the experiment that changed the interpretation. End with the scientific consequence. Move implementation counts, schedules and intermediate rankings into the SI. Give the denominator for a success rate and distinguish materials, preparations, trajectories and independent experiments.
 
 ## Introduction in two paragraphs
 
-The first paragraph moves from biochemical function to confinement and the unresolved chemical measurement. The second begins **Herein, we** and uses **(i), (ii), and (iii)** for three parallel contributions. Use the same grammatical construction for all three. The following original teaching passage illustrates the structure.
+The first paragraph moves from the chemical concept through its consequence to an unresolved measurement or design problem. For a gasotransmitter study this can lead from biochemical function through confinement to availability. The second begins **Herein, we** and uses **(i), (ii), and (iii)** for three parallel contributions. Use the same grammatical construction for all three. The following original teaching passage illustrates the structure.
 
 > Nitric oxide can activate soluble guanylate cyclase once the molecule reaches the enzyme in solution. A porous crystal can store nitric oxide, yet its gas uptake gives little information about the concentration that reaches the enzyme after the crystal encounters water. Connecting these measurements requires identification of the solid phase during release and a time course for dissolved nitric oxide.
 >
@@ -21,7 +21,7 @@ The first paragraph moves from biochemical function to confinement and the unres
 
 ## Results and Discussion
 
-Begin with **At the outset of this study, we** followed by the first consequential design choice. Name the observation that made the next experiment necessary. Use **With … in hand, …** when the preceding result supplies an input. Use **One can consider …** for a physically motivated interpretation or proposed measurement. The actor matters when an investigator registered a test, an agent chose a measurement or a numerical method selected a candidate.
+An opening may begin with **At the outset of this study, we** followed by the first consequential design choice. Name the observation that made the next experiment necessary. Use **With … in hand, …** when the preceding result supplies an input. Use **One can consider …** for a physically motivated interpretation or proposed measurement. The actor matters when an investigator registered a test, an agent chose a measurement or a numerical method selected a candidate.
 
 > At the outset of this study, we paired loadings from the same crystal preparation at two pressures. The median increase in hydrogen sulfide loading was 0.97 mmol/g across the qualified MOF pairs and 2.20 mmol/g across the qualified COF pairs. With the paired inventories in hand, we could examine which part of the class difference persisted among frameworks with comparable pore geometry.
 
@@ -29,6 +29,8 @@ Begin with **At the outset of this study, we** followed by the first consequenti
 
 ## Headings and Concluding Remarks
 
-Use sentence case for descriptive subsections, such as *Pore geometry and gas uptake*. Keep chemical symbols, material names and acronyms in their conventional case. Use **Concluding Remarks** as the closing section heading. Return to the opening chemical problem, name the evidence that resolved part of it and identify the next discriminating measurement. An experimentally testable final sentence is more informative than a prediction of broad impact.
+Use sentence case for descriptive subsections, such as *Pore geometry and gas uptake*. Keep chemical symbols, material names and acronyms in their conventional case. Use **Concluding Remarks** as the closing section heading. Avoid starting the closing section with Conceptually. Return to the opening chemical problem, name the evidence that resolved part of it and identify the next discriminating measurement. An experimentally testable final sentence is more informative than a prediction of broad impact.
 
 When revising an author-edited Word document, use the latest saved edition as the baseline. Replace the smallest passage affected by a new result. Verify surrounding paragraphs, figures, bibliography fields and author order. Treat a preferred main-text length of roughly 4,000 words as a drafting target when the author and journal permit it.
+
+Use the [section library](../../writing-examples/paragraphs.md) for experimental, computational and agent examples. Before Concluding Remarks, one or two sentences can name the boundary of the finding and the experiment that resolves it.

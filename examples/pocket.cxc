@@ -1,0 +1,18 @@
+# ChimeraX scene for horse myoglobin, PDB 1DWR, chain A.
+open 1dwr
+hide atoms
+cartoon protein
+color protein #D5D8DC
+transparency 65 target c
+show /A:93 atoms
+show /A:HEM atoms
+show /A:CMO atoms
+style /A:93 ball
+style /A:HEM ball
+style /A:CMO ball
+color /A:93,154,155@C* #B5B8BE target a
+color /A:93,154,155@N* #76A68A target a
+color /A:93,154,155@O* #D994A7 target a
+color /A:HEM@FE #CA854D target a
+set bgColor white
+view /A:HEM

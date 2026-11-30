@@ -1,4 +1,4 @@
-"""Publication style for student figures.
+"""Publication style for scientific writing and visualization figures.
 
 Use physical inches and point sizes. Every export has an untrimmed 6.5-inch
 canvas, Arial text, editable SVG elements, and a 600-dpi PNG counterpart.

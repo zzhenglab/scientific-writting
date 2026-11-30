@@ -1,35 +1,34 @@
-# Scientific writing and figures for materials chemistry
+# Scientific writing and visualization for chemistry
 
-Use this collection to revise an existing chemistry manuscript, its supporting information and its figures in one agent session. Give the agent the latest author-edited document, figure sources and measurements. The [revision skill](skills/revise-paper/SKILL.md) routes each edit to the appropriate specialist and defines the final checks.
+![Scientific writing collection, a node and a molecular trace](assets/gallery/banner.svg)
 
-## One prompt
+Give a research agent this repository, a manuscript or dataset, and the available plotting scripts and structural files. The [master skill](SKILL.md) selects the guidance for the task. The collection covers experimental chemistry, reticular materials, computational screening and research with scientific agents.
 
-> Use the scientific-writting revision skill on the attached manuscript and figures. Preserve my wording wherever the science permits. Improve the figures from the supplied data and coordinates, align each caption with the exported panels, and verify the final Word or PDF at publication width. Return the edited files and identify any claim you could not verify.
+![Joint loading distributions and molecular, framework, protein and workflow examples from the collection](assets/gallery/collection-preview.png)
 
-For a graphics-only request, specify the figure numbers and supply the plotting scripts, data and available CIF or PDB files. The agent can open [the revision instructions directly](skills/revise-paper/SKILL.md) from a local checkout.
+Browse the [submitted figures](figure-examples/submissions.md) or choose an example from the [plotting and rendering gallery](figure-examples/README.md).
 
-![Three population comparisons using the same visual encoding](assets/population.png)
+> Read and apply the scientific writing and visualization skills at https://github.com/zzhenglab/scientific-writting. Use my manuscript, data, figures and structures to prepare a polished scientific article. Preserve my wording where the evidence permits, check each quantitative claim and inspect the exported figures in the compiled document.
 
-| Revision task | Worked skill |
+| To produce | Ask the agent to |
 | --- | --- |
-| Turn a chemical problem into an abstract, two-paragraph introduction and Concluding Remarks | [Manuscript structure and original example paragraphs](skills/write-manuscript/SKILL.md) |
-| Choose verbs, revise transitions and edit a paragraph without losing the author’s voice | [Scientific language and line editing](skills/edit-language/SKILL.md) |
-| Select the right comparison, draw a workflow and export publication-size artwork | [Scientific plotting and schematics](skills/plot-figures/SKILL.md) |
-| Explain coordination, pore geometry, linker chemistry and a heme environment | [Structural illustration workshop](skills/render-structures/SKILL.md) |
-| Write a one-sentence caption title, label individual panels and preserve editable citations | [Captions, SI and Zotero](skills/caption-and-cite/SKILL.md) |
+| A first manuscript | Identify the chemical finding supported by the records, design the figure sequence and draft the article and SI. |
+| A revision | Edit my latest saved article, preserve author wording and Zotero fields, and update the affected claims and captions. |
+| Figures only | Rebuild the indicated panels from the data and coordinates. Return editable artwork, publication-size PNGs and captions. |
 
-## Visual studio
 
-![Paired space-filling and bond representations of COF pores](assets/pore-wall.png)
+## Examples to use
 
-The [structure workshop](skills/render-structures/SKILL.md) juxtaposes coordination units and linkers, occupied volume and bond connectivity, individual guest positions and spatial density, and protein ribbons and their local ligands. The [plotting workshop](skills/plot-figures/SKILL.md) follows a scientific decision through a schematic, physical diffraction evidence and repeated acquisition trajectories. [Published illustration credits](assets/CREDITS.md)
+| Find a model for | Open |
+| --- | --- |
+| A sentence, paragraph opening or hypothesis revision | [Before-and-after sentences](writing-examples/README.md) and [vocabulary by function](writing-examples/vocabulary.md) |
+| An abstract, two-paragraph Introduction or Concluding Remarks | [Worked manuscript sections](writing-examples/paragraphs.md) and [published page-level readings](reading/README.md) |
+| An isotherm, structure, spectrum, experiment or research workflow | [Illustrated gallery and reproducible examples](figure-examples/README.md) and [submitted reference plates](figure-examples/submissions.md) |
+| Plot export, structural rendering or document delivery | [Graphical standards](skills/plot-figures/SKILL.md), [coordinate-based rendering](skills/render-structures/SKILL.md) and [final proof](skills/verify-manuscript/SKILL.md) |
+| A figure caption, SI table or a claim needing a reference | [Caption examples](writing-examples/captions.md), [SI template](templates/supporting-information.md) and [Zotero-ready references](references/README.md) |
 
-## Read a paper with a pencil
+**Before** “The uptake improved.” **After** “At matched pressure and temperature, the functionalized framework retained more water per gram of activated solid.”
 
-The [reading workshop](reading/README.md) pairs **21 Yaghi-group publications** with brief attributed excerpts, links to the original passages and a specific editing exercise. Study how authors connect a material, a measurement and an inference. Write your own account from the evidence in your study. The [reference shelf](references/README.md) includes five additional articles on scientific agents, synthesis and reticular chemistry.
+**Before** “We then tested the mechanism.” **After** “The residual intensity at low angle prompted us to compare stacking models against the same diffraction pattern.”
 
-## Practice on released data
-
-Run the [two-panel plotting example](examples/plot.py) with Python, Matplotlib, NumPy, Pillow and Arial. It uses 1,581 chemically admitted framework preparations with paired NO and CO measurements at 298 K and 0.30 bar. Panel a shows the joint loading distribution. Panel b preserves pairing and displays the within-framework difference. Inspect the [editable SVG](examples/paired-loadings.svg), [600 dpi PNG](examples/paired-loadings.png) or [print PDF](examples/paired-loadings.pdf).
-
-[Illustration sources and reuse terms](assets/CREDITS.md) · [GasoPhore source data](https://github.com/zzhenglab/GasoPhore/tree/v1.1.0/data)
+The [image credits](assets/CREDITS.md) identify original artwork and reuse terms. The source plates carry their published colors and lettering. New figures use the laboratory standard.

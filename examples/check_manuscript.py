@@ -1,0 +1,111 @@
+"""Find editorial issues in manuscript prose. Each finding needs an author's or editor's judgment."""
+import argparse
+from collections import defaultdict
+from pathlib import Path
+import re
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile
+
+W="{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+PROHIBITED={
+    "stock contrast":r"\b(?:neither\b[^.!?]{0,150}\bnor|not only\b[^.!?]{0,220}\bbut also|not\b[^.!?;]{1,95},?\s+but\b|rather than|rather,)",
+    "routine Although opener":r"(?:^|[.!?]\s+)Although\b",
+    "house vocabulary":r"\b(?:leverage|delve|notably|excels|seamlessly|pivotal|imperative|sharpen|preliminary)\b",
+    "rhetorical punctuation":r"[?—]",
+    "colon before an enumeration":r":\s*\(i\)",
+    "rhetorical colon":r"\b(?:clear|emerge|follows|one question remains|message is)\s*:",
+}
+DISTINCTIVE=["herein","hitherto","by virtue of","in light of","with respect to","in this regard",
+             "to this end","it is instructive to","conceptually","nevertheless","in lieu of","post hoc",
+             "the extent to which","it is envisioned that","it is plausible that","one can consider"]
+WORD=re.compile(r"\b[\w]+(?:[’'−-][\w]+)*\b")
+CITATION=re.compile(r"\[[\d, –-]+\]|\[.+?\]\(.+?\)|\b(?:Fig\.?|Figure|Table|Scheme)\s+S?\d|10\.\d{4,9}/|\b(?:19|20)\d{2}[a-z]?\b")
+NUMBER=re.compile(r"\d(?:\.\d+)?\s*(?:%|mmol|mol\b|ppm|bar\b|kPa|Å|mg\b|K\b|frameworks?\b|candidates?\b)")
+CAPTION=re.compile(r"^(?:Figure|Fig\.|Table|Scheme)\s+S?\d+[.\s]",re.I)
+HEADINGS={"abstract","introduction","results","discussion","results and discussion","methods",
+          "concluding remarks","conclusion","conclusions","references","bibliography","acknowledgments",
+          "acknowledgements","associated content","supporting information","data availability"}
+
+
+def paragraphs(path):
+    if path.suffix.lower()==".docx":
+        with ZipFile(path) as z:
+            root=ET.fromstring(z.read("word/document.xml"))
+        for i,p in enumerate(root.findall("./"+W+"body/"+W+"p"),1):
+            style=p.find("./"+W+"pPr/"+W+"pStyle")
+            name=style.get(W+"val","").lower() if style is not None else ""
+            text="".join(n.text or "" for n in p.iter(W+"t")).strip()
+            code=" ".join(n.text or "" for n in p.iter(W+"instrText"))
+            code+=" "+" ".join(n.get(W+"instr","") for n in p.iter(W+"fldSimple"))
+            heading=name.startswith(("heading","title","subtitle")) or text.lower() in HEADINGS
+            yield i,text,"heading" if heading else name,("ZOTERO_ITEM" in code)
+    else:
+        fence=False;body=[];start=0
+        for i,line in enumerate(path.read_text(encoding="utf-8-sig").splitlines()+[""],1):
+            stripped=line.strip()
+            if stripped.startswith(("```","~~~")):
+                fence=not fence
+                continue
+            if fence:continue
+            special=stripped.startswith(("#",">","|","!","$$","- ","* "))
+            if not stripped or special:
+                if body:yield start," ".join(body),"",False
+                body=[]
+                if stripped.startswith("#"):yield i,stripped.lstrip("# "),"heading",False
+            elif not stripped.startswith("[^"):
+                if not body:start=i
+                body.append(stripped)
+
+
+def sentences(text):
+    # Protect common chemical/reporting abbreviations, initials, integer decimals and DOI metadata.
+    masked=re.sub(r"\b(?:e\.g\.|i\.e\.|et al\.|Fig\.|Figs\.|Eq\.|Ref\.|Dr\.|vs\.|a\.u\.)",
+                  lambda m:m[0].replace(".","∯"),text,flags=re.I)
+    masked=re.sub(r"(?<=\d)\.(?=\d)|(?<=\b[A-Z])\.(?=\s*[A-Z])","∯",masked)
+    return [s.replace("∯",".") for s in re.split(r"(?<=[.!?])\s+",masked) if s.strip()]
+
+
+def inspect(path):
+    notes=[];seen=defaultdict(list);prev=None
+    for loc,raw,role,field in paragraphs(path):
+        if not raw:continue
+        if role=="heading" or raw.lower() in HEADINGS:
+            if raw.lower() in {"references","bibliography"}:break
+            if raw.lower() in {"conclusion","conclusions"}:notes.append((loc,"use the lab heading Concluding Remarks"))
+            prev=None
+            continue
+        plain=raw.replace("**","").strip()
+        if role.startswith(("caption","quotation","quote","reference","bibliography")) or CAPTION.match(plain):continue
+        if plain.startswith(("“","\"")) and plain.endswith(("”",'\"')):continue
+        if plain.startswith("$") or re.match(r"^\(?[A-Z][a-z]?\d*(?:\([^)]+\))?\s*=",plain):continue
+        text=re.sub(r"`[^`]*`|“[^”]+”|\"[^\"]+\"","quoted",plain)
+        text=re.sub(r"\[([^\]]+)\]\([^)]+\)",r"\1",text)
+        units=sentences(text)
+        for sentence in units:
+            for desc,pat in PROHIBITED.items():
+                if re.search(pat,sentence,re.I):notes.append((loc,desc))
+            length=len(WORD.findall(sentence))
+            if 0<length<7:notes.append((loc,f"short sentence ({length} words)"))
+            if prev is not None and prev<10 and length<10 and sentence.endswith("."):
+                notes.append((loc,"adjacent prose sentences under ten words"))
+            prev=length if sentence.endswith(".") else None
+            for expr in DISTINCTIVE:
+                seen[expr].extend([loc]*len(re.findall(r"\b"+expr+r"\b",sentence,re.I)))
+        if "(i)" in text and ("(ii)" not in text or (("(iii)" in text) and text.index("(ii)")>text.index("(iii)"))):
+            notes.append((loc,"inspect enumeration order and grammatical parallelism"))
+        if NUMBER.search(text) and not(field or CITATION.search(raw)):
+            notes.append((loc,"trace quantitative claim to data, a figure, or a primary citation"))
+        if re.search(r"\b(?:previous studies|has been reported|published measurements|the literature)\b",text,re.I) and not(field or CITATION.search(raw)):
+            notes.append((loc,"verify the literature claim and its citation"))
+    for phrase,locations in seen.items():
+        if len(locations)>1:notes.append((locations[-1],f"review repeated '{phrase}' ({len(locations)} occurrences)"))
+    return notes
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("manuscript",type=Path)
+    p.add_argument("--strict",action="store_true");args=p.parse_args()
+    findings=inspect(args.manuscript)
+    for loc,note in findings:print(f"{loc}: {note}")
+    print(f"{len(findings)} editorial leads")
+    if args.strict and findings:raise SystemExit(1)

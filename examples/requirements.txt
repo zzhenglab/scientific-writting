@@ -1,0 +1,11 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.8
+pillow>=10
+requests>=2.31
+gemmi>=0.6
+biopython>=1.81
+rdkit>=2023.9
+PyMuPDF>=1.24
+mistune>=3,<4
+python-docx>=1.1

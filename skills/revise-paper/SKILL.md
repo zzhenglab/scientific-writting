@@ -1,6 +1,6 @@
 ---
 name: revise-paper
-description: Polish a chemistry manuscript or redesign its scientific graphics from supplied measurements, figure sources and verified structures. Coordinate the five specialist guides and check the exported article and SI.
+description: Polish a chemistry manuscript or redesign its scientific graphics from supplied measurements, figure sources and verified structures. Coordinate the writing and graphics specialists and check the exported article and SI.
 ---
 
 # Revise the paper and its figures
@@ -39,4 +39,4 @@ For each affected figure, record the chemical comparison in one sentence. Identi
 
 ## Using published examples
 
-Select a passage or figure that addresses the same rhetorical task. Follow its sequence of decisions using the current study's materials, data and original wording. The [reading collection](../../reading/README.md) provides short attributed excerpts, paper links and exercises. The [illustration credits](../../assets/CREDITS.md) identify the source and reuse terms for gallery crops.
+Select a passage or figure that addresses the same rhetorical task. Follow its sequence of decisions using the current study's materials, data and original wording. The [reading collection](../../reading/README.md) locates published passages by section and PDF page. The [illustration credits](../../assets/CREDITS.md) identify the source and reuse terms for gallery crops.

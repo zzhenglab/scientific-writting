@@ -9,7 +9,7 @@ Start with the chemical comparison. Record the source DOI, CIF or PDB identifier
 
 ![Matched space-filling and chemical drawings of three COF pore fragments](../../assets/pore-wall.png)
 
-**Same pore, two representations.** In Nguyen and colleagues’ Figure 1, the upper row shows the surface encountered by a guest. The lower row exposes the bonds and donor or acceptor groups responsible for that environment. The three columns preserve material identity. For a student figure, draw the bond network first, align the space-filling projection, and check that the distinctive group occupies the same sector in both views. [Original Figure 1](https://yaghi.berkeley.edu/pdfPublications/25Pinpoint.pdf) · [Credits](../../assets/CREDITS.md)
+**Same pore, two representations.** In Nguyen and colleagues’ Figure 1, the upper row shows the surface encountered by a guest. The lower row exposes the bonds and donor or acceptor groups responsible for that environment. The three columns preserve material identity. For a new figure, draw the bond network first, align the space-filling projection, and check that the distinctive group occupies the same sector in both views. [Original Figure 1](https://yaghi.berkeley.edu/pdfPublications/25Pinpoint.pdf) · [Credits](../../assets/CREDITS.md)
 
 ![Precursors and coordination units connected to MOF and COF products](../../assets/chemical-synthesis.png)
 
@@ -46,3 +46,11 @@ The two local views use the same host, camera and atom radii. The selection rule
 ![H₂S and CO insertion density in the same pore section](../../assets/pore-map.png)
 
 A configuration illustrates one placement. The map summarizes many insertions relative to uniform density. Read the shared length scale and normalization before comparing the two guests. Placing the map beside the molecular view gives the reader a way to distinguish local geometry from the distribution of sampled states.
+
+## Reproduce a coordinate view
+
+Run the [periodic and heme rendering script](../../examples/structures.py) with a cache directory. It expands the CIF symmetry, builds neighbor lists across adjacent cells, retains complete local groups and renders deposited heme coordinates. The COF is centered on an in-plane void and shown again as a stack with perspective. Inspect the [finished coordinate plate](../../assets/gallery/coordinate-views.svg). The [molecular plate](../../assets/gallery/molecular-graphs.svg) retains editable RDKit bond paths. CrystalMaker or Mercury can supply the same views when licensed locally. Gemmi and Matplotlib reproduce the gallery without either program. The [ChimeraX ribbon recipe](../../examples/pocket.cxc) identifies chain A, His93 and the deposited CO component in 1DWR.
+
+For a stereochemical or conformational comparison, preserve the molecular graph and identify how each conformer was found. The [matched molecular example](../../examples/molecular_comparisons.py) embeds explicit-hydrogen butane, initializes two torsional basins and minimizes each separately. Compare its ball-and-stick and space-filling views using one coordinate frame. The same script places real skeletal graphs beneath distributions of calculated descriptors. The [cobalt and heme plate](../../assets/gallery/coordination-environments.svg) shows which local coordination features survive a change in scale from an extended structure. [Worked examples with captions](../../figure-examples/README.md)
+
+The PyMOL recipe was run against the deposited 1DWR coordinates. The local selection contains 55 atoms, including ten atoms from the proximal residue and both atoms of the carbon monoxide ligand. The ChimeraX file provides an alternative scene specification. [ChimeraX command reference](https://github.com/RBVI/ChimeraX/tree/develop/docs/user/commands)

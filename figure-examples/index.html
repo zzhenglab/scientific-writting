@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Scientific figure gallery | Scientific writing</title><link rel="stylesheet" href="../assets/handbook.css"></head><body><nav><a href="../index.html">Scientific writing</a><a href="../figure-examples/index.html">Gallery</a><a href="../writing-examples/index.html">Sentences</a><a href="../reading/index.html">Published papers</a><a href="../references/index.html">References</a><a href="https://github.com/zzhenglab/scientific-writting">GitHub</a></nav><main><h1 id="scientific-figure-gallery">Scientific figure gallery</h1>
+<p>Choose a plate by the evidence in hand. Eight core plates contain 48 labeled panel examples. Additional worked figures connect quantities to named molecular graphs and deposited coordinates. The <a href="submissions.html">submitted reference collection</a> preserves the original order, source and corresponding public artwork for every supplied image. The <a href="../assets/CREDITS.html">source credits</a> identify published material. Use the exported SVG for editing and the 600 dpi PNG for placement.</p>
+<h2 id="reproduce-a-plate">Reproduce a plate</h2>
+<p>Use Python 3.11 or newer and install the packages listed in <a href="../examples/requirements.txt">requirements</a>. For the gallery plots run <code>python examples/gallery_plots.py</code>. For the inferential examples run <code>python examples/statistics_plate.py</code>. For the workflow and molecular plates run <code>python examples/diagrams.py</code>. For coordinate scenes run <code>python examples/structures.py --cache coordinates</code>. The last command fetches the source CIFs on its first run and reuses the local files thereafter. <a href="../examples/figure_style.py">Plotting style module</a></p>
+<h2 id="plotting-and-atom-colors">Plotting and atom colors</h2>
+<p><img loading="lazy" src="../assets/gallery/palettes.png" alt="Four plotting palettes and a separate element color key" /></p>
+<p>Scheme 1 is the default. Reserve strong indigo and teal for foreground traces, with pale fills for secondary structure. Use shape for MOF/COF comparisons. For the GasoPhore demonstration use indigo for NO, mauve for CO and teal for H₂S. A gradient carrying a measured value needs its normalization and colorbar. A schematic wash carries no quantitative scale. <a href="../assets/gallery/palettes.svg">Editable palette card</a> and <a href="../examples/palettes.py">source</a>.</p>
+<h2 id="population-comparisons">Population comparisons</h2>
+<p><img loading="lazy" src="../assets/gallery/population-methods.png" alt="Population comparisons, six labeled examples" /></p>
+<p>The released paired data contain 1,581 prepared structures with calculated NO and CO loadings at 298 K and 0.30 bar. One row is one preparation. The sample is the same in panels a–e. All rescaling and units refer to those input fields. <a href="../assets/gallery/population-methods.svg">Editable plate</a> and <a href="../examples/gallery_plots.py">reproduction source</a>.</p>
+<table>
+<thead>
+<tr>
+  <th>Panel and example</th>
+  <th>Data and independent unit</th>
+  <th>Encoding and reproduction decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>a</strong> Joint scatter and marginals</td>
+  <td>A pair of gas loadings in the same host</td>
+  <td>Put one point per preparation in the main axes and use identical bin boundaries and scale for the top and right marginals.</td>
+</tr>
+<tr>
+  <td><strong>b</strong> Hexagonal density</td>
+  <td>The same paired observations at high density</td>
+  <td>Color occupied bins by their counts on a logarithmic scale. The inset scale names two count levels. A sparse bin can still contain a consequential outlier.</td>
+</tr>
+<tr>
+  <td><strong>c</strong> Grouped boxes and individual observations</td>
+  <td>One loading per gas per preparation</td>
+  <td>Show median and quartiles with 1.5-IQR whiskers. Overlay every 25th input row for legibility and report that thinning. The next panel restores pairing.</td>
+</tr>
+<tr>
+  <td><strong>d</strong> Signed paired differences</td>
+  <td>One CO minus NO value per preparation</td>
+  <td>Keep the zero reference visible. A shift in the center and a tail of extreme differences answer separate questions.</td>
+</tr>
+<tr>
+  <td><strong>e</strong> Cumulative loading distributions</td>
+  <td>Empirical fractions over preparations</td>
+  <td>Use common support and identify the gas in the legend. Close agreement in the marginal curves can coexist with differences in the paired results.</td>
+</tr>
+<tr>
+  <td><strong>f</strong> Connected observations</td>
+  <td>Ten deterministic rows spanning the input order</td>
+  <td>Trace each host across the two gases. The examples illustrate pairing. The full population distribution remains in the earlier panels.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="adsorption-diffraction-and-spectroscopy">Adsorption, diffraction and spectroscopy</h2>
+<p><img loading="lazy" src="../assets/gallery/measurement-methods.png" alt="Adsorption, diffraction and spectroscopy, six labeled examples" /></p>
+<p>Panel a replots eight independently reported condition values (two materials at four humidities) from Chen et al. Panels b–f use defined analytical models or synthetic signals. The curves and peaks in those panels are illustrations. The <a href="https://doi.org/10.1021/jacs.3c14125">published data source</a> gives distinct static and breakthrough measurements. <a href="../assets/gallery/measurement-methods.svg">Editable plate</a> and <a href="../examples/gallery_plots.py">reproduction source</a>.</p>
+<table>
+<thead>
+<tr>
+  <th>Panel and example</th>
+  <th>Data and independent unit</th>
+  <th>Encoding and reproduction decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>a</strong> Humidity and breakthrough uptake</td>
+  <td>One named material at each inlet humidity</td>
+  <td>Plot measured condition values with a connecting guide and distinct material markers. No precision interval is available for these eight reported values.</td>
+</tr>
+<tr>
+  <td><strong>b</strong> Equilibrium isotherm</td>
+  <td>One occupancy model at each pressure for each affinity constant</td>
+  <td>Use a shared pressure axis and identify the affinity constants. Display gas pressure and fractional occupancy in their own units.</td>
+</tr>
+<tr>
+  <td><strong>c</strong> Profile fit and diffraction residual</td>
+  <td>One simulated pattern with a known generating profile</td>
+  <td>Draw the synthetic observations, fitted reference shape, vertically offset residual and reflection ticks. Use this layout with a real refinement only when all four inputs are available.</td>
+</tr>
+<tr>
+  <td><strong>d</strong> Stacked chemical shifts</td>
+  <td>Two illustrative spectra with shared chemical-shift axis</td>
+  <td>Use vertical offsets and reverse the ppm axis. Source-specific assignments require isotopic, reference or orthogonal evidence.</td>
+</tr>
+<tr>
+  <td><strong>e</strong> Breakthrough and deficit</td>
+  <td>A constructed outlet trace for one bed</td>
+  <td>Shade the deficit between inlet-normalized outlet concentration and unity. State the flow and sample mass before converting that area into an experimental capacity.</td>
+</tr>
+<tr>
+  <td><strong>f</strong> Cumulative integral</td>
+  <td>Time-dependent integral of exactly the trace in e</td>
+  <td>Pair a response with its derived quantity. The integral has units of time until multiplied by the appropriate feed rate and concentration.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="chemical-comparisons-and-kinetic-identifiability">Chemical comparisons and kinetic identifiability</h2>
+<p><img loading="lazy" src="../assets/gallery/chemical-methods.png" alt="Chemical comparisons and kinetic identifiability, six labeled examples" /></p>
+<p>These examples use generated teaching data or analytical functions. Panel c illustrates a smooth relative spatial weight. Panel d is an assigned energy profile. The two-step model in e,f conserves a unit initial inventory. <a href="../assets/gallery/chemical-methods.svg">Editable plate</a> and <a href="../examples/gallery_plots.py">reproduction source</a>.</p>
+<table>
+<thead>
+<tr>
+  <th>Panel and example</th>
+  <th>Data and independent unit</th>
+  <th>Encoding and reproduction decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>a</strong> Distributions by functionality</td>
+  <td>Twenty-four independent synthetic values per group</td>
+  <td>Retain the individual points inside each violin and identify the group by its chemical annotation. For sparse measurements use points alone.</td>
+</tr>
+<tr>
+  <td><strong>b</strong> Signed chemical intervention</td>
+  <td>One paired change per labeled calculation</td>
+  <td>Use a zero-centered lollipop for direction and magnitude. Identify the intact and modified calculation in the caption before interpreting the sign.</td>
+</tr>
+<tr>
+  <td><strong>c</strong> Spatial density contours</td>
+  <td>A relative weight field evaluated on a two-dimensional grid</td>
+  <td>Use equal coordinate scale and an explicit 0–1 colorbar. An insertion weight depends on its sampling and normalization and differs from an experimentally resolved guest site.</td>
+</tr>
+<tr>
+  <td><strong>d</strong> Reaction-coordinate diagram</td>
+  <td>One prescribed path through model free energy</td>
+  <td>Label the coordinate and energy units. A sketched or assumed barrier cannot establish a kinetic rate.</td>
+</tr>
+<tr>
+  <td><strong>e</strong> Intermediate concentration</td>
+  <td>Two specific sequential rate assignments</td>
+  <td>Plot the free intermediate on the same time axis for both scenarios. Dissolved-intermediate sampling can distinguish the assignments.</td>
+</tr>
+<tr>
+  <td><strong>f</strong> Superposed product histories</td>
+  <td>Terminal observable for the same two rate assignments</td>
+  <td>Use one solid and one dashed curve where the calculated endpoints and time histories coincide. Show the intermediate separately to explain identifiability.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="acquisition-and-independent-evaluation">Acquisition and independent evaluation</h2>
+<p><img loading="lazy" src="../assets/gallery/evaluation-methods.png" alt="Acquisition and independent evaluation, six labeled examples" /></p>
+<p>All values in this plate are synthetic. Policies P and Q have 15 generated campaigns each. Shading shows between-campaign variation. The two-objective example uses a single population of 21 simulated candidates. The source contains the seed and the objective directions. <a href="../assets/gallery/evaluation-methods.svg">Editable plate</a> and <a href="../examples/gallery_plots.py">reproduction source</a>.</p>
+<table>
+<thead>
+<tr>
+  <th>Panel and example</th>
+  <th>Data and independent unit</th>
+  <th>Encoding and reproduction decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>a</strong> Acquisition trajectories</td>
+  <td>Independent campaigns for each policy</td>
+  <td>Use light individual histories and a distinct median line. Keep the integer query round on the horizontal axis.</td>
+</tr>
+<tr>
+  <td><strong>b</strong> Regret at matched cost</td>
+  <td>The same individual campaign outcomes as panel a</td>
+  <td>Subtract each score from the same reference score of one and multiply rounds by the same per-round cost. The bands span the 25th to 75th percentiles.</td>
+</tr>
+<tr>
+  <td><strong>c</strong> Pareto set through acquisition</td>
+  <td>Twenty-one candidates with two objectives to maximize</td>
+  <td>Keep the full population visible. Show the nondominated staircases after six and 21 queries with a common direction of improvement.</td>
+</tr>
+<tr>
+  <td><strong>d</strong> Hypervolume over queries</td>
+  <td>The candidates acquired in panel c in their actual simulated order</td>
+  <td>Integrate the nonoverlapping rectangles above the reference point (0,0). A step occurs when a newly acquired candidate enlarges the dominated region.</td>
+</tr>
+<tr>
+  <td><strong>e</strong> Coverage calibration</td>
+  <td>Two hundred synthetic standardized forecast errors</td>
+  <td>Compare nominal two-sided Gaussian coverage with observed containment. The diagonal is a calibration reference.</td>
+</tr>
+<tr>
+  <td><strong>f</strong> Paired ablation</td>
+  <td>Fourteen independently generated tasks under two configurations</td>
+  <td>A line joins two scores for the same task. Retain ties, favorable effects and unfavorable effects before summarizing the paired difference.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="statistical-evidence">Statistical evidence</h2>
+<p><img loading="lazy" src="../assets/gallery/statistical-methods.png" alt="Statistical evidence, six labeled examples" /></p>
+<p>All six panels use numerical teaching data. The model, independent units, missing entry, denominators and uncertainty definitions are in the script. <a href="../assets/gallery/statistical-methods.svg">Editable plate</a> and <a href="../examples/statistics_plate.py">reproduction source</a>.</p>
+<table>
+<thead>
+<tr>
+  <th>Panel and example</th>
+  <th>Data and independent unit</th>
+  <th>Encoding and reproduction decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>a</strong> Physically interpretable fit</td>
+  <td>Twelve independent curves simulated from a Langmuir isotherm</td>
+  <td>Show the fit to the mean. Resample whole curves for a pointwise 95% percentile band across 500 bootstrap draws.</td>
+</tr>
+<tr>
+  <td><strong>b</strong> Normalized heatmap</td>
+  <td>Site occupancy under four specified conditions</td>
+  <td>Use one continuous 0–1 scale across all entries and gray for the missing entry. Reserve a separate symbol or explanation for a measured zero.</td>
+</tr>
+<tr>
+  <td><strong>c</strong> Stacked proportions</td>
+  <td>A three-component count vector for each preparation</td>
+  <td>Normalize within each row. From left to right indigo, mauve and teal denote components 1, 2 and 3. Size of each preparation belongs with the source counts.</td>
+</tr>
+<tr>
+  <td><strong>d</strong> Residual distribution</td>
+  <td>One standardized model error per case</td>
+  <td>Compare the histogram with the zero reference. Preserve the sign so systematic bias remains visible.</td>
+</tr>
+<tr>
+  <td><strong>e</strong> Grouped means and dispersion</td>
+  <td>Fifteen independent synthetic repeats per preparation and group</td>
+  <td>Group columns around a common category tick. Bars show means and whiskers one sample standard deviation. Use a dot plot for a smaller number of observations.</td>
+</tr>
+<tr>
+  <td><strong>f</strong> Descriptor clusters</td>
+  <td>Seventy-five simulated observations per Gaussian population</td>
+  <td>Match both shape and fill to the group. These are two generated descriptors. A real UMAP needs its input, preprocessing and fit parameters.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="evidence-and-process-schematics">Evidence and process schematics</h2>
+<p><img loading="lazy" src="../assets/gallery/scientific-schematics.png" alt="Evidence and process schematics, six labeled examples" /></p>
+<p>Each diagram describes an operation or a conceptual relation. Solid arrows indicate transfers or decisions. The dashed arrow in panel a returns evaluation to the model. The original submitted figure catalog gives the full publication context. <a href="../assets/gallery/scientific-schematics.svg">Editable plate</a> and <a href="../examples/diagrams.py">reproduction source</a>.</p>
+<table>
+<thead>
+<tr>
+  <th>Panel and example</th>
+  <th>Data and independent unit</th>
+  <th>Encoding and reproduction decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>a</strong> Scientific research loop</td>
+  <td>One question and one evidence-dependent decision cycle</td>
+  <td>Place the reasoning model, execution harness, instrument and evaluator in one loop. Name the act of selecting a skill and the evidence returned to the evaluator.</td>
+</tr>
+<tr>
+  <td><strong>b</strong> Solid to solution to reporter</td>
+  <td>One gas–liquid assay and its three observables</td>
+  <td>Follow the contribution of each compartment. Inventory belongs to the starting solid and bound fraction to the assay.</td>
+</tr>
+<tr>
+  <td><strong>c</strong> Surface association versus a threaded chain</td>
+  <td>Two schematic configurations of a polymer and porous particle</td>
+  <td>Draw the two paths through a common cross-section. Treat the representation as a model until supported by structural measurements.</td>
+</tr>
+<tr>
+  <td><strong>d</strong> Two-compartment collection device</td>
+  <td>A generic sorption and collection cycle</td>
+  <td>Draw the sorbent, transfer direction and collection compartment. Replot field output only when specimen, cycle and weather conditions are known.</td>
+</tr>
+<tr>
+  <td><strong>e</strong> Phase evidence and revised experiment</td>
+  <td>One physical observation changing an assay</td>
+  <td>Connect a change in the recovered solid with the decision to examine both phase and solution in the next investigation.</td>
+</tr>
+<tr>
+  <td><strong>f</strong> Structure to activity</td>
+  <td>A proposed local site and its macroscopic readout</td>
+  <td>Treat host identification, site assignment and rate measurement as distinct links. Attach a chemically informative representation or measured trace to each when data are available.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="periodic-crystals-and-heme-environments">Periodic crystals and heme environments</h2>
+<p><img loading="lazy" src="../assets/gallery/coordinate-views.png" alt="Periodic crystals and heme environments, six labeled examples" /></p>
+<p>Coordinates come from the pinned RASPA2 prepared CIFs and deposited horse myoglobin–CO structure 1DWR. Gemmi expands symmetry operations and SciPy constructs the local neighborhoods. Panel boundaries are finite windows into periodic models. Carbon is light gray, oxygen pink, nitrogen green, boron lavender, zinc periwinkle, copper teal and iron orange. Hydrogen atoms are omitted here. <a href="../assets/gallery/coordinate-views.svg">Editable plate</a> and <a href="../examples/structures.py">reproduction source</a>.</p>
+<table>
+<thead>
+<tr>
+  <th>Panel and example</th>
+  <th>Data and independent unit</th>
+  <th>Encoding and reproduction decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>a</strong> Zinc coordination polyhedron</td>
+  <td>One symmetry-expanded IRMOF-1 zinc and its four oxygen neighbors</td>
+  <td>Render the convex hull of the four oxygen positions, then fade the rest of the local node. Keep the Zn site and the connectivity visible.</td>
+</tr>
+<tr>
+  <td><strong>b</strong> Copper paddlewheel</td>
+  <td>The paired Cu centers in one Cu-BTC secondary building unit</td>
+  <td>Center the view between the measured coordinates of the Cu pair and retain neighboring carboxylate oxygens. The illustration identifies Cu-BTC and its own modeled preparation.</td>
+</tr>
+<tr>
+  <td><strong>c</strong> Layer-normal pore cross-section</td>
+  <td>One periodic COF-1 layer</td>
+  <td>Center the camera at an in-plane void and render an extended patch with van der Waals radii. A drawn opening is distinct from a calculated probe-accessible diameter.</td>
+</tr>
+<tr>
+  <td><strong>d</strong> Perspective on stacked COF sheets</td>
+  <td>Neighboring layers of the same COF-1 model</td>
+  <td>Rotate the periodic coordinates and fade the lower layer. Use a generous crop to keep the foreground pore recognizable.</td>
+</tr>
+<tr>
+  <td><strong>e</strong> Deposited heme and axial ligands</td>
+  <td>Chain A, heme 154, His93 and CMO in PDB 1DWR</td>
+  <td>View the pocket in a coordinate frame defined by porphyrin nitrogens. Keep the heme environment in context and distinguish ligand identity from measured binding affinity.</td>
+</tr>
+<tr>
+  <td><strong>f</strong> Local iron environment</td>
+  <td>Subset of the same coordinates within 4.4 Å of Fe</td>
+  <td>Retain the camera from panel e while changing the spatial extent. Distances in the drawing follow the coordinate file and have no thermodynamic interpretation.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="molecular-graphs-and-building-blocks">Molecular graphs and building blocks</h2>
+<p><img loading="lazy" src="../assets/gallery/molecular-graphs.png" alt="Molecular graphs and building blocks, six labeled examples" /></p>
+<p>RDKit parses each typed molecular graph, computes a two-dimensional layout and exports vector bond paths. Chemical colors in the molecular diagrams follow RDKit's element scheme. These graphs identify chemical entities, residue motifs or modifications; they are not crystallographic coordinates. <a href="../assets/gallery/molecular-graphs.svg">Editable plate</a> and <a href="../examples/diagrams.py">reproduction source</a>.</p>
+<table>
+<thead>
+<tr>
+  <th>Panel and example</th>
+  <th>Data and independent unit</th>
+  <th>Encoding and reproduction decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>a</strong> Pendant-group transformation</td>
+  <td>Two explicitly attached residue motifs</td>
+  <td>Show the azide and amine at the end of the same chain. The wildcard is its connection to the rest of a structure.</td>
+</tr>
+<tr>
+  <td><strong>b</strong> Free precursor identity</td>
+  <td>L-lysine and tris(3-aminopropyl)amine</td>
+  <td>Retain the stereocenter in lysine and all three branches in TAPA. A coordinate structure is needed for the actual metal-bound state.</td>
+</tr>
+<tr>
+  <td><strong>c</strong> Protonation changes</td>
+  <td>Carbamic acid and carbamate model species</td>
+  <td>Retain the formal charge and the oxygen carrying the proton, using equivalent drawing orientation.</td>
+</tr>
+<tr>
+  <td><strong>d</strong> Free gas and inorganic product</td>
+  <td>Carbon dioxide and bicarbonate</td>
+  <td>Show carbon valence, explicit anionic oxygen and the hydroxyl group. A species diagram alone cannot assign a resonance.</td>
+</tr>
+<tr>
+  <td><strong>e</strong> Heteroatom substitution</td>
+  <td>Benzoic acid and isonicotinic acid</td>
+  <td>Keep the carboxylic acid and ring orientation legible while identifying the changed ring atom.</td>
+</tr>
+<tr>
+  <td><strong>f</strong> Free molecular precursors</td>
+  <td>A para-diboronic acid and a para-dicarboxylic acid</td>
+  <td>Compare the terminal functional groups on the same aromatic backbone. Do not call either the incorporated linkage or a complete metal node.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="molecular-properties-beside-their-chemical-structures">Molecular properties beside their chemical structures</h2>
+<p><img loading="lazy" src="../assets/gallery/molecular-comparisons.png" alt="Grouped octanol–water descriptors with molecular structures beneath their categories, and two butane conformers in matched views" /></p>
+<p><strong>Figure.</strong> Molecular descriptors and conformations in chemically defined series. (a) RDKit Crippen log P for 30 neutral aromatic compounds, with the same ten para substituents in each series. Each dot represents a unique graph. The box spans the middle half, the line marks the median and whiskers extend to the most distant point within 1.5 interquartile ranges. The graph beneath each category shows its para-methoxy member. (b, c) Anti and gauche butane after separate MMFF minimizations, shown with bonds and with van der Waals radii in the same central-bond coordinates. Carbon is light gray and hydrogen is white.</p>
+<p>The medians are 1.74 for the phenols, 2.35 for the toluenes and 1.91 for the benzonitriles. These values describe a specified matched set of molecular graphs and use a calculated descriptor. The two torsional minima are 180° and 65°. Their relative abundances require separate thermodynamic evidence. Run <code>python examples/molecular_comparisons.py</code> to reproduce the descriptors, minimizations and editable structure paths. <a href="../assets/gallery/molecular-comparisons.svg">Editable figure</a> and <a href="../examples/molecular_comparisons.py">source and chemical graphs</a>.</p>
+<h2 id="coordination-in-periodic-solids-and-protein-pockets">Coordination in periodic solids and protein pockets</h2>
+<p><img loading="lazy" src="../assets/gallery/coordination-environments.png" alt="The Co-DOBDC unit cell with a highlighted coordination shell, and deposited heme sites with nitric oxide and sulfide" /></p>
+<p><strong>Figure.</strong> Coordination environments in a porous solid and two experimental protein structures. (a) One Co-DOBDC cell viewed along the crystallographic c direction, with a dashed cell outline. (b) Oxygen coordination around one cobalt center in the same periodic structure. (c) Heme B/1002 with nitric oxide B/1003 in 8HBH. (d) Heme B/201 with the sulfide component B/202 in 5UCU. Cobalt is slate blue, iron orange, oxygen pink, nitrogen green, sulfur yellow and carbon light gray. Hydrogen atoms are omitted.</p>
+<p>A transparent polyhedron connects the cobalt donor positions. Heme porphyrin nitrogens define comparable viewing axes across the two proteins. The sphere positions describe deposited geometries. The source component code H2S in 5UCU supplies a ligand identity while the coordinate model leaves solution protonation unresolved. Run <code>python examples/coordination_environments.py --cache coordinates</code> to fetch the input files. <a href="../assets/gallery/coordination-environments.svg">Editable figure</a>, <a href="../examples/coordination_environments.py">coordinate and selection code</a>, <a href="https://www.rcsb.org/structure/8HBH">8HBH</a> and <a href="https://www.rcsb.org/structure/5UCU">5UCU</a>.</p>
+<h2 id="from-a-guest-configuration-to-a-protein-pocket">From a guest configuration to a protein pocket</h2>
+<p><img loading="lazy" src="../assets/guest-sites.png" alt="Computed guest positions and their local pore environments" /></p>
+<p>A sampled molecular pose describes an individual configuration. An optimized pose is a stationary point under a named model. A weighted spatial map integrates configurations and requires the temperature, sampling rule and normalization. Show a highlight circle or an annotated distance only where the source coordinates support it. For a local view, retain the intact interacting groups, fade the surrounding host and keep equal radii for equivalent atoms. Pair the local site with a pore-scale map. <a href="../skills/render-structures/SKILL.html">Structure skill</a> and <a href="../assets/CREDITS.html">published source credits</a>.</p>
+<p><img loading="lazy" src="../assets/heme-sites.png" alt="Deposited gas-binding environments compared with their local heme surroundings" /></p>
+<p>Use the pale protein ribbon to orient the reader. Use detailed heme, metal and ligand atoms to identify the site. The linked examples identify the deposited components as NO in 8HBH, CMO in 1DWR and H2S in 5UCU. A deposited component label alone cannot resolve its protonation in solution. <a href="../examples/heme.pml">PyMOL scene</a>, <a href="../examples/pocket.cxc">ChimeraX scene</a> and <a href="../assets/CREDITS.html">source records</a>.</p>
+</main></body></html>

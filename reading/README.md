@@ -1,156 +1,179 @@
-# Reading a chemical argument
+# Published writing examples
 
-Each short quotation below comes from the first PDF page of a different paper in the [Yaghi group collection](https://yaghi.berkeley.edu/publications.html). Each link opens the surrounding paragraph or opening summary. Read that paragraph before the exercise. The teaching notes are original. Read the procedure or figure cited by the authors before using an abstract as evidence.
+Use these linked passages to find an experimental comparison, a paragraph transition or a conclusion. Page numbers count from the start of the linked PDF. The notes give original editorial interpretations. The [first-page excerpts](exercises.md) are optional. Import the [bibliography](published-papers.ris) into Zotero or consult the [group publication index](https://yaghi.berkeley.edu/publications.html).
 
-## Two interlinked cycles
+## Foundations and synthesis
 
-“operates through two interlinked cycles”
+### Design and synthesis of an exceptionally stable and highly porous metal-organic framework
 
-Count the cycles, then give each a distinct input and outcome. A list of agents alone would leave the experiment obscure. [Synthesis of Highly Crystalline Covalent Organic Frameworks Using Large Language Models, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/26LFAST.pdf)
+Li et al., *Nature* **1999**, 402, 276–279. Results, nitrogen isotherm, Fig. 3. [Publication](https://doi.org/10.1038/46248) and [PDF page 3](https://yaghi.berkeley.edu/pdfPublications/nature99-pg276.pdf#page=3).
 
-## An objective for discovery
+Follow the activated solid through removal of its guests and then through a measurement of accessible pore volume. Put the survival of the structure before the adsorption claim. Use the temperature printed on the source panel when comparing it with a later overview.
 
-“maximize distinct crystal discoveries”
+### Porous, Crystalline, Covalent Organic Frameworks
 
-Underline the object of maximize. Sketch a different evaluation for crystal count and for the best value of a single property. [Algorithmic iterative reticular synthesis of zeolitic imidazolate framework crystals, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/25AIRES.pdf)
+Côté et al., *Science* **2005**, 310, 1166–1170. Structural assignment, Fig. 2 and adjacent text. [Publication](https://doi.org/10.1126/science.1120411) and [PDF page 4](https://yaghi.berkeley.edu/pdfPublications/cote_yaghi.pdf#page=4).
 
-## Crystallinity as an endpoint
+The experimental pattern and competing sheet registries belong to one argument. Start with evidence that the solid is layered, state what remains ambiguous, then compare the readings expected for each registry.
 
-“exploration and exploitation of synthesis parameters”
+### Catenated covalent organic frameworks constructed from polyhedra
 
-Locate the experimental readout after the description of the assistants. Describe what would count as a failed optimization. [ChatGPT Research Group for Optimizing the Crystallinity of MOFs and COFs, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/23GPTGroup.pdf)
+Ma et al., *Nature Synthesis* **2023**, 2, 286-295. Crystal structure, Fig. 2. [Publication](https://doi.org/10.1038/s44160-022-00224-z) and [PDF page 4](https://yaghi.berkeley.edu/pdfPublications/23catenatedCOF.pdf#page=4).
 
-## A bounded design operation
+Name the discrete polyhedron and identify the neighbors with which it interlocks. Only after the reader can trace one connection does the extended description have a physical meaning.
 
-“by mutating and modifying the existing linker structures”
+### Excision of organic macrocycles from covalent organic frameworks
 
-The operation has a chemical object. Write the proposal step and the validation step as separate clauses. [Shaping the Water-Harvesting Behavior of Metal–Organic Frameworks Aided by Fine-Tuned GPT Models, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/23WaterGPT.pdf)
+Sánchez-Naya et al., *Science* **2025**, 388, 1318-1323. Summary after structural identification. [Publication](https://doi.org/10.1126/science.adw4126) and [PDF page 6](https://yaghi.berkeley.edu/pdfPublications/25COFMacrocycle.pdf#page=6).
 
-## Scope of a Perspective
+Move from the isolated molecular product back to the connectivity inherited from its parent framework. A concluding paragraph can frame a synthetic route through what it preserves across a transformation.
 
-“knowledge and tool augmentation”
+### Crystalline coumarin-linked covalent organic frameworks
 
-Distinguish what the models can access from what they can execute. Give each claim its own example. [Large language models for reticular chemistry, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/25LLMRetChem.pdf)
+Zhang et al., *Nature Synthesis* **2025**, 4, 1376-1385. Linkage conversion, Fig. 3. [Publication](https://doi.org/10.1038/s44160-025-00859-8) and [PDF page 4](https://yaghi.berkeley.edu/pdfPublications/25Coumarin.pdf#page=4).
 
-## A synthetic route in one verb
+The resonance assigned to a competing product gives the bond-conversion claim a denominator. Report the dominant and minor pathways together when they account for the same precursor population.
 
-“We synthesized macrocycles by selectively cleaving them out of covalent organic frameworks.”
+### Crystalline Polyphenylene Covalent Organic Frameworks
 
-Trace precursor, transformation and product in a single sentence. Underline the verb that explains where the molecule came from. [Excision of organic macrocycles from covalent organic frameworks, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/25COFMacrocycle.pdf)
+Han et al., *Journal of the American Chemical Society* **2024**, 146, 89-94. Results, Figs. 2 and 3. [Publication](https://doi.org/10.1021/jacs.3c11688) and [PDF page 2](https://yaghi.berkeley.edu/pdfPublications/24CarbonCOF.pdf#page=2).
 
-## Two distinct denominators
+Use the experimental profile, fit, difference and allowed reflections to establish how the structural model was assessed. Move to face-on and edge-on views only after naming the fitted stacking arrangement.
 
-“36 different organic linkers with 27 unique functionalities”
+### Hydroxamate Linkage Transformation in Porphyrin Functionalized Metal–Organic Frameworks
 
-Count chemical entities and chemical functions separately. Explain what each count establishes about pore heterogeneity. [Multivariate Metal–Organic Framework-5 with 36 Different Linkers, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/25MTV36.pdf)
+Chen et al., *Inorganic Chemistry* **2025**, 64, 17156-17165. Local coordination, Fig. 3. [Publication](https://doi.org/10.1021/acs.inorgchem.5c01817) and [PDF page 5](https://yaghi.berkeley.edu/pdfPublications/25HydroxamatePorphyrin.pdf#page=5).
 
-## A transformation with a named product
+Specify which metal belongs to the ring and which connectivity belongs to the extended structure. A local chemical change and the lattice it occurs within require distinct subjects.
 
-“a postsynthetic linkage conversion strategy for realizing coumarin linkages”
+### Twelve-connected nanographene-based metal-organic frameworks
 
-Keep the precursor and final linkage in the same paragraph. Follow the transformation with evidence for bond identity. [Crystalline coumarin-linked covalent organic frameworks, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/25Coumarin.pdf)
+Mirzaei et al., *Chem* **2026**, 12, 102830. Structure and connectivity, Fig. 2. [Publication](https://doi.org/10.1016/j.chempr.2025.102830) and [PDF page 4](https://yaghi.berkeley.edu/pdfPublications/25GrapheneMOF.pdf#page=4).
 
-## A measurement sequence
+Follow the molecular linker to its neighboring nodes before simplifying the structure to a net. The reader can then see which chemical details disappear in the topological representation.
 
-“nitrogen, water, carbon dioxide, and hydrogen isotherms”
+### Multivariate Metal–Organic Framework-5 with 36 Different Linkers
 
-Explain which property each adsorbate probes. If four gases answer only two questions, organize the paragraph around those questions. [Hydroxamate Linkage Transformation in Porphyrin Functionalized Metal–Organic Frameworks, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/25HydroxamatePorphyrin.pdf)
+Burigana et al., *Inorganic Chemistry* **2025**, 64, 5561-5567. Conclusion after composition measurements. [Publication](https://doi.org/10.1021/acs.inorgchem.5c00015) and [PDF page 6](https://yaghi.berkeley.edu/pdfPublications/25MTV36.pdf#page=6).
 
-## Connectivity across length scales
+Separate the number of linkers incorporated into a solid from the number of distinct functionalities they carry. An inventory of bulk constituents alone does not assign the sequence at a pore wall.
 
-“assemble with metal nodes to form three-dimensional MOFs”
+### High‐Porosity Metal‐Organic Framework Glasses
 
-Move from molecular geometry to coordination to the extended net. Keep the same building-block identity in all three sentences. [Twelve-connected nanographene-based metal-organic frameworks, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/25GrapheneMOF.pdf)
+Xu et al., *Angewandte Chemie International Edition* **2023**, 62, e202300003. Results, local structure after activation. [Publication](https://doi.org/10.1002/anie.202300003) and [PDF page 2](https://yaghi.berkeley.edu/pdfPublications/23MOFglass.pdf#page=2).
 
-## An interpretable descriptor
+Specify what the Ti edge and pre-edge features probe. Use local coordination evidence to carry the argument through a loss of long-range order.
 
-“the strength and spatial density of adsorptive sites”
+### High-yield, green and scalable methods for producing MOF-303 for water harvesting from desert air
 
-Define the physical quantities entering the index before asking the reader to interpret its prediction. [Pinpointing the Onset of Water Harvesting in Reticular Frameworks from Structure, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/25Pinpoint.pdf)
+Zheng et al., *Nature Protocols* **2023**, 18, 136-156. Procedure comparison and scale table. [Publication](https://doi.org/10.1038/s41596-022-00756-w) and [PDF page 4](https://yaghi.berkeley.edu/pdfPublications/22ScaleUp.pdf#page=4).
 
-## Two aspects of performance
+State mass per batch and production rate with their own units. A scale-up claim gains chemical meaning when activation and assessment of the product accompany the throughput calculation.
 
-“both fast kinetics and high CO2 uptake”
+### Green Synthesis and Scale-Up of MOFs for Water Harvesting from Air
 
-Give rate and capacity separate measurements. An equilibrium isotherm can establish only one of them. [Fast and selective CO2 capture from outdoor air by covalent organic frameworks, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/26COF1000.pdf)
+Zheng et al., *Molecular Frontiers Journal* **2023**, 07, 20-39. Scale-up and practical synthesis, Fig. 1. [Publication](https://doi.org/10.1142/s2529732523400011) and [PDF page 6](https://yaghi.berkeley.edu/pdfPublications/23MFJ.pdf#page=6).
 
-## Static and flowing gas
+A larger reaction introduces a change in the available reagent grade. Connect that change to the choice of procedure and to the control that confirms the product.
 
-“Sorption isotherms and dynamic breakthrough”
+## Adsorption, chemistry and device operation
 
-Name what each experiment exposes the material to. Explain which measurement tests the intended application. [Bonding of Polyethylenimine in Covalent Organic Frameworks for CO2 Capture from Air, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/24BondingCOFCO2.pdf)
+### Broadly Tunable Atmospheric Water Harvesting in Multivariate Metal–Organic Frameworks
 
-## Cycling evidence
+Zheng et al., *Journal of the American Chemical Society* **2022**, 144, 22669-22675. Water sorption, Fig. 3. [Publication](https://doi.org/10.1021/jacs.2c09756) and [PDF page 4](https://yaghi.berkeley.edu/pdfPublications/22MTV-water.pdf#page=4).
 
-“after 165 adsorption−desorption cycles”
+Distinguish how early a material fills from how sharply the loading rises. Each supports a separate statement about operation within a humidity window.
 
-Give the cycle count alongside the property retained. Identify the starting material and cycling conditions in the adjoining sentences. [Harvesting Water from Air with High-Capacity, Stable Furan-Based Metal–Organic Frameworks, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/24WaterFuran.pdf)
+### Shaping the Water-Harvesting Behavior of Metal–Organic Frameworks Aided by Fine-Tuned GPT Models
 
-## A specimen-specific rate
+Zheng et al., *Journal of the American Chemical Society* **2023**, 145, 28284-28295. Mixed-linker comparison, Figs. 4 and 5. [Publication](https://doi.org/10.1021/jacs.3c12086) and [PDF page 7](https://yaghi.berkeley.edu/pdfPublications/23WaterGPT.pdf#page=7).
 
-“an almost 20-fold faster uptake for the undisturbed crystalline material”
+Compare the multivariate solid with a physical mixture of its single-linker references. This order lets the reader see what evidence can distinguish incorporation from simple mixing.
 
-Identify the physical specimen before reporting the rate ratio. Check the comparison specimen in the surrounding paragraph. [Water Harvesting at the Single-Crystal Level, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/23watersinglecrystal.pdf)
+### Water Harvesting at the Single-Crystal Level
 
-## A device comparator
+Fuchs et al., *Journal of the American Chemical Society* **2023**, 145, 14324-14334. Interparticle effects, Fig. 4. [Publication](https://doi.org/10.1021/jacs.3c02902) and [PDF page 5](https://yaghi.berkeley.edu/pdfPublications/23watersinglecrystal.pdf#page=5).
 
-“compared with our previous passive MOF water harvester”
+An apparent rate depends on the specimen and length scale. Identify the particle population before assigning a discrepancy to diffusion or structural imperfections.
 
-Name the comparator immediately after the improvement. Separate cycling of the material from collection by the device. [MOF water harvester produces water from Death Valley desert air in ambient sunlight, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/23MOFwaterdevice.pdf)
+### MOF water harvester produces water from Death Valley desert air in ambient sunlight
 
-## Scale and retained function
+Song et al., *Nature Water* **2023**, 1, 626-634. Field tests, Fig. 5. [Publication](https://doi.org/10.1038/s44221-023-00103-7) and [PDF page 6](https://yaghi.berkeley.edu/pdfPublications/23MOFwaterdevice.pdf#page=6).
 
-“preserves framework crystallinity, porosity, and water-harvesting performance”
+Translate a sorbent property into a device claim using collected water, collection time and the recorded field conditions. Keep device output separate from equilibrium loading.
 
-A scale-up claim needs product-quality evidence. Read Scheme 1 alongside the sentence and distinguish structural evidence from performance evidence. [Green Synthesis and Scale-Up of MOFs for Water Harvesting from Air, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/23MFJ.pdf)
+### MOF Linker Extension Strategy for Enhanced Atmospheric Water Harvesting
 
-## A measurable design change
+Hanikel et al., *ACS Central Science* **2023**, 9, 551-557. Design transition and characterization, Fig. 2. [Publication](https://doi.org/10.1021/acscentsci.3c00018) and [PDF page 3](https://yaghi.berkeley.edu/pdfPublications/23LAX.pdf#page=3).
 
-“appending a single vinyl group”
+Move from a specific vinyl extension to its structural verification before interpreting the shift in the water isotherm. Name the site where the intervention occurs.
 
-Circle the chemical change. In the next sentence identify which position on the sorption curve it shifts. [MOF Linker Extension Strategy for Enhanced Atmospheric Water Harvesting, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/23LAX.pdf)
+### Harvesting Water from Air with High-Capacity, Stable Furan-Based Metal–Organic Frameworks
 
-## Bond assignment
+Alawadhi et al., *Journal of the American Chemical Society* **2024**, 146, 2160-2166. Comparative characterization, Fig. 3. [Publication](https://doi.org/10.1021/jacs.3c11947) and [PDF page 4](https://yaghi.berkeley.edu/pdfPublications/24WaterFuran.pdf#page=4).
 
-“was confirmed by Fourier-transform infrared”
+Use nitrogen sorption to establish accessible porosity and water sorption to examine filling at the target humidity. Comparing probes answers two different chemical questions.
 
-Attach the instrument to the structural assignment it actually tests. Ask whether a second measurement is needed for bulk porosity. [High-Porosity Metal-Organic Framework Glasses, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/23MOFglass.pdf)
+### Bonding of Polyethylenimine in Covalent Organic Frameworks for CO
+                    2
+                    Capture from Air
 
-## A structural definition
+Li et al., *Journal of the American Chemical Society* **2024**, 146, 35486-35492. Breakthrough and calculated uptake, Fig. 3. [Publication](https://doi.org/10.1021/jacs.4c14971) and [PDF page 4](https://yaghi.berkeley.edu/pdfPublications/24BondingCOFCO2.pdf#page=4).
 
-“mechanical interlocking of discrete organic adamantane-like polyhedra”
+Introduce the outlet concentration as the readout, then explain how integration gives a capacity. Keep the measured trace distinct from its derived quantity.
 
-Describe what is interlocked before assigning a new material name. Draw a single repeating unit beside the paragraph. [Catenated covalent organic frameworks constructed from polyhedra, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/23catenatedCOF.pdf)
+### Water-Enhanced Direct Air Capture of Carbon Dioxide in Metal–Organic Frameworks
 
-## A reproducible scale claim
+Chen et al., *Journal of the American Chemical Society* **2024**, 146, 2835-2844. Chemisorption and solid-state NMR, Fig. 6. [Publication](https://doi.org/10.1021/jacs.3c14125) and [PDF page 7](https://yaghi.berkeley.edu/pdfPublications/24WaterDAC.pdf#page=7).
 
-“on both gram and kilogram scales”
+Distinguish a proposed reaction from the spectral evidence for the product. Assign the chemical shift to the candidate species under the stated humidity.
 
-Replace a general claim of scalability with the actual scales demonstrated. Identify which characterization criteria were shared. [High-yield, green and scalable methods for producing MOF-303 for water harvesting from desert air, PDF page 1](https://yaghi.berkeley.edu/pdfPublications/22ScaleUp.pdf)
+### The propensity for covalent organic frameworks to template polymer entanglement
 
+Neumann et al., *Science* **2024**, 383, 1337-1343. Polymer and framework contacts, Fig. 4. [Publication](https://doi.org/10.1126/science.adf2573) and [PDF page 5](https://yaghi.berkeley.edu/pdfPublications/24WeavingPolymer.pdf#page=5).
 
-## Two paragraph workshops
+Use a correlation spectrum to discuss spatial proximity between polymer and COF. Then reconnect the proximity evidence to the junction proposed from mechanical behavior.
 
-**From instrument to claim.** Read the opening summary of *Water Harvesting at the Single-Crystal Level*. Mark the physical specimen, the technique and the comparator behind the rate claim. Write three sentences for your own study. In the first, define the specimen and state what averaging across particles would obscure. In the second, name the measurement that resolves this ambiguity. In the third, connect the observed difference to the physical scale actually probed. A single-crystal measurement and a packed-bed measurement answer different questions even when their chemical formulas match.
+### Highly Active and Stable Single-Atom Cu Catalysts Supported by a Metal–Organic Framework
 
-**From algorithm to scientific decision.** Read the first two PDF pages of AIRES, then trace Figure 1 clockwise from an experimental result. Identify the recorded outcome, the decision rule and the experiment it changes. Apply the same exercise to an adsorption study. A new seed tests sampling variation, a changed charge assignment tests an interaction model, and a new source family tests transfer. Write the choice that separates your two explanations and state which outcome would change your next experiment.
+Abdel-Mageed et al., *Journal of the American Chemical Society* **2019**, 141, 5201-5210. Time-dependent vibrational spectra, Fig. 3. [Publication](https://doi.org/10.1021/jacs.8b11386) and [PDF page 5](https://yaghi.berkeley.edu/pdfPublications/19-SingleAtomCuMOF.pdf#page=5).
 
+Place the temporal evolution of the gas-phase signal beside the change in catalytic rate. Interpret activity and assignment of the copper environment using their respective measurements.
 
-[Download the full AIRES reading for the decision exercise](Rong-AIRES.pdf).
+### Pinpointing the Onset of Water Harvesting in Reticular Frameworks from Structure
 
+Nguyen et al., *ACS Central Science* **2025**, 11, 665-671. Definition of onset and its comparison with site descriptors, Fig. 4. [Publication](https://doi.org/10.1021/acscentsci.4c01878) and [PDF page 4](https://yaghi.berkeley.edu/pdfPublications/25Pinpoint.pdf#page=4).
 
-## From a source passage to an original paragraph
+Define the relative pressure marking onset before introducing the descriptor meant to predict it. A plotted agreement then has a named physical target.
 
-These examples show how an agent can apply a published paper’s organization to a different dataset. The paragraphs below are original teaching examples. The linked papers supply the reading passages.
+### Fast and selective CO2 capture from outdoor air by covalent organic frameworks
 
-**Water harvesting and the choice of comparator.** Read the opening and first adsorption figure of the water-harvesting study. Identify the structural change under the experimenter's control, then distinguish the onset of pore filling from the total amount of water adsorbed. In a new paragraph, give the comparator before interpreting the shift. [Water-harvesting study, full text](https://yaghi.berkeley.edu/pdfPublications/23WaterGPT.pdf)
+Zhou et al., *Nature Sustainability* **2026**, 9, 431-438. Kinetics, Fig. 3. [Publication](https://doi.org/10.1038/s41893-025-01735-1) and [PDF page 4](https://yaghi.berkeley.edu/pdfPublications/26COF1000.pdf#page=4).
 
-> Two frameworks can reach similar water loadings at high humidity while filling at different humidities. A comparison of onset requires the same temperature and a common definition of filling. Measuring both adsorption branches under those conditions would show whether the proposed substitution shifts the onset while preserving the accessible capacity.
+State which process is timed and at which temperature. The ability to regenerate quickly and the ability to retain gas describe distinct parts of a sorption cycle.
 
-**Iterative synthesis and the unit of discovery.** In the AIRES paper, locate the statement of the discovery objective and follow it to the treatment of distinct crystals. For a new active-learning study, name the independent observation and the budget before claiming efficiency. [AIRES, full text](Rong-AIRES.pdf)
+## Scientific decisions, evidence and computation
 
-> A synthesis campaign can improve the yield of a familiar phase while leaving the range of accessible structures unchanged. Counting distinct phases therefore answers a different chemical question from optimizing yield. Under a fixed experiment budget, a common diffraction criterion would allow the two acquisition strategies to be compared on the same endpoint.
+### ChatGPT Research Group for Optimizing the Crystallinity of MOFs and COFs
 
-**Crystallinity and experimental evidence.** Read the figure that places a search trajectory beside diffraction patterns. Trace a selected experiment to its observable. In your own study, put the evidence that could overturn the ranking beside the metric that produced it. [Crystallinity study, full text](https://yaghi.berkeley.edu/pdfPublications/23GPTGroup.pdf)
+Zheng et al., *ACS Central Science* **2023**, 9, 2161-2170. Experimental search, Fig. 3. [Publication](https://doi.org/10.1021/acscentsci.3c01087) and [PDF page 4](https://yaghi.berkeley.edu/pdfPublications/23GPTGroup.pdf#page=4).
 
-> A ranking based on equilibrium loading identifies reservoirs with a large calculated inventory. Its relevance to delivery depends on how much of the stored gas reaches the receiving phase. A time course of dissolved gas from the same preparation would connect the ranking to an experimentally accessible exposure history.
+Locate the smoothing window in the history of actual experiments. Follow the rank to the corresponding diffraction pattern before describing an improvement in the product.
+
+### Algorithmic iterative reticular synthesis of zeolitic imidazolate framework crystals
+
+Rong et al., *Nature Synthesis* **2025**, 5, 409-419. Discovery benchmark, Fig. 3. [Publication](https://doi.org/10.1038/s44160-025-00939-9) and [PDF page 5](https://yaghi.berkeley.edu/pdfPublications/25AIRES.pdf#page=5).
+
+A discovery count requires a definition of distinct products and a common experiment budget. Keep these conditions in the argument when comparing an iterative policy with random selection.
+
+### Synthesis of Highly Crystalline Covalent Organic Frameworks Using Large Language Models
+
+Wang et al., *Journal of the American Chemical Society* **2026**, 148, 10094–10104. Conclusions after the two-cycle demonstration. [Publication](https://doi.org/10.1021/jacs.5c23233) and [PDF page 8](https://yaghi.berkeley.edu/pdfPublications/26LFAST.pdf#page=8).
+
+Return from the particular synthesis to the distinct jobs of generating experimental evidence and revising a plan. A list of tools would omit the dependency between the cycles.
+
+### Large language models for reticular chemistry
+
+Zheng et al., *Nature Reviews Materials* **2025**, 10, 369-381. Perspective, evidence extraction and Fig. 3. [Publication](https://doi.org/10.1038/s41578-025-00772-8) and [PDF page 6](https://yaghi.berkeley.edu/pdfPublications/25LLMRetChem.pdf#page=6).
+
+Scope the field to be extracted before choosing a model or prompt. Treat this article as a perspective on methods when a sentence calls for a measured result in a specific material.

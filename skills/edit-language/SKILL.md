@@ -37,3 +37,7 @@ Use a distinctive transition at most once in a typical paper. During revision, s
 | Formulate a discriminating test | it is conceivable that, it is plausible that, it remains unclear whether, in response to | State which observable would separate the competing explanations. |
 
 Expressions such as *hitherto*, *a previously unrecognized role of* and *in a manner not possible otherwise* require a precise comparison with earlier work. A method can be described as *heuristic*, *bottom-up* or *path-dependent* when the algorithm, construction sequence or ordering experiment warrants that term. Delete a transition when the chemical subject already carries the reader from one sentence to the next.
+
+## House language checks
+
+In new formal prose, avoid *leverage, delve, notably, excels, seamlessly, pivotal, imperative, sharpen* and *preliminary* unless the author requests the term or its exact technical meaning warrants it. Preserve quoted titles and exact technical names. Avoid a routine Although opener and a rhetorical declaration followed by a colon. Use paragraph-based enumeration with parallel (i), (ii) and (iii), introduced grammatically without a colon. Sentences, headings, annotations, chemical abbreviations and reference titles have different functions. Apply the length rules to formal prose. [Annotated sentences](../../writing-examples/README.md) and [complete vocabulary examples](../../writing-examples/vocabulary.md).

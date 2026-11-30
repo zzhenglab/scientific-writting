@@ -17,7 +17,7 @@ Write the comparison and independent unit above the data table before opening a 
 
 Use a white 6.5-inch canvas, Arial 8 pt text, independent bold lowercase 12 pt panel letters, 0.7 pt axis frames and 3 pt major ticks. Place letters at a consistent inset. Keep descriptive panel titles, explanatory headlines and decorative text out of plotting areas. Put measurement conditions in a legend or axis when they help interpretation. Align the actual plot boxes, including colorbars and marginal distributions. Use a common physical figure width across the article and SI.
 
-**Scheme 1** uses indigo #56669E, periwinkle #728AB9, lavender #9A9AB9, teal #50B9AE, mauve #CEA2B5, pink #F5B5BF, peach #F5CCBC and gold #F5DDB5. Retain MOF/COF marker identity across figures. For three gases use NO indigo, CO mauve and H₂S teal. Small pale symbols need a darker edge. Check a grayscale print. Use gradients for subtle grouping or depth. Reserve uncertainty shading for a defined interval supported by data.
+**Scheme 1** uses indigo #56669E, periwinkle #728AB9, lavender #9A9AB9, teal #50B9AE, mauve #CEA2B5, pink #F5B5BF, peach #F5CCBC and gold #F5DDB5. Retain MOF/COF marker identity across figures. In the GasoPhore example use NO indigo, CO mauve and H₂S teal. Small pale symbols need a darker edge. Check a grayscale print. Use gradients for subtle grouping or depth. Reserve uncertainty shading for a defined interval supported by data.
 
 ![Population scatter and marginals](../../assets/population.png)
 
@@ -36,3 +36,5 @@ Use a white 6.5-inch canvas, Arial 8 pt text, independent bold lowercase 12 pt p
 **Show repeatability.** Give all three panels the same round axis and recovery scale. The pale bands show the range of panel means across two starting conditions. They describe sensitivity to initialization. A confidence interval for independent material families would require a different analysis. Keep a numerical baseline visible even when it wins.
 
 Run the [plotting example](../../examples/plot.py) from its directory after installing Matplotlib, NumPy and Pillow and making Arial available. It writes an editable SVG, a 3900-pixel-wide PNG at 600 dpi and a PDF. Inspect the final exported images and the actual Word or PDF placement. Confirm that labels survive reduction, marginal axes align and structures fit inside their panels.
+
+For a new plate, select an [illustrated example by data type](../../figure-examples/README.md). The [schematic skill](../draw-schematics/SKILL.md) covers research and chemical arrows. The [export checker](../../examples/check_artwork.py) measures the delivered pair at publication width. Inspect the installed regular and bold Arial faces. If a substitute is authorized, record the actual typeface and inspect the new text extents.
