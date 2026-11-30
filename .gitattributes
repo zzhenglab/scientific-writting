@@ -3,3 +3,6 @@
 *.png binary
 *.svg text -whitespace
 *.ris text -whitespace
+# Preserve the original supporting-data files and their line endings.
+examples/atlas-data/*.aif -text -whitespace
+examples/atlas-data/*.cif -text

@@ -58,7 +58,65 @@
 </tbody>
 </table>
 <h2 id="color-schemes-and-graphic-examples">Color schemes and graphic examples</h2>
-<p>The same paired NO and CO loadings appear in four views. <strong>(a)</strong> Each point represents one framework. <strong>(b)</strong> The cumulative curves show the fraction below a given uptake. <strong>(c)</strong> Boxes compare the medians and interquartile ranges. <strong>(d)</strong> Bin counts reveal where points overlap. Panels a–d use Schemes 1–4, respectively. <a href="examples/paired-loadings.csv">Framework-level data</a>.</p>
+<p>Use the <strong>a–z graphic atlas</strong> to choose a comparison before choosing its colors. Panels <strong>a–m</strong> are crops from four Yaghi-group papers in <em>ACS Central Science</em> and <em>Nature Synthesis</em>. Panels <strong>n–z</strong> are new drawings from framework screening data, deposited water-isotherm calculations and crystal coordinates. Select a plate to inspect it at full size. The <a href="figure-examples/graphic-atlas.html">panel-by-panel guide</a> identifies every source, variable, color and drawing treatment.</p>
+<h3 id="published-figures-am">Published figures, a–m</h3>
+<p><a href="assets/gallery/atlas-a-f.svg"><img loading="lazy" src="assets/gallery/atlas-a-f.png" alt="Published panels a–f. Stacked PXRD, water adsorption branches, synthesis radar, log-scale bars, temperature isobars and cycling." /></a></p>
+<p><strong>a–f.</strong> Put the preparation label at the quiet end of its diffraction trace (<strong>a</strong>). Use filled and open symbols for the branches of an isotherm and reserve the same color for the same preparation (<strong>b</strong>). In the isobars, direct material labels and a separate pressure key let the reader decode two variables at once (<strong>e</strong>). <a href="https://doi.org/10.1021/acscentsci.3c01087">Zheng et al., Figures 3 and 5</a> and <a href="https://doi.org/10.1021/acscentsci.3c00018">Hanikel et al., Figure 2</a>.</p>
+<p><a href="assets/gallery/atlas-g-m.svg"><img loading="lazy" src="assets/gallery/atlas-g-m.png" alt="Published panels g–m. Pore surfaces and molecular graphs, coordination environments, layered nets, reward curves, linker space, crystal microscopy and molecular density insets." /></a></p>
+<p><strong>g–m.</strong> Align the skeletal pore drawing with its space-filling view (<strong>g</strong>). Keep the same projection when comparing aluminum–linker environments (<strong>h</strong>). The reward plot puts the quantitative reference above the curves (<strong>j</strong>). Compare two placements of the chemistry: outside a crowded scatter plot (<strong>k</strong>) and inside the empty portion of each density plot (<strong>m</strong>). All published crops retain their original colors. <a href="https://doi.org/10.1021/acscentsci.4c01878">Nguyen et al., Figure 1</a>, <a href="https://doi.org/10.1021/acscentsci.3c00018">Hanikel et al., Figure 3</a>, <a href="https://doi.org/10.1038/s44160-025-00939-9">Rong et al., Figures 2–4</a>, <a href="figure-examples/graphic-atlas.html#reading-published-artwork">attribution and CC BY 4.0 terms</a>.</p>
+<h3 id="new-drawings-nz">New drawings, n–z</h3>
+<p><a href="assets/gallery/atlas-n-s.svg"><img loading="lazy" src="assets/gallery/atlas-n-s.png" alt="New panels n–s. A Sankey, ring, lollipops, radar comparison, annotated count heatmap and half-violin with box and individual points." /></a></p>
+<p><strong>n–s.</strong> Six views of the same 1,581 frameworks answer different questions. Follow the 29 frameworks that move from low NO to high CO loading and the 33 that move the other way (<strong>n</strong>). Read the absolute difference as a population fraction (<strong>o</strong>) or retain its sign on a common zero baseline (<strong>p</strong>). Inspect individual classification metrics (<strong>q</strong>), quartile counts (<strong>r</strong>) or the spread within each gas (<strong>s</strong>). Only the dots in <strong>s</strong> are subsampled. <a href="examples/paired-loadings.csv">Data</a> and <a href="figure-examples/graphic-atlas.html#drawing-from-data">panel definitions</a>.</p>
+<p><a href="assets/gallery/atlas-t-z.svg"><img loading="lazy" src="assets/gallery/atlas-t-z.png" alt="New panels t–z. Cumulative curves and inset, paired differences, simulated PXRD, water sorption, pressure intervals, aluminum coordination and a pressure-normalization scheme." /></a></p>
+<p><strong>t–z.</strong> An inset enlarges the low-loading region (<strong>t</strong>), while plotting each paired difference against its mean reveals outliers (<strong>u</strong>). Two configurations of MOF-LA2-1 give similar calculated diffraction patterns (<strong>v</strong>), yet their simulated water loadings cross 0.30 g/g at distinct pressures (<strong>w, x</strong>). The colored intervals show the spacing of the sampled pressures. A local Al–O view uses the deposited coordinates (<strong>y</strong>), and the normalization scheme identifies the pressure reference used in these calculations (<strong>z</strong>). <a href="https://doi.org/10.1021/acscentsci.3c00018.s002">Source data and terms</a> and <a href="examples/graphic_atlas.py">rebuild script</a>.</p>
+<h3 id="palette-roles-and-drawing-details">Palette roles and drawing details</h3>
+<table>
+<thead>
+<tr>
+  <th>Element</th>
+  <th>Choice at manuscript size</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Background and text</td>
+  <td>White field, charcoal ink <code>#283038</code>, 0.7 pt frame <code>#4D535B</code>. Keep the darkest marks for quantities or chemical identities.</td>
+  <td>a, v</td>
+</tr>
+<tr>
+  <td>Curve and symbol</td>
+  <td>A condition keeps its color in both curves and interval endpoints. Circle/square or full/open symbols give a second visual cue.</td>
+  <td>b, w, x</td>
+</tr>
+<tr>
+  <td>Fill and edge</td>
+  <td>Use a pale fill beneath a darker mark. Use a white edge between sectors and neutral stems beneath percentile endpoints.</td>
+  <td>o, p</td>
+</tr>
+<tr>
+  <td>Quantitative color</td>
+  <td>Give counts one light-to-dark scale with a labeled colorbar. Switch text to white where dark cells require it.</td>
+  <td>r</td>
+</tr>
+<tr>
+  <td>Shade and transparency</td>
+  <td>Distinguish a statistical envelope, overlap of individual points, a pressure-grid interval and the transparent face of a polyhedron. State the meaning in the caption.</td>
+  <td>j, u, w, y</td>
+</tr>
+<tr>
+  <td>Annotation and inset</td>
+  <td>Anchor a leader to the measured feature. Place a chemical key outside dense data or a magnified view inside genuinely empty plot space.</td>
+  <td>k, t, y</td>
+</tr>
+<tr>
+  <td>Box, arrow and gradient</td>
+  <td>In the normalization scheme, blend 4% to 26% pigment from upper left to lower right inside a 0.7 pt outline. Keep the operation and its direction legible in dark ink.</td>
+  <td>z</td>
+</tr>
+</tbody>
+</table>
+<p>The same paired NO and CO loadings appear in four additional palette examples. <strong>(a)</strong> Each point represents one framework. <strong>(b)</strong> The cumulative curves show the fraction below a given uptake. <strong>(c)</strong> Boxes compare the medians and interquartile ranges. <strong>(d)</strong> Bin counts reveal where points overlap. Panels a–d use Schemes 1–4, respectively. <a href="examples/paired-loadings.csv">Framework-level data</a>.</p>
 <p><a href="assets/gallery/paired-palette-comparison.svg"><img loading="lazy" src="assets/gallery/paired-palette-comparison.png" alt="Paired framework loadings shown as a scatter plot, cumulative curves, box plots and a count map" /></a></p>
 <table>
 <thead>

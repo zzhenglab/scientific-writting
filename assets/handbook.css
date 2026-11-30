@@ -23,3 +23,5 @@ nav a{text-decoration:none}nav a:hover,nav a:focus-visible{text-decoration:under
 .figure-zoom{display:block;cursor:zoom-in}.figure-zoom:focus-visible{outline:2px solid #294fa4}
 [hidden]{display:none!important}
 @media(max-width:720px){.figure-grid{grid-template-columns:1fr}.reference-figure img{height:auto;max-height:440px}.home main>table:first-of-type{display:table}.home main>table:first-of-type img{max-height:140px}nav{padding-inline:1rem}}
+
+.home img[src*="/atlas-"]{width:min(100%,760px);height:auto;max-height:none;margin:1.2rem auto}

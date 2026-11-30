@@ -7,6 +7,8 @@ description: Choose plots, draw scientific schematics, apply Scheme 1 and export
 
 For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](../../figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
 
+For a short figure request, open the [a–z graphic atlas](../../figure-examples/graphic-atlas.md). Match one observable comparison to a source panel or a runnable drawing. For diffraction and isotherms, use the [instrument conventions](references/pxrd-sorption.md) before placing the legend.
+
 Write the comparison and independent unit above the data table before opening a plotting tool. A scatter plot shows association, a paired plot shows change within a specimen, a spatial map locates an interaction, and an acquisition trajectory shows what was known after each round.
 
 | Scientific question | Figure and encoding | Verification |

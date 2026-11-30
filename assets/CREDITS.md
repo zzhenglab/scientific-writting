@@ -1,5 +1,7 @@
 # Illustration and article credits
 
+The [a–z atlas credits](../figure-examples/graphic-atlas.md) give source figures, crop adaptations, authors and licenses. Panels a–m use CC BY 4.0 sources. The deposited Hanikel AIF and CIF inputs for panels v–z carry their own CC BY-NC 4.0 terms.
+
 | Artwork in this guide | Source and adaptation |
 | --- | --- |
 | COF pore surfaces and molecular graphs, computed adsorption sites | Ha L. Nguyen et al., *Pinpointing the Onset of Water Harvesting in Reticular Frameworks from Structure*, ACS Central Science, 2025. Crops from Figures 1 and 3 remove surrounding text. [Published article](https://yaghi.berkeley.edu/pdfPublications/25Pinpoint.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |

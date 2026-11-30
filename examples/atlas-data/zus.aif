@@ -1,0 +1,45 @@
+data_H2O_ZUS(w)-trans,trans_MOF-LA2-1_298K
+_exptl_adsorptive XLYOFNOQVPJJNP-UHFFFAOYSA-N
+_exptl_adsorptive_name H2O
+_exptl_temperature 298
+_sample_material_id ZUS(w)-trans,trans_MOF-LA2-1
+_units_temperature K
+_units_pressure Pa
+_units_loading 'g per g'
+_isotherm_type absolute
+_forcefield_adsorptive 'TIP4P'
+_forcefield_adsorbent 'UFF/TraPPE'
+_force_field_mixingrule 'Lorentz-Berthelot'
+_exptl_operator 'Saumil Chheda'
+_sample_size '3x2x2 supercell Al96O480N192C672H480'
+_simulation_method 'NpT Gibbs ensemble Monte Carlo'
+_simulation_date 2022-12-27
+_simulation_code 'MCCCS-MN'
+
+loop_
+_adsorp_pressure
+_adsorp_p0
+_adsorp_amount
+_adsorp_amount_uncertainty
+45.40	4540	0.0377	0.0002
+113.50	4540	0.0407	0.0001
+231.54	4540	0.0425	0.0001
+349.58	4540	0.0443	0.0001
+467.62	4540	0.0454	0.0001
+581.12	4540	0.0468	0.0001
+699.16	4540	0.0489	0.0002
+817.20	4540	0.0504	0.0001
+930.70	4540	0.0524	0.0001
+1048.74	4540	0.0548	0.0002
+1166.78	4540	0.0564	0.0005
+1280.28	4540	0.062	0.003
+1398.32	4540	0.438	0.008
+1584.46	4540	0.604	0.003
+1725.20	4540	0.608	0.002
+1865.94	4540	0.625	0.002
+2052.08	4540	0.640	0.001
+2188.28	4540	0.642	0.004
+2329.02	4540	0.645	0.002
+2796.64	4540	0.660	0.003
+3495.80	4540	0.684	0.003
+4194.96	4540	0.694	0.001

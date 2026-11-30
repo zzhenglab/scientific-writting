@@ -1,5 +1,7 @@
 # Scientific figure gallery
 
+The [a–z guide](graphic-atlas.md) pairs thirteen published crops with thirteen original plots and structural examples. Open the [four illustrated plates](../README.md#color-schemes-and-graphic-examples) to compare marks, curves, shading, insets and legends.
+
 Choose a plate by the evidence in hand. Start with a [published figure](published-figures.md) for the chemical comparison or an [original laboratory design board](design-boards.md) for its palette, layout and structural detail. The executable plates below connect those decisions to measurements, molecular graphs and coordinates. The [submitted reference collection](submissions.md) preserves the original order, source and corresponding public artwork for every supplied image. The [source credits](../assets/CREDITS.md) identify published material. Use the exported SVG for editing and the 600 dpi PNG for placement.
 
 ## Reproduce a plate

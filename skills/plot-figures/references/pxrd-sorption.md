@@ -22,4 +22,30 @@ In the JACS LAMOF study, Figure 4a,b compares single-linker parents, an observed
 
 For the laboratory adaptation start with a 0.7 pt four-sided frame, 3 pt ticks, 0.8 pt stacked diffraction traces and 1.2 pt isotherm lines with 4 pt markers. These are handbook settings. Inspect the weakest peak, open marker centers and right-hand experiment labels at the final 6.5-inch plate width. Use indigo and teal for two preparations, or distinct marker shapes and a darker outline when additional pastel series overlap. Keep a shaded humidity window lighter than the observations. [Shared plotting style](../../../examples/figure_style.py) and [color panels](../../../README.md#color-schemes-and-graphic-examples)
 
+## Drawing positions and branch conventions
+
+| Element | Laboratory default at 6.5 inches | Scientific check |
+| --- | --- | --- |
+| Axes | Four-sided 0.7 pt frame, 3 pt outward major ticks, white interior and 8 pt Arial. Match axes rectangles and x limits across comparable preparations. | State angular range and radiation for diffraction. Distinguish pressure in bar, relative pressure P/P₀ and relative humidity in percent. Give the adsorbate, temperature and uptake basis in the labels or caption. |
+| Stacked PXRD | Plot in 0.8 pt strokes. Keep offsets explicit. Start the trace identifier at x = 0.97 in axes coordinates, right-aligned just above its baseline. Preserve the angular positions of all reflections. | Reserve space past the final peak or label outside the frame if a weak reflection lies under the identifier. State the normalization. Keep intensity counts on a numerical axis when absolute intensity is being compared. |
+| Isotherm symbols | Start with 1.2 pt connectors, 4 pt markers and 0.6 pt marker edges. For measured branches of one preparation use the same hue and shape, filled on adsorption and open on desorption. Preserve acquisition order. | Show the branches actually acquired. For calculated samples with reported uncertainties, use a separate marker/line key and identify the method. A calculated mixture in the LAMOF example is a continuous comparison curve. |
+| Isotherm key | Start at (0.03, 0.98) in axes fractions, frameless and anchored upper left. A low-pressure step or plateau may occupy this area. In w the empty lower-right corner (0.97, 0.03) fits the two-entry key. For crowded series use a shared key outside the data rectangle. | Inspect all markers and both endpoints at final placed size. With several preparations and two branches, a small shared branch key plus preparation colors or short labels reduces repetition. |
+| Inset and shaded interval | Use an inset only where it explains a configuration, model or pressure interval. Keep structural drawings clear of both branches. Use a bounded, pale vertical interval behind the data with a stated definition. | In atlas w the 13% tints cover only the two sampled pressures bracketing a specified loading. A comparison of model and experiment must identify each separately. |
+
+The [source-to-drawing atlas](../../../figure-examples/graphic-atlas.md) pairs published panels a and b with new calculated panels v and w. Use the [PXRD and sorption artists](../../../examples/diffraction_sorption.py) to apply trace, branch and legend conventions directly. The four-sided frame and export settings come from the [shared style module](../../../examples/figure_style.py).
+
+For two measured branches of one preparation, give the artist the original pressure and loading arrays in acquisition order. With the shared style active and `ax` prepared, the following two calls produce one keyed pair.
+
+```python
+from diffraction_sorption import corner_key, isotherm_trace
+
+for branch, pressure, loading in [
+    ("adsorption", p_ads, q_ads),
+    ("desorption", p_des, q_des),
+]:
+    isotherm_trace(ax, pressure, loading, branch=branch, label=branch.capitalize(),
+                   color="#56669E", marker="o")
+corner_key(ax, "upper left")
+```
+
 **Example Results wording.** “Preparations with similar crystallinity indices gave different water uptakes, prompting a comparison of the pore volume accessible to nitrogen.” Use this wording when the paired measurements establish the comparison. **Example caption wording.** “Nitrogen and water sorption isotherms of MOF-321 and MOF-322 prepared under the indicated synthesis conditions.” Add the temperatures and branch key wherever the axes and legend leave them unspecified.
