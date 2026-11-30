@@ -108,3 +108,5 @@ Choose a phrase for its function and the evidence it requires. A distinctive exp
 | empirical | The empirical relation was fitted to this linker series and evaluated on a separate source family. |
 | aforementioned | Name the reference phase directly when the aforementioned preparation could refer to more than one specimen. |
 | one can consider | One can consider a second measurement at the point where the predicted dissolved concentrations diverge. |
+
+Use **hitherto** once in the prose of **Concluding Remarks**. Identify what the earlier observation or analysis could establish. The other distinctive expressions in this collection remain selective choices.

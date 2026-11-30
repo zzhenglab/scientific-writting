@@ -1,38 +1,102 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Supporting Information layout | Scientific writing</title><link rel="stylesheet" href="../assets/handbook.css"></head><body><nav><a href="../index.html">Scientific writing</a><a href="../figure-examples/index.html">Gallery</a><a href="../writing-examples/index.html">Sentences</a><a href="../reading/index.html">Published papers</a><a href="../references/index.html">References</a><a href="https://github.com/zzhenglab/scientific-writting">GitHub</a></nav><main><h1 id="supporting-information-layout">Supporting Information layout</h1>
-<p>Use the existing MOFinder-style title block, current author order, affiliations and corresponding author. Place the contents on the first page, under the title block. Generate page numbers from the final document. Start every numbered section on a new page.</p>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Editable manuscript and Supporting Information templates | Scientific writing</title><link rel="stylesheet" href="../assets/handbook.css"></head><body><nav><a href="../index.html">Scientific writing</a><a href="../figure-examples/index.html">Gallery</a><a href="../writing-examples/index.html">Sentences</a><a href="../reading/index.html">Published papers</a><a href="../references/index.html">References</a><a href="https://github.com/zzhenglab/scientific-writting">GitHub</a></nav><main><h1 id="editable-manuscript-and-supporting-information-templates">Editable manuscript and Supporting Information templates</h1>
+<p>Download the <a href="acs-manuscript.docx">ACS manuscript in Word</a> and <a href="supporting-information.docx">MOFinder-style Supporting Information in Word</a>. The <a href="acs-manuscript.pdf">article proof</a> and <a href="supporting-information.pdf">SI proof</a> show their pagination. Start a new document from a copy. For an existing article, apply the relevant styles to the latest author-edited file and preserve its live Zotero citations.</p>
+<h2 id="article-and-associated-material">Article and associated material</h2>
+<p>The manuscript uses the lab’s ACS Perspective as its typographic exemplar. The page is US Letter with one-inch margins. The 22-point Times New Roman title, italic author line, 12-point affiliations and double-spaced body reproduce the hierarchy of the supplied Word file. Affiliation numbers and the correspondence mark use native superscript runs. Use sentence case for descriptive subsection headings and <strong>Concluding Remarks</strong> for the final scientific section. Include <em>hitherto</em> once in its prose, identifying the earlier measurement, assumption or state of knowledge to which it refers.</p>
+<p>After Concluding Remarks, include <strong>■ ASSOCIATED CONTENT</strong>, the <strong>Supporting Information</strong> subheading and the free-of-charge statement with the actual ACS article link. Describe each deposited file in its own paragraph, ending with its format. A PDF entry can name the synthesis, characterization and computational sections actually supplied. A ZIP entry can name the structure coordinates, force-field inputs or machine-readable isotherms actually deposited. Follow with <strong>Data Availability Statement</strong>, <strong>■ AUTHOR INFORMATION</strong> (Corresponding Author, Authors, Author Contributions and Notes), <strong>■ ACKNOWLEDGMENT</strong> and <strong>■ REFERENCES</strong>. Populate funding, author roles and disclosures from the authors’ approved information. The MOF-LA2-1 paper provides a published example of the PDF and ZIP descriptions. <a href="https://doi.org/10.1021/acscentsci.3c00018">ACS article and associated files</a>.</p>
+<p>A data statement should identify where the reader can obtain the data and code supporting the findings. Cite a release, DOI or accession after verifying that its files resolve. The electrochemistry article illustrates this pairing of supplementary data and code. Its published GitHub link resolves to EChem-Explorations. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11795713/">Published Data Availability Statement</a> and <a href="https://github.com/zach-zhiling-zheng/EChem-Explorations">study code and datasets</a>.</p>
+<h2 id="body-cross-references-in-word">Body cross-references in Word</h2>
 <table>
 <thead>
 <tr>
-  <th>Section</th>
-  <th>What belongs here</th>
-  <th>Last item in section</th>
+  <th>Location</th>
+  <th>Example</th>
+  <th>Run color</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>S1. Materials and experimental procedures</td>
-  <td>Preparation, activation, sample identity, evidence of phase and assay conditions</td>
-  <td>Characterization figures</td>
+  <td>Main article, main or supporting figure/table</td>
+  <td>Figure 1, Figures 2a–c, Table 3, Figure S100, Table S2</td>
+  <td><strong>#294FA4</strong></td>
 </tr>
 <tr>
-  <td>S2. Computational methods</td>
-  <td>Coordinate source, charge model, software, units, sampling and qualification</td>
-  <td>Validation tables followed by supporting figures</td>
+  <td>Main article, named SI section</td>
+  <td>(Supporting Information, Section S1)</td>
+  <td><strong>#294FA4</strong>, including both parentheses</td>
 </tr>
 <tr>
-  <td>S3. Statistical comparisons and independent evaluation</td>
-  <td>Independent units, pairing, exclusions, failures, controls, uncertainty and negative results</td>
-  <td>Secondary comparisons</td>
+  <td>Supporting Information, main or supporting figure/table and section</td>
+  <td>Figure 1, Figure S1, Table S2, Section S3</td>
+  <td><strong>#000000</strong></td>
 </tr>
 <tr>
-  <td>S4. Data and code availability</td>
-  <td>Persistent links, versions, essential retrieval or execution command</td>
-  <td>References cited in the SI</td>
+  <td>Caption or table identifier</td>
+  <td><strong>Figure S1.</strong> or <strong>Table S1.</strong></td>
+  <td>Black, bold identifier followed by regular black text</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Table S1.</strong> Chemical identities and preparation conditions for the samples in the paired comparison.</p>
-<p><strong>Figure S1.</strong> Diffraction measurements for the activated and recovered framework. (a) Activated powder. (b) Recovered powder measured using the same wavelength.</p>
-<p>In Word, bold only the identifier. Place table headings above tables and each supporting figure at the end of its relevant section. Use actual super- and subscript runs in chemical formulas, affiliations and exponents. Keep long logs and individual file hashes in the repository. Preserve qualification criteria and failed scientific comparisons in the SI.</p>
+<p>Write the full parenthetical reference in the article before applying the color. Color belongs to the complete reference, including the number, range and panel suffix. A Zotero citation number serves a different purpose and retains its citation style. Use the <a href="../examples/word_references.py">cross-reference formatter</a> on a copy when the correction affects an entire Word document.</p>
+<pre><code class="language-sh">python examples/word_references.py article.docx article-proof.docx --kind main
+python examples/word_references.py supplement.docx supplement-proof.docx --kind si
+python examples/word_references.py article-proof.docx --kind main --check
+</code></pre>
+<h2 id="supporting-information">Supporting Information</h2>
+<p>Place the centered title block, authors, affiliations, correspondence and linked Table of Contents on page S1. Main text is 12-point Times New Roman, justified, at 1.15 line spacing with 6 points after each paragraph. Underline descriptive method subheads. Begin every numbered section on a new page. The centered footer combines a literal S with a native PAGE field. Page labels in the dotted contents combine S with PAGEREF fields linked to the section bookmarks. To update an existing document, select the body in Word and press F9. A repagination test moved the third section from S4 to S5 and changed its heading. Both the title and page in the contents followed the edit. When adding a section, bookmark its heading, duplicate a contents row and point its REF and PAGEREF fields to the new bookmark. Keep the document’s actual page numbers.</p>
+<table>
+<thead>
+<tr>
+  <th>Section in the editable template</th>
+  <th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Section S1. General Methods and Materials</td>
+  <td>Chemicals, Analytical Techniques, Computational Methods. Identify newly measured, retrieved and calculated evidence.</td>
+</tr>
+<tr>
+  <td>Section S2. Synthetic Procedures</td>
+  <td>Sample preparation, identity, isolation, activation and yield.</td>
+</tr>
+<tr>
+  <td>Section S3. Computational Study of [Framework]</td>
+  <td>Coordinates, chemical state, numerical methods, relevant physical controls and convergence.</td>
+</tr>
+<tr>
+  <td>Section S4. Scanning Electron Microscopy</td>
+  <td>Specimen preparation, imaging conditions and scale.</td>
+</tr>
+<tr>
+  <td>Section S5. Single-Crystal X-Ray Diffraction Analysis</td>
+  <td>Collection, refinement, disorder and structure deposition.</td>
+</tr>
+<tr>
+  <td>Section S6. Powder X-Ray Diffraction Analysis</td>
+  <td>Wavelength, specimen state, angular interval, assignments and model comparison.</td>
+</tr>
+<tr>
+  <td>Section S7. Thermogravimetric Analysis</td>
+  <td>Atmosphere, mass basis, flow, heating program and transitions.</td>
+</tr>
+<tr>
+  <td>Section S8. Nitrogen Sorption Analysis</td>
+  <td>Activation, temperature, pressure and pore analysis.</td>
+</tr>
+<tr>
+  <td>Section S9. Water Sorption Analysis</td>
+  <td>Water activity, calibration, equilibration, cycling and normalization.</td>
+</tr>
+<tr>
+  <td>Section S10. References</td>
+  <td>Sources actually cited in the SI, in the selected journal style.</td>
+</tr>
+</tbody>
+</table>
+<p>For a computational study, keep its scientific sequence legible by naming sections for structure preparation, adsorption methods, numerical controls, molecular or biochemical models, independent evaluation, data availability and references, as applicable. Include input conditions that govern replication. For periodic calculations this can include the coordinate source, atoms or cell fixed during relaxation, electronic method, boundary conditions and convergence thresholds. In a simulation of vapor uptake, identify the ensemble, treatment of the reservoir, guest model, framework charges, equilibration and derivation of uncertainty. An experimentally established structure, a modeled preparation and a refined structure need separate identifiers when they describe different objects. Source-specific functional choices, instrument models and sweep ranges belong only to the study that used them. <a href="https://knowledge.uchicago.edu/record/5686/files/oc3c00018_si_001.pdf">Published SI, Sections S1–S3</a>.</p>
+<p>Place a formal <strong>Table Sx.</strong> heading above each table and each figure at the end of its section. Begin the caption with a concise noun phrase or identifying sentence, followed by (a), (b) and subsequent panel descriptions in order. Bold only the identifier. Keep captions free of citations and place source attribution in the adjacent text or an appropriate credit line when required. State atom colors and any omitted atoms when a structural image requires a key. Use native superscripts and subscripts for isotopes, formulas, affiliations and exponents.</p>
+<p><strong>Figure S1.</strong> Powder diffraction patterns for the paired preparations. (a) Activated material. (b) Recovered material measured under the same conditions.</p>
+<p><strong>Table S1.</strong> Identity and preparation of the specimens used for characterization.</p>
+<p>The <a href="../examples/word_templates.py">generator</a> reproduces the two editable files using the measured lab styles. The teaching <a href="worked-report.html">report with figures</a> illustrates a paper developed from released observations.</p>
 </main></body></html>

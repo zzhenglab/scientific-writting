@@ -17,7 +17,7 @@ Choose the verb from the evidence. **Measured** refers to an instrument reading.
 
 These are options in the lab’s editorial vocabulary. Use a distinctive expression once per manuscript when it earns its place. An occasional second use can be justified by context. Read the [published passages](../../reading/README.md) to see how chemical nouns and evidence carry the argument.
 
-Additional options include *hitherto, herein, yet, indeed, hence, thereby, considering, conceptually, nevertheless, in response to, empirically, subtle, adaptive, anisotropic, rendering, amenable, stochastic, augmented, aligned, post hoc,* and *a previously unrecognized role of*. Reserve *unambiguously* for an observation that actually resolves the alternatives. Replace *synergistic* with a defined comparison whenever the study measures an interaction. A *path-dependent* effect requires evidence that changing the order of operations changes the outcome.
+Additional options include *herein, yet, indeed, hence, thereby, considering, conceptually, nevertheless, in response to, empirically, subtle, adaptive, anisotropic, rendering, amenable, stochastic, augmented, aligned, post hoc,* and *a previously unrecognized role of*. Reserve *unambiguously* for an observation that actually resolves the alternatives. Replace *synergistic* with a defined comparison whenever the study measures an interaction. A *path-dependent* effect requires evidence that changing the order of operations changes the outcome.
 
 In new manuscript prose, use sentences of at least seven words and avoid consecutive sentences shorter than ten. Vary sentence length through the science. Keep the first sentence of a Results paragraph connected to its argument. Avoid question marks, em dashes, stacked qualifications, promotional adjectives and chronological lab-log narration. Omit the stock constructions “neither … nor,” “not only … but also,” “not … but,” “rather,” and “rather than” as contrast devices. Section headings, axis labels, units and panel identifiers follow their own shorter forms.
 
@@ -26,7 +26,7 @@ In new manuscript prose, use sentences of at least seven words and avoid consecu
 
 ## Choose a word for a specific inference
 
-Use a distinctive transition at most once in a typical paper. During revision, search the whole manuscript for its other occurrences and keep the one that makes the relationship clearest. The following expressions belong to the lab’s optional editorial vocabulary. The source readings illustrate scientific argumentation across many authors.
+Use a distinctive transition at most once in a typical paper. During revision, search the whole manuscript for its other occurrences and keep the one that makes the relationship clearest. The following expressions guide word choice. The Concluding Remarks rule below governs *hitherto*. The source readings illustrate scientific argumentation across many authors.
 
 | Purpose | Other expressions to consider | Editorial test |
 | --- | --- | --- |
@@ -41,3 +41,11 @@ Expressions such as *hitherto*, *a previously unrecognized role of* and *in a ma
 ## House language checks
 
 In new formal prose, avoid *leverage, delve, notably, excels, seamlessly, pivotal, imperative, sharpen* and *preliminary* unless the author requests the term or its exact technical meaning warrants it. Preserve quoted titles and exact technical names. Avoid a routine Although opener and a rhetorical declaration followed by a colon. Use paragraph-based enumeration with parallel (i), (ii) and (iii), introduced grammatically without a colon. Sentences, headings, annotations, chemical abbreviations and reference titles have different functions. Apply the length rules to formal prose. [Annotated sentences](../../writing-examples/README.md) and [complete vocabulary examples](../../writing-examples/vocabulary.md).
+
+## Scientific confidence and continuity
+
+Read the first three sentences of the Abstract and Introduction aloud. Identify the change in chemical understanding before editing individual words. When a draft opens by defending familiar methods or anticipating an objection, put the scientific relationship first and move methodological context to the claim it informs. Replace generic cautions with the identity, condition, observable or unresolved inference that matters. Retain inconvenient measurements, alternate explanations and qualifications that affect the conclusion.
+
+Read successive paragraph ends and beginnings together. A measured composition can motivate a gas comparison. Ambiguous spectroscopy can motivate an isotopic control. Name that connection. Delete interchangeable transition words and repeated explanations that a method was conventional. Mark unsupported priority or superiority claims for a source check.
+
+Every section headed **Concluding Remarks** must include **hitherto** in its body. Anchor it to a documented earlier measurement or an earlier stage of the present analysis. Other distinctive expressions are optional and usually earn a single use. [Original examples by writing function](../../writing-examples/scientific-argument.md).

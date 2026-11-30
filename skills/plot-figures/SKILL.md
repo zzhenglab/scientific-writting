@@ -38,3 +38,22 @@ Use a white 6.5-inch canvas, Arial 8 pt text, independent bold lowercase 12 pt p
 Run the [plotting example](../../examples/plot.py) from its directory after installing Matplotlib, NumPy and Pillow and making Arial available. It writes an editable SVG, a 3900-pixel-wide PNG at 600 dpi and a PDF. Inspect the final exported images and the actual Word or PDF placement. Confirm that labels survive reduction, marginal axes align and structures fit inside their panels.
 
 For a new plate, select an [illustrated example by data type](../../figure-examples/README.md). The [schematic skill](../draw-schematics/SKILL.md) covers research and chemical arrows. The [export checker](../../examples/check_artwork.py) measures the delivered pair at publication width. Inspect the installed regular and bold Arial faces. If a substitute is authorized, record the actual typeface and inspect the new text extents.
+
+## Read fill and edge from the original
+
+Open the exact submitted example by number through the [source index](../../figure-examples/submissions.md). Pick one visual variable per scientific distinction. A darker edge can keep a low-opacity categorical fill legible. Opposed hues identify categories, ordered lightness encodes an ordered quantity, and a translucent band encodes an interval only if its definition follows from the data. Reserve element and charge colors for their chemical meaning. Check the selected outline on white and on the actual fill. Inspect overlap, legend keys, axes and isolated panel letters at 6.5 inches. Plate 20 demonstrates a faint method-colored background, and plate 8 fills an experimentally defined area. The caption identifies the quantity encoded by each fill.
+
+## Color pairings in the supplied figures
+
+| Scientific use | How to draw it in the lab palette | Original to inspect |
+| --- | --- | --- |
+| Identify MOF and COF observations | Pair indigo #56669E with teal #50B9AE. Pair hue with circle and triangle so both classes remain distinguishable in grayscale. | Submitted plate 1, scheme board |
+| Place an apparatus or domain inside a workflow | Use periwinkle #728AB9 for its outline and a light tint of the same hue for its interior. Keep the label in dark ink. Use a slightly darker side face only for a surface receding in depth. | Plate 18, reactor, and plate 19, task rows |
+| Compare method trajectories | Keep the method color on the measured line and vary its dash or marker independently. A white-to-tint background can identify a panel. A data-derived band needs its own definition and independent units. | Plate 20, acquisition histories |
+| Trace a chemical change | Carry a single hue from the actual edited atom or bond to the corresponding label. Keep unchanged atoms and bonds neutral. Retain formal charge signs. A pale region can locate a site without implying a concentration field. | Plates 5, 7 and 9, molecule-to-framework and species diagrams |
+| Identify an integrated quantity | Use a thin edge on the measured trace and a lower-opacity fill only between the trace and the stated baseline or inlet level. Preserve a common scale. | Plate 8, breakthrough curves |
+| Compare a dilute region with a crowded region | Use a monotonic lightness scale for density and a labeled colorbar. Preserve the sign and zero of a difference with a diverging map when the measurements support that interpretation. | Plate 1, heatmap and contours |
+
+For a test rendering on white, a 15% sRGB tint of #56669E gives #E6E8F0 and a 25% tint of #50B9AE gives #D3EEEB when each channel is rounded to its nearest integer. These values are lab examples. The supplied works have their own palettes. Keep a solid stroke when a pale fill crosses another region. Alpha compositing changes the visible result at overlaps. The existing `transparent_wash` function in the [shared style module](../../examples/figure_style.py) creates an editable vector tint from white. Read the [original plate](../../figure-examples/submissions.md) before choosing the effect.
+
+In a ball-and-stick scene, distinguish categorical chart colors from elemental color conventions. Oxygen is often red, nitrogen blue and sulfur yellow. The lab also uses oxygen pink, carbon light gray, nitrogen green and sulfur yellow when identified in the caption. Use the palette actually rendered, specify the metal and hydrogen treatment when relevant, and retain the same radii and element key across a structural comparison.

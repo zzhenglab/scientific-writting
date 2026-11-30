@@ -5,6 +5,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from docx import Document
 from docx.shared import Inches, Pt
+from word_references import format_doc
 from figure_style import COLORS, frame, panel, save, set_style
 
 HERE=Path(__file__).resolve().parent
@@ -61,4 +62,6 @@ figure("effect-thresholds.png","Magnitude and direction of the loading contrast.
        "(a) Number of preparations exceeding each absolute threshold by direction. (b) Fraction favoring CO among preparations retained at that threshold.",2)
 doc.add_heading("References",1)
 doc.add_paragraph("1. Zheng Lab. GasoPhore, release v1.1.0, computational data. https://github.com/zzhenglab/GasoPhore/tree/v1.1.0/data")
-doc.save(TEMPLATES/"worked-report.docx")
+output = TEMPLATES / "worked-report.docx"
+doc.save(output)
+format_doc(output, output, "main")

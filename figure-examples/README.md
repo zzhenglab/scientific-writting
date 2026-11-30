@@ -157,3 +157,5 @@ A sampled molecular pose describes an individual configuration. An optimized pos
 ![Deposited gas-binding environments compared with their local heme surroundings](../assets/heme-sites.png)
 
 Use the pale protein ribbon to orient the reader. Use detailed heme, metal and ligand atoms to identify the site. The linked examples identify the deposited components as NO in 8HBH, CMO in 1DWR and H2S in 5UCU. A deposited component label alone cannot resolve its protonation in solution. [PyMOL scene](../examples/heme.pml), [ChimeraX scene](../examples/pocket.cxc) and [source records](../assets/CREDITS.md).
+
+For reference matching, open the [actual submitted plates](submissions.md). Use their fills, outlines, color assignments and visual hierarchy to inform the new figure. The private gallery also contains the laboratory icon artboards.

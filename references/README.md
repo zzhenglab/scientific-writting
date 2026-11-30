@@ -25,3 +25,5 @@ In a paper about scientific agents or reticular chemistry, around 10% of the bib
 | AutoSchema | Schema induction and evidence-grounded extraction from materials literature | Thermodynamic parameters of the materials mentioned in an extracted passage |
 
 For publication-level metadata across the writing collection, import the [28-record RIS file](../reading/published-papers.ris). AutoSchema is a conference proceeding. Its publisher-registered DOI is 10.1145/3770855.3817812. [ACM record](https://dl.acm.org/doi/10.1145/3770855.3817812).
+
+**Integrating Machine Learning and Large Language Models to Advance Exploration of Electrochemical Reactions.** This primary study connects literature extraction, electrochemical measurements and matched optimization histories. Use it for the specific tasks or measured comparisons it reports. Its artwork provides submitted plates 18–20. [Article](https://doi.org/10.1002/anie.202418074) and [verified code repository](https://github.com/zach-zhiling-zheng/EChem-Explorations).

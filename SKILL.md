@@ -17,3 +17,11 @@ Start by identifying the requested deliverable, the strongest supported chemical
 In the Introduction, establish the chemical problem before its investigation. Open the second paragraph with **Herein** and use parallel (i), (ii) and (iii) where the contributions merit enumeration. Build Results paragraphs around a chemical observation and the comparison it motivates. End with **Concluding Remarks**. Place detailed methods and secondary evidence in the SI.
 
 Use 6.5-inch publication figures, Arial at 8 pt, independent bold lowercase panel letters at 12 pt, editable SVG and 600 dpi PNG. Keep the assay, structural model or sampled population identifiable. A source crop, a conditional calculation and a new measurement each have a different evidential role. Verify the exported figures and the document in which they appear.
+
+## Preserve a scientific argument across revisions
+
+Start with the chemical relationship the evidence makes accessible. In the Abstract name its consequence. In the Introduction identify the comparison required to examine it. In Concluding Remarks return to the evidence and the resulting opportunity, using **hitherto** once with a specific earlier comparison. Keep the author's established sentences, section structure and live citations wherever the update permits. Establish prior work or a model boundary where it affects a claim. Preserve failed predictions and meaningful uncertainties alongside the interpretation they change.
+
+Before delivery, read the last sentence of each Results paragraph with the first sentence of the next. Identify which observation drives the next question. Locate the strongest competing explanation and its discriminating measurement. Trace that reasoning through the exported figure and the compiled article. [Worked scientific arguments](writing-examples/scientific-argument.md) and [final verification](skills/verify-manuscript/SKILL.md).
+
+For visual analysis, open the [original figure source](figure-examples/submissions.md) and inspect its use of outline, fill, depth and scientific color. For Word, start with the [editable templates](templates/supporting-information.md). In the article, references to main or supporting figures and tables and the entire parenthetical **(Supporting Information, Section S1)** use **#294FA4**. Figure, table and section references in the SI use black.

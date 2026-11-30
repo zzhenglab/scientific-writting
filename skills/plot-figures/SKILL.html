@@ -49,4 +49,50 @@
 <p><strong>Show repeatability.</strong> Give all three panels the same round axis and recovery scale. The pale bands show the range of panel means across two starting conditions. They describe sensitivity to initialization. A confidence interval for independent material families would require a different analysis. Keep a numerical baseline visible even when it wins.</p>
 <p>Run the <a href="../../examples/plot.py">plotting example</a> from its directory after installing Matplotlib, NumPy and Pillow and making Arial available. It writes an editable SVG, a 3900-pixel-wide PNG at 600 dpi and a PDF. Inspect the final exported images and the actual Word or PDF placement. Confirm that labels survive reduction, marginal axes align and structures fit inside their panels.</p>
 <p>For a new plate, select an <a href="../../figure-examples/index.html">illustrated example by data type</a>. The <a href="../draw-schematics/SKILL.html">schematic skill</a> covers research and chemical arrows. The <a href="../../examples/check_artwork.py">export checker</a> measures the delivered pair at publication width. Inspect the installed regular and bold Arial faces. If a substitute is authorized, record the actual typeface and inspect the new text extents.</p>
+<h2 id="read-fill-and-edge-from-the-original">Read fill and edge from the original</h2>
+<p>Open the exact submitted example by number through the <a href="../../figure-examples/submissions.html">source index</a>. Pick one visual variable per scientific distinction. A darker edge can keep a low-opacity categorical fill legible. Opposed hues identify categories, ordered lightness encodes an ordered quantity, and a translucent band encodes an interval only if its definition follows from the data. Reserve element and charge colors for their chemical meaning. Check the selected outline on white and on the actual fill. Inspect overlap, legend keys, axes and isolated panel letters at 6.5 inches. Plate 20 demonstrates a faint method-colored background, and plate 8 fills an experimentally defined area. The caption identifies the quantity encoded by each fill.</p>
+<h2 id="color-pairings-in-the-supplied-figures">Color pairings in the supplied figures</h2>
+<table>
+<thead>
+<tr>
+  <th>Scientific use</th>
+  <th>How to draw it in the lab palette</th>
+  <th>Original to inspect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Identify MOF and COF observations</td>
+  <td>Pair indigo #56669E with teal #50B9AE. Pair hue with circle and triangle so both classes remain distinguishable in grayscale.</td>
+  <td>Submitted plate 1, scheme board</td>
+</tr>
+<tr>
+  <td>Place an apparatus or domain inside a workflow</td>
+  <td>Use periwinkle #728AB9 for its outline and a light tint of the same hue for its interior. Keep the label in dark ink. Use a slightly darker side face only for a surface receding in depth.</td>
+  <td>Plate 18, reactor, and plate 19, task rows</td>
+</tr>
+<tr>
+  <td>Compare method trajectories</td>
+  <td>Keep the method color on the measured line and vary its dash or marker independently. A white-to-tint background can identify a panel. A data-derived band needs its own definition and independent units.</td>
+  <td>Plate 20, acquisition histories</td>
+</tr>
+<tr>
+  <td>Trace a chemical change</td>
+  <td>Carry a single hue from the actual edited atom or bond to the corresponding label. Keep unchanged atoms and bonds neutral. Retain formal charge signs. A pale region can locate a site without implying a concentration field.</td>
+  <td>Plates 5, 7 and 9, molecule-to-framework and species diagrams</td>
+</tr>
+<tr>
+  <td>Identify an integrated quantity</td>
+  <td>Use a thin edge on the measured trace and a lower-opacity fill only between the trace and the stated baseline or inlet level. Preserve a common scale.</td>
+  <td>Plate 8, breakthrough curves</td>
+</tr>
+<tr>
+  <td>Compare a dilute region with a crowded region</td>
+  <td>Use a monotonic lightness scale for density and a labeled colorbar. Preserve the sign and zero of a difference with a diverging map when the measurements support that interpretation.</td>
+  <td>Plate 1, heatmap and contours</td>
+</tr>
+</tbody>
+</table>
+<p>For a test rendering on white, a 15% sRGB tint of #56669E gives #E6E8F0 and a 25% tint of #50B9AE gives #D3EEEB when each channel is rounded to its nearest integer. These values are lab examples. The supplied works have their own palettes. Keep a solid stroke when a pale fill crosses another region. Alpha compositing changes the visible result at overlaps. The existing <code>transparent_wash</code> function in the <a href="../../examples/figure_style.py">shared style module</a> creates an editable vector tint from white. Read the <a href="../../figure-examples/submissions.html">original plate</a> before choosing the effect.</p>
+<p>In a ball-and-stick scene, distinguish categorical chart colors from elemental color conventions. Oxygen is often red, nitrogen blue and sulfur yellow. The lab also uses oxygen pink, carbon light gray, nitrogen green and sulfur yellow when identified in the caption. Use the palette actually rendered, specify the metal and hydrogen treatment when relevant, and retain the same radii and element key across a structural comparison.</p>
 </main></body></html>

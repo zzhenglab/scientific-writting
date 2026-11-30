@@ -34,3 +34,11 @@ Use sentence case for descriptive subsections, such as *Pore geometry and gas up
 When revising an author-edited Word document, use the latest saved edition as the baseline. Replace the smallest passage affected by a new result. Verify surrounding paragraphs, figures, bibliography fields and author order. Treat a preferred main-text length of roughly 4,000 words as a drafting target when the author and journal permit it.
 
 Use the [section library](../../writing-examples/paragraphs.md) for experimental, computational and agent examples. Before Concluding Remarks, one or two sentences can name the boundary of the finding and the experiment that resolves it.
+
+## Originality and the progression of evidence
+
+Choose a scientific concept that can be stated in terms of identifiable chemical entities, a relationship and an observation. A paper on postsynthetic chemistry, for instance, can begin with the difficulty of preserving crystal order during a bond transformation. The measurement of bond conversion then leads directly to a separate test of structural retention. A history of commonly used methods has little explanatory work to do in that opening. State a claimed priority only when the literature and precise scope justify it.
+
+Draft the Abstract, opening paragraphs and Concluding Remarks together. At the end of each, the reader should know what can now be investigated and which evidence earns that conclusion. Use **hitherto** in every Concluding Remarks paragraph sequence, ordinarily once, for an explicit earlier comparison. In Results, place essential controls and conditions adjacent to the claims they support. Tie a consequential uncertainty to the measurement that would resolve it. Consolidate secondary qualifications without repeating them in the opening, Discussion and conclusion.
+
+For each paragraph transition write down the observation that changes the next experiment or interpretation. Compare the opening and ending of successive paragraphs, then remove any transition that merely advances a chronology. Work from the [thirteen writing functions](../../writing-examples/scientific-argument.md), [full-paper reading paths](../../reading/README.md) and the [Word and SI templates](../../templates/supporting-information.md).

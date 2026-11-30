@@ -181,3 +181,5 @@ Each row is an original teaching example. Its conditions and outcomes illustrate
 | The experiment opens new horizons. | The matched structural series permits future substitutions to be evaluated against a common pore geometry. | State a concrete next investigation. |
 | The design is explainable. | The local intervention identifies which chemical assignment changes the predicted ordering and supplies an experimental test of that assignment. | Connect interpretation to a measurement. |
 | The results were promising. | A change in storage capacity can now be followed through release, partition and reporter response using separately measured quantities. | Close the scientific chain. |
+
+The [scientific argument collection](scientific-argument.md) pairs 39 sentence revisions and four paragraph revisions with primary passages for close reading.

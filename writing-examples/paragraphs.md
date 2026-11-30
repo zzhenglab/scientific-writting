@@ -62,8 +62,8 @@ The release and conversion rates exchange roles in a fit to the reporter trace, 
 
 ## Concluding Remarks for an adsorption study
 
-Following the guest from its first contact with the pore surface to collective filling identifies two chemical decisions in the design of an adsorbent. Locating the first sites constrains the onset of adsorption, while preserving the space around those sites permits growth of the adsorbed phase. An isoreticular substitution that changes their separation offers a direct experimental test of this distinction.
+Following the guest from its first contact with the pore surface to collective filling identifies two chemical decisions in the design of an adsorbent. Locating the first sites constrains the onset of adsorption, while preserving the space around those sites permits growth of the adsorbed phase. An isoreticular substitution that changes the separation of these sites offers a way to distinguish two contributions hitherto combined in the bulk filling curve.
 
 ## Concluding Remarks for an agentic study
 
-An agent can make a useful scientific choice even when a numerical policy finds the same high-loading material. The difference emerges when two chemical explanations survive the initial screen and the next measurement must separate them. Evaluating that choice against independent evidence gives experimental design and candidate discovery distinct, testable endpoints.
+An agent can make a useful scientific choice even when a numerical policy finds the same high-loading material. The difference emerges when two chemical explanations survive the initial screen and the next measurement must separate them. An independent test of that choice separates two outcomes hitherto scored together, the quality of experimental design and the recovery of a candidate.

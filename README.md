@@ -32,3 +32,5 @@ Browse the [submitted figures](figure-examples/submissions.md) or choose an exam
 **Before** “We then tested the mechanism.” **After** “The residual intensity at low angle prompted us to compare stacking models against the same diffraction pattern.”
 
 The [image credits](assets/CREDITS.md) identify original artwork and reuse terms. The source plates carry their published colors and lettering. New figures use the laboratory standard.
+
+Open the [39 scientific sentence revisions and four paragraph revisions](writing-examples/scientific-argument.md), the [35 additional revisions tied to 35 papers](reading/README.md), the [original figure index](figure-examples/submissions.md), or the [downloadable ACS manuscript and SI templates](templates/supporting-information.md).

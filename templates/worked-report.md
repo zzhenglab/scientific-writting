@@ -16,7 +16,7 @@ The positive relation between the two loadings extended across the reported popu
 
 ## Concluding Remarks
 
-The sign of a paired difference describes which gas has the larger predicted inventory, while the magnitude determines whether a preparation enters a screen for a consequential contrast. A second calculation at higher precision could therefore target materials with sizable differences in either direction.
+The sign of a paired difference describes which gas has the larger predicted inventory, while the magnitude determines whether a preparation enters a screen for a consequential contrast. Among preparations hitherto grouped by the sign of the difference, an effect-size threshold identifies candidates for a more precise calculation.
 
 ## Document and data
 

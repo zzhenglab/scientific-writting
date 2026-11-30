@@ -9,6 +9,7 @@ from zipfile import ZipFile
 W="{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 PROHIBITED={
     "stock contrast":r"\b(?:neither\b[^.!?]{0,150}\bnor|not only\b[^.!?]{0,220}\bbut also|not\b[^.!?;]{1,95},?\s+but\b|rather than|rather,)",
+    "review preemptive qualification":r"\b(?:it is (?:important|necessary) to (?:emphasize|acknowledge) that|we (?:readily )?acknowledge that our approach|as (?:a|the) reviewer might)\b",
     "routine Although opener":r"(?:^|[.!?]\s+)Although\b",
     "house vocabulary":r"\b(?:leverage|delve|notably|excels|seamlessly|pivotal|imperative|sharpen|preliminary)\b",
     "rhetorical punctuation":r"[?—]",
@@ -24,7 +25,12 @@ NUMBER=re.compile(r"\d(?:\.\d+)?\s*(?:%|mmol|mol\b|ppm|bar\b|kPa|Å|mg\b|K\b|fra
 CAPTION=re.compile(r"^(?:Figure|Fig\.|Table|Scheme)\s+S?\d+[.\s]",re.I)
 HEADINGS={"abstract","introduction","results","discussion","results and discussion","methods",
           "concluding remarks","conclusion","conclusions","references","bibliography","acknowledgments",
-          "acknowledgements","associated content","supporting information","data availability"}
+          "acknowledgements","acknowledgment","associated content","supporting information","data availability",
+          "data availability statement","author information","notes","author contributions"}
+
+
+def heading_text(text):
+    return re.sub(r"^(?:[■▪]\s*|(?:section\s+)?\d+(?:\.\d+)*[.)]?\s+)", "", text.strip(), flags=re.I).strip().casefold()
 
 
 def paragraphs(path):
@@ -37,7 +43,7 @@ def paragraphs(path):
             text="".join(n.text or "" for n in p.iter(W+"t")).strip()
             code=" ".join(n.text or "" for n in p.iter(W+"instrText"))
             code+=" "+" ".join(n.get(W+"instr","") for n in p.iter(W+"fldSimple"))
-            heading=name.startswith(("heading","title","subtitle")) or text.lower() in HEADINGS
+            heading=name.startswith(("heading","title","subtitle")) or heading_text(text) in HEADINGS
             yield i,text,"heading" if heading else name,("ZOTERO_ITEM" in code)
     else:
         fence=False;body=[];start=0
@@ -67,11 +73,17 @@ def sentences(text):
 
 def inspect(path):
     notes=[];seen=defaultdict(list);prev=None
+    closings = {}
+    closing = None
     for loc,raw,role,field in paragraphs(path):
         if not raw:continue
-        if role=="heading" or raw.lower() in HEADINGS:
-            if raw.lower() in {"references","bibliography"}:break
-            if raw.lower() in {"conclusion","conclusions"}:notes.append((loc,"use the lab heading Concluding Remarks"))
+        label = heading_text(raw)
+        if role=="heading" or label in HEADINGS:
+            if label in {"references","bibliography"}:break
+            closing = loc if label == "concluding remarks" else None
+            if closing is not None:
+                closings[closing] = False
+            if label in {"conclusion","conclusions"}:notes.append((loc,"use the lab heading Concluding Remarks"))
             prev=None
             continue
         plain=raw.replace("**","").strip()
@@ -80,6 +92,8 @@ def inspect(path):
         if plain.startswith("$") or re.match(r"^\(?[A-Z][a-z]?\d*(?:\([^)]+\))?\s*=",plain):continue
         text=re.sub(r"`[^`]*`|“[^”]+”|\"[^\"]+\"","quoted",plain)
         text=re.sub(r"\[([^\]]+)\]\([^)]+\)",r"\1",text)
+        if closing is not None and re.search(r"\bhitherto\b", text, re.I):
+            closings[closing] = True
         units=sentences(text)
         for sentence in units:
             for desc,pat in PROHIBITED.items():
@@ -97,6 +111,9 @@ def inspect(path):
             notes.append((loc,"trace quantitative claim to data, a figure, or a primary citation"))
         if re.search(r"\b(?:previous studies|has been reported|published measurements|the literature)\b",text,re.I) and not(field or CITATION.search(raw)):
             notes.append((loc,"verify the literature claim and its citation"))
+    for loc, present in closings.items():
+        if not present:
+            notes.append((loc,"include hitherto in the Concluding Remarks prose with a specific earlier comparator"))
     for phrase,locations in seen.items():
         if len(locations)>1:notes.append((locations[-1],f"review repeated '{phrase}' ({len(locations)} occurrences)"))
     return notes

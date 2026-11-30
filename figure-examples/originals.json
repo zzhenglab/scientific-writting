@@ -1,0 +1,197 @@
+[
+  {
+    "id": 1,
+    "title": "Palette and plot board"
+  },
+  {
+    "id": 2,
+    "title": "From molecules to oxide clusters",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/25RetChemPPF.pdf",
+    "page": 2,
+    "bounds_pt": [
+      120.8,
+      62.8,
+      457,
+      336.8
+    ]
+  },
+  {
+    "id": 3,
+    "title": "MOF-5 pore and nitrogen isotherm",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/25RetChemPPF.pdf",
+    "page": 5,
+    "bounds_pt": [
+      110.8,
+      62.8,
+      506.8,
+      231.8
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Pore environment and humid carbon capture",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/25RetChemPPF.pdf",
+    "page": 8,
+    "bounds_pt": [
+      90.9,
+      460.1,
+      487,
+      660.2
+    ]
+  },
+  {
+    "id": 5,
+    "title": "COF-999 building blocks and sorption sites",
+    "source": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-08080-x/MediaObjects/41586_2024_8080_Fig1_HTML.png"
+  },
+  {
+    "id": 6,
+    "title": "Surface contact and polymer threading",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/24WeavingPolymer.pdf",
+    "page": 2,
+    "bounds_pt": [
+      214,
+      48,
+      558,
+      423
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Coordination node, modification routes and free amines",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/24WaterDAC.pdf",
+    "page": 2,
+    "bounds_pt": [
+      53.5,
+      60.4,
+      553.4,
+      357.3
+    ]
+  },
+  {
+    "id": 8,
+    "title": "MOF-808 breakthrough under humidity and cycling",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/24WaterDAC.pdf",
+    "page": 6,
+    "bounds_pt": [
+      53.5,
+      60.4,
+      553.4,
+      350.6
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Humidity-dependent species assignments and solid-state NMR",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/24WaterDAC.pdf",
+    "page": 7,
+    "bounds_pt": [
+      53.5,
+      60.4,
+      553.4,
+      338
+    ]
+  },
+  {
+    "id": 10,
+    "title": "COF-284 and COF-285 diffraction and stacking",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/24CarbonCOF.pdf",
+    "page": 2,
+    "bounds_pt": [
+      51,
+      60,
+      555,
+      504
+    ],
+    "also_submitted_as": [
+      11
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Linker mutation, structural edits and model evaluation",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/23WaterGPT.pdf",
+    "page": 3,
+    "bounds_pt": [
+      51.5,
+      60.4,
+      555.5,
+      468.4
+    ]
+  },
+  {
+    "id": 13,
+    "title": "LAMOF filling steps and operating tradeoffs",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/23WaterGPT.pdf",
+    "page": 7,
+    "bounds_pt": [
+      67,
+      60,
+      545,
+      420
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Search history, experimental patterns and synthesis variables",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/23GPTGroup.pdf",
+    "page": 4,
+    "bounds_pt": [
+      52.2,
+      60.4,
+      554.7,
+      368.8
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Reticular ChemScope, ChemNavigator and ChemExecutor",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/23GPT521.pdf",
+    "page": 3,
+    "bounds_pt": [
+      64.6,
+      59.8,
+      530.6,
+      436.8
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Operating window and section of a water harvester",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/23MOFwaterdevice.pdf",
+    "page": 2,
+    "bounds_pt": [
+      40,
+      51,
+      556,
+      528
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Copper site and time-on-stream CO oxidation",
+    "source": "https://yaghi.berkeley.edu/pdfPublications/19-SingleAtomCuMOF.pdf",
+    "page": 1,
+    "bounds_pt": [
+      315.5,
+      295,
+      555.5,
+      411.1
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Electrochemical reactor, evidence extraction and prediction",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11795713.1/ANIE-64-e202418074-g001.jpg"
+  },
+  {
+    "id": 19,
+    "title": "Research tasks, feedback and measured performance",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11795713.1/ANIE-64-e202418074-g003.jpg"
+  },
+  {
+    "id": 20,
+    "title": "Campaign histories and substrate-specific outcomes",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11795713.1/ANIE-64-e202418074-g004.jpg"
+  }
+]
