@@ -137,3 +137,20 @@ Replace a general claim of scalability with the actual scales demonstrated. Iden
 
 
 [Download the full AIRES reading for the decision exercise](Rong-AIRES.pdf).
+
+
+## From a source passage to an original paragraph
+
+These examples show how an agent can apply a published paper’s organization to a different dataset. The paragraphs below are original teaching examples. The linked papers supply the reading passages.
+
+**Water harvesting and the choice of comparator.** Read the opening and first adsorption figure of the water-harvesting study. Identify the structural change under the experimenter's control, then distinguish the onset of pore filling from the total amount of water adsorbed. In a new paragraph, give the comparator before interpreting the shift. [Water-harvesting study, full text](https://yaghi.berkeley.edu/pdfPublications/23WaterGPT.pdf)
+
+> Two frameworks can reach similar water loadings at high humidity while filling at different humidities. A comparison of onset requires the same temperature and a common definition of filling. Measuring both adsorption branches under those conditions would show whether the proposed substitution shifts the onset while preserving the accessible capacity.
+
+**Iterative synthesis and the unit of discovery.** In the AIRES paper, locate the statement of the discovery objective and follow it to the treatment of distinct crystals. For a new active-learning study, name the independent observation and the budget before claiming efficiency. [AIRES, full text](Rong-AIRES.pdf)
+
+> A synthesis campaign can improve the yield of a familiar phase while leaving the range of accessible structures unchanged. Counting distinct phases therefore answers a different chemical question from optimizing yield. Under a fixed experiment budget, a common diffraction criterion would allow the two acquisition strategies to be compared on the same endpoint.
+
+**Crystallinity and experimental evidence.** Read the figure that places a search trajectory beside diffraction patterns. Trace a selected experiment to its observable. In your own study, put the evidence that could overturn the ranking beside the metric that produced it. [Crystallinity study, full text](https://yaghi.berkeley.edu/pdfPublications/23GPTGroup.pdf)
+
+> A ranking based on equilibrium loading identifies reservoirs with a large calculated inventory. Its relevance to delivery depends on how much of the stored gas reaches the receiving phase. A time course of dissolved gas from the same preparation would connect the ranking to an experimentally accessible exposure history.

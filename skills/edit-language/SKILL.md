@@ -22,3 +22,18 @@ Additional options include *hitherto, herein, yet, indeed, hence, thereby, consi
 In new manuscript prose, use sentences of at least seven words and avoid consecutive sentences shorter than ten. Vary sentence length through the science. Keep the first sentence of a Results paragraph connected to its argument. Avoid question marks, em dashes, stacked qualifications, promotional adjectives and chronological lab-log narration. Omit the stock constructions “neither … nor,” “not only … but also,” “not … but,” “rather,” and “rather than” as contrast devices. Section headings, axis labels, units and panel identifiers follow their own shorter forms.
 
 **Line edit.** Draft wording might read “Interestingly, the remarkable system was able to successfully validate the surprising result.” Replace it with “An independent seed reproduced the ordering of the two framework loadings.” If the intervals overlap, state which ordering the data can resolve. Give the qualification once at the point where it changes the claim.
+
+
+## Choose a word for a specific inference
+
+Use a distinctive transition at most once in a typical paper. During revision, search the whole manuscript for its other occurrences and keep the one that makes the relationship clearest. The following expressions belong to the lab’s optional editorial vocabulary. The source readings illustrate scientific argumentation across many authors.
+
+| Purpose | Other expressions to consider | Editorial test |
+| --- | --- | --- |
+| Identify the boundary of a measurement | the extent to which, with respect to, inherently, subtle, ambiguity | State the independent variable, observable or unresolved parameter. |
+| Explain a feasible design choice | amenable, advantageous, in favor of, in lieu of, bespoke | Specify which operation the choice enables and the physical reason. |
+| Connect an observation to an explanation | attributable to, ascribed to, whereby, shed light on, accordingly | For causal language, identify the intervention or control. For a correlation, name both variables. |
+| Describe how a result was obtained | empirically, stochastic, adaptive, post hoc, coarse-grained | Identify the measurement, selection rule, scale or timing of the analysis. |
+| Formulate a discriminating test | it is conceivable that, it is plausible that, it remains unclear whether, in response to | State which observable would separate the competing explanations. |
+
+Expressions such as *hitherto*, *a previously unrecognized role of* and *in a manner not possible otherwise* require a precise comparison with earlier work. A method can be described as *heuristic*, *bottom-up* or *path-dependent* when the algorithm, construction sequence or ordering experiment warrants that term. Delete a transition when the chemical subject already carries the reader from one sentence to the next.
