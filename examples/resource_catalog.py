@@ -77,7 +77,7 @@ def resource_links(row):
 def design_gallery():
     rows = figure_rows("design")
     body = ["# Laboratory design boards",
-            "These 16 supplied AI-generated boards illustrate ring fills, structural insets and experimental layouts. Each entry identifies the measurements or coordinates needed to draw that example for a real study.",
+            "These 15 supplied AI-generated boards illustrate ring fills, structural insets and experimental layouts. Each entry identifies the measurements or coordinates needed to draw that example for a real study.",
             "Check chemical identities and numerical results against the original studies. [Published figures](published-figures.md), [seven laboratory palettes](../examples/palettes.json) and [board index](design-boards.json)."]
     for row in rows:
         body.extend([f'## {row["title"]}', f'![{row["title"]}](../{row.get("preview", row["image"])})',

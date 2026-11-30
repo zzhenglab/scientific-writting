@@ -1,18 +1,8 @@
 # Laboratory design boards
 
-These 16 supplied AI-generated boards illustrate ring fills, structural insets and experimental layouts. Each entry identifies the measurements or coordinates needed to draw that example for a real study.
+These 15 supplied AI-generated boards illustrate ring fills, structural insets and experimental layouts. Each entry identifies the measurements or coordinates needed to draw that example for a real study.
 
 Check chemical identities and numerical results against the original studies. [Published figures](published-figures.md), [seven laboratory palettes](../examples/palettes.json) and [board index](design-boards.json).
-
-## Choosing line, edge and fill colors
-
-![Choosing line, edge and fill colors](../assets/inspiration/color-library.png)
-
-Juxtaposes swatches with six applications to traces, heatmaps and structural views. Study the contrast between a dark mark, its pale fill and white space.
-
-**Required inputs.** A categorical or ordered variable and a color assignment for every series. Use the seven registered laboratory schemes in palettes.json for production.
-
-[Original supplied PNG](../assets/inspiration/color-library.png). [Agent skill](../skills/plot-figures/SKILL.md) and [example implementation](../examples/palettes.py).
 
 ## A metal node and competing capture products
 

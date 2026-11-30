@@ -22,25 +22,19 @@ The left image comes from the laboratory design collection. The right is Figure 
 
 ## Color schemes and graphic examples
 
-![Original laboratory design board showing color combinations, fills, edges and example plots](assets/inspiration/color-library.png)
+The same paired NO and CO loadings appear in four views. **(a)** Each point represents one framework. **(b)** The cumulative curves show the fraction below a given uptake. **(c)** Boxes compare the medians and interquartile ranges. **(d)** Bin counts reveal where points overlap. Panels a–d use Schemes 1–4, respectively. [Framework-level data](examples/paired-loadings.csv).
 
-The board above is the supplied visual reference. The seven handbook palettes below have their own numbering and downloadable color values. Select the scheme by the variable that color represents. [Exact palette values](examples/palettes.json).
+[![Paired framework loadings shown as a scatter plot, cumulative curves, box plots and a count map](assets/gallery/paired-palette-comparison.png)](assets/gallery/paired-palette-comparison.svg)
 
-| **1. Soft pastel** | **2. Bright warm** |
+| Scheme and editable example | Hex codes in palette order |
 | --- | --- |
-| [![Scheme 1 graphic examples](assets/gallery/palette-example-1.png)](assets/gallery/palette-example-1.svg) | [![Scheme 2 graphic examples](assets/gallery/palette-example-2.png)](assets/gallery/palette-example-2.svg) |
-
-| **3. Blue, gold and rose** | **4. Orange, teal and gray** |
-| --- | --- |
-| [![Scheme 3 graphic examples](assets/gallery/palette-example-3.png)](assets/gallery/palette-example-3.svg) | [![Scheme 4 graphic examples](assets/gallery/palette-example-4.png)](assets/gallery/palette-example-4.svg) |
-
-| **5. Scientific AI and experimental automation** | **6. Molecular reactivity and chemical selectivity** |
-| --- | --- |
-| [![Scheme 5 graphic examples](assets/gallery/palette-example-5.png)](assets/gallery/palette-example-5.svg) | [![Scheme 6 graphic examples](assets/gallery/palette-example-6.png)](assets/gallery/palette-example-6.svg) |
-
-| **7. Reticular chemistry and chemical transformations** |  |
-| --- | --- |
-| [![Scheme 7 graphic examples](assets/gallery/palette-example-7.png)](assets/gallery/palette-example-7.svg) |  |
+| [1. Soft pastel](assets/gallery/palette-example-1.svg) | `#F5DDB5` `#F5CCBC` `#F5B5BF` `#CEA2B5` `#9A9AB9` `#728AB9` `#56669E` `#50B9AE` |
+| [2. Bright warm](assets/gallery/palette-example-2.svg) | `#F9DB64` `#EFC8B9` `#ED867C` `#DD808A` `#794E83` |
+| [3. Blue, gold and rose](assets/gallery/palette-example-3.svg) | `#80AFBF` `#608595` `#DFC286` `#C07A92` `#E2C3C9` |
+| [4. Orange, teal and gray](assets/gallery/palette-example-4.svg) | `#E0977B` `#D17E5E` `#C0D7D6` `#9EC7C5` `#EFEEF1` `#D9D9D9` `#BBBABA` |
+| [5. Scientific AI and experimental automation](assets/gallery/palette-example-5.svg) | `#DCE4F2` `#90AAD3` `#5C80B8` `#F4C9C3` `#B4D9D6` `#D8DDE3` `#566180` |
+| [6. Molecular reactivity and chemical selectivity](assets/gallery/palette-example-6.svg) | `#FCE7AA` `#93B5D5` `#F3B0A1` `#A5C9C7` `#687DB4` `#D98A99` `#858585` |
+| [7. Reticular chemistry and chemical transformations](assets/gallery/palette-example-7.svg) | `#E9C6E5` `#CADDF3` `#83C9DE` `#79BDA7` `#F7E6A2` `#B9B9BE` `#414141` |
 
 ## PXRD and sorption examples
 
@@ -52,7 +46,7 @@ Both plates are from Zheng and colleagues’ *ChatGPT Research Group for Optimiz
 
 ## Find a reference
 
-Browse [16 original design boards](figure-examples/design-boards.md), [published figures with page-level credits](figure-examples/published-figures.md), [earlier supplied references](figure-examples/submissions.md), [35 published writing examples](reading/README.md), or [before-and-after sentences](writing-examples/README.md). Each visual entry identifies its scientific purpose, required inputs and reproduction workflow. Search the collection offline from the repository root. Use `--kind counterexample` to examine a rejected rendering and its diagnosis.
+Browse [15 original design boards](figure-examples/design-boards.md), [published figures with page-level credits](figure-examples/published-figures.md), [earlier supplied references](figure-examples/submissions.md), [35 published writing examples](reading/README.md), or [before-and-after sentences](writing-examples/README.md). Each visual entry identifies its scientific purpose, required inputs and reproduction workflow. Search the collection offline from the repository root. Use `--kind counterexample` to examine a rejected rendering and its diagnosis.
 
 ```sh
 python examples/resource_catalog.py "COFdraw ChemDraw bond thickness" --kind skill --limit 1

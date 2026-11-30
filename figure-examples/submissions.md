@@ -220,4 +220,4 @@ The lab’s editable Illustrator library has three artboards. Artboard 1 contain
 
 ## New public design references
 
-The subsequent submission adds [sixteen original PNG design boards](design-boards.md). These are available directly in the repository, including the transparent asset. The [published figure index](published-figures.md) locates primary artwork and rights separately from design references.
+The subsequent submission adds [fifteen available PNG design boards](design-boards.md). These are available directly in the repository, including the transparent asset. The [published figure index](published-figures.md) locates primary artwork and rights separately from design references.

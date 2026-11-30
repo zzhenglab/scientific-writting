@@ -1,15 +1,5 @@
 [
   {
-    "id": "color-library",
-    "title": "Choosing line, edge and fill colors",
-    "kind": "design",
-    "image": "assets/inspiration/color-library.png",
-    "lesson": "Juxtaposes swatches with six applications to traces, heatmaps and structural views. Study the contrast between a dark mark, its pale fill and white space.",
-    "inputs": "A categorical or ordered variable and a color assignment for every series. Use the seven registered laboratory schemes in palettes.json for production.",
-    "skill": "skills/plot-figures/SKILL.md",
-    "procedure": "examples/palettes.py"
-  },
-  {
     "id": "mof808-capture",
     "title": "A metal node and competing capture products",
     "kind": "design",
