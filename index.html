@@ -56,23 +56,81 @@
 </tr>
 </tbody>
 </table>
-<h2 id="pxrd-sorption-and-color-choice">PXRD, sorption and color choice</h2>
+<h2 id="color-schemes-and-graphic-examples">Color schemes and graphic examples</h2>
+<p><img loading="lazy" src="assets/inspiration/color-library.png" alt="Original laboratory design board showing color combinations, fills, edges and example plots" /></p>
+<p>The board above is the supplied visual reference. The seven handbook palettes below have their own numbering and downloadable color values. Select the scheme by the variable that color represents. <a href="examples/palettes.json">Exact palette values</a>.</p>
 <table>
 <thead>
 <tr>
-  <th>Laboratory Scheme 1 in use</th>
-  <th>Published water sorption comparison</th>
+  <th><strong>1. Soft pastel</strong></th>
+  <th><strong>2. Bright warm</strong></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td><img loading="lazy" src="assets/gallery/palette-example-1.png" alt="Soft pastel palette applied to scientific graphics" /></td>
-  <td><img loading="lazy" src="assets/published/hydrazide-2.jpg" alt="Water sorption branches of two frameworks at 25 °C" /></td>
+  <td><a href="assets/gallery/palette-example-1.svg"><img loading="lazy" src="assets/gallery/palette-example-1.png" alt="Scheme 1 graphic examples" /></a></td>
+  <td><a href="assets/gallery/palette-example-2.svg"><img loading="lazy" src="assets/gallery/palette-example-2.png" alt="Scheme 2 graphic examples" /></a></td>
 </tr>
 </tbody>
 </table>
-<p>For a diffraction refinement, give the measured profile, fit, difference and Bragg positions distinct visual roles. For sorption, use color for material identity and marker fill for branch. The published example at right uses this distinction to reveal a shift in pore filling. <a href="https://doi.org/10.1021/acscentsci.2c00398">Nguyen et al., Figure 2</a> and <a href="assets/CREDITS.html">image credits</a>.</p>
-<p>Use Scheme 1 indigo and teal for two materials. For a third series in a crowded panel, add a distinct marker and reserve pale colors for supporting marks. For comparisons against a neutral reference, Scheme 4 pairs orange and teal with gray. <a href="assets/gallery/palette-example-4.png">Scheme 4 examples</a> and <a href="skills/plot-figures/references/pxrd-sorption.html">PXRD and sorption drawing guide with wording examples</a>.</p>
+<table>
+<thead>
+<tr>
+  <th><strong>3. Blue, gold and rose</strong></th>
+  <th><strong>4. Orange, teal and gray</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="assets/gallery/palette-example-3.svg"><img loading="lazy" src="assets/gallery/palette-example-3.png" alt="Scheme 3 graphic examples" /></a></td>
+  <td><a href="assets/gallery/palette-example-4.svg"><img loading="lazy" src="assets/gallery/palette-example-4.png" alt="Scheme 4 graphic examples" /></a></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+  <th><strong>5. Scientific AI and experimental automation</strong></th>
+  <th><strong>6. Molecular reactivity and chemical selectivity</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="assets/gallery/palette-example-5.svg"><img loading="lazy" src="assets/gallery/palette-example-5.png" alt="Scheme 5 graphic examples" /></a></td>
+  <td><a href="assets/gallery/palette-example-6.svg"><img loading="lazy" src="assets/gallery/palette-example-6.png" alt="Scheme 6 graphic examples" /></a></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+  <th><strong>7. Reticular chemistry and chemical transformations</strong></th>
+  <th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="assets/gallery/palette-example-7.svg"><img loading="lazy" src="assets/gallery/palette-example-7.png" alt="Scheme 7 graphic examples" /></a></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="pxrd-and-sorption-examples">PXRD and sorption examples</h2>
+<table>
+<thead>
+<tr>
+  <th>Stacked PXRD profiles, Figure 3b</th>
+  <th>Nitrogen and water sorption, Figure 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="assets/published/crystallinity-3.png"><img loading="lazy" src="assets/published/crystallinity-3.png" alt="Selected diffraction patterns labeled by experiment" /></a></td>
+  <td><a href="assets/published/crystallinity-5.png"><img loading="lazy" src="assets/published/crystallinity-5.png" alt="MOF-321 and MOF-322 preparations compared across four isotherm panels" /></a></td>
+</tr>
+</tbody>
+</table>
+<p>Both plates are from Zheng and colleagues’ <em>ChatGPT Research Group for Optimizing the Crystallinity of MOFs and COFs</em> (CC BY 4.0). Follow individual preparations from their diffraction profiles to their nitrogen and water uptake. For mixed-linker water harvesting, use the LAMOF comparison with parent materials and the calculated mixture. <a href="https://doi.org/10.1021/acscentsci.3c01087">ACS Central Science paper</a>, <a href="https://yaghi.berkeley.edu/pdfPublications/23WaterGPT.pdf#page=7">JACS water-harvesting figures</a> and <a href="skills/plot-figures/references/pxrd-sorption.html">drawing instructions</a>.</p>
 <h2 id="find-a-reference">Find a reference</h2>
 <p>Browse <a href="figure-examples/design-boards.html">16 original design boards</a>, <a href="figure-examples/published-figures.html">published figures with page-level credits</a>, <a href="figure-examples/submissions.html">earlier supplied references</a>, <a href="reading/index.html">35 published writing examples</a>, or <a href="writing-examples/index.html">before-and-after sentences</a>. Each visual entry identifies its scientific purpose, required inputs and reproduction workflow. Search the collection offline from the repository root. Use <code>--kind counterexample</code> to examine a rejected rendering and its diagnosis.</p>
 <pre><code class="language-sh">python examples/resource_catalog.py &quot;COFdraw ChemDraw bond thickness&quot; --kind skill --limit 1

@@ -20,15 +20,35 @@ The left image comes from the laboratory design collection. The right is Figure 
 | Graphs, CIFs, PDBs or instrument records | [Structures](skills/render-structures/SKILL.md), [schematics](skills/draw-schematics/SKILL.md), [COFdraw workflow and ACS/Nature settings](skills/render-structures/references/cofdraw-schemes.md) | Identifiable molecules, crystals, local environments or a research workflow |
 | Word article, SI and references | [Captions](skills/caption-and-cite/SKILL.md), [Zotero](skills/manage-references/SKILL.md), [Word templates](templates/supporting-information.md) | Linked citations, section contents, callouts and publication proofs |
 
-## PXRD, sorption and color choice
+## Color schemes and graphic examples
 
-| Laboratory Scheme 1 in use | Published water sorption comparison |
+![Original laboratory design board showing color combinations, fills, edges and example plots](assets/inspiration/color-library.png)
+
+The board above is the supplied visual reference. The seven handbook palettes below have their own numbering and downloadable color values. Select the scheme by the variable that color represents. [Exact palette values](examples/palettes.json).
+
+| **1. Soft pastel** | **2. Bright warm** |
 | --- | --- |
-| ![Soft pastel palette applied to scientific graphics](assets/gallery/palette-example-1.png) | ![Water sorption branches of two frameworks at 25 °C](assets/published/hydrazide-2.jpg) |
+| [![Scheme 1 graphic examples](assets/gallery/palette-example-1.png)](assets/gallery/palette-example-1.svg) | [![Scheme 2 graphic examples](assets/gallery/palette-example-2.png)](assets/gallery/palette-example-2.svg) |
 
-For a diffraction refinement, give the measured profile, fit, difference and Bragg positions distinct visual roles. For sorption, use color for material identity and marker fill for branch. The published example at right uses this distinction to reveal a shift in pore filling. [Nguyen et al., Figure 2](https://doi.org/10.1021/acscentsci.2c00398) and [image credits](assets/CREDITS.md).
+| **3. Blue, gold and rose** | **4. Orange, teal and gray** |
+| --- | --- |
+| [![Scheme 3 graphic examples](assets/gallery/palette-example-3.png)](assets/gallery/palette-example-3.svg) | [![Scheme 4 graphic examples](assets/gallery/palette-example-4.png)](assets/gallery/palette-example-4.svg) |
 
-Use Scheme 1 indigo and teal for two materials. For a third series in a crowded panel, add a distinct marker and reserve pale colors for supporting marks. For comparisons against a neutral reference, Scheme 4 pairs orange and teal with gray. [Scheme 4 examples](assets/gallery/palette-example-4.png) and [PXRD and sorption drawing guide with wording examples](skills/plot-figures/references/pxrd-sorption.md).
+| **5. Scientific AI and experimental automation** | **6. Molecular reactivity and chemical selectivity** |
+| --- | --- |
+| [![Scheme 5 graphic examples](assets/gallery/palette-example-5.png)](assets/gallery/palette-example-5.svg) | [![Scheme 6 graphic examples](assets/gallery/palette-example-6.png)](assets/gallery/palette-example-6.svg) |
+
+| **7. Reticular chemistry and chemical transformations** |  |
+| --- | --- |
+| [![Scheme 7 graphic examples](assets/gallery/palette-example-7.png)](assets/gallery/palette-example-7.svg) |  |
+
+## PXRD and sorption examples
+
+| Stacked PXRD profiles, Figure 3b | Nitrogen and water sorption, Figure 5 |
+| --- | --- |
+| [![Selected diffraction patterns labeled by experiment](assets/published/crystallinity-3.png)](assets/published/crystallinity-3.png) | [![MOF-321 and MOF-322 preparations compared across four isotherm panels](assets/published/crystallinity-5.png)](assets/published/crystallinity-5.png) |
+
+Both plates are from Zheng and colleagues’ *ChatGPT Research Group for Optimizing the Crystallinity of MOFs and COFs* (CC BY 4.0). Follow individual preparations from their diffraction profiles to their nitrogen and water uptake. For mixed-linker water harvesting, use the LAMOF comparison with parent materials and the calculated mixture. [ACS Central Science paper](https://doi.org/10.1021/acscentsci.3c01087), [JACS water-harvesting figures](https://yaghi.berkeley.edu/pdfPublications/23WaterGPT.pdf#page=7) and [drawing instructions](skills/plot-figures/references/pxrd-sorption.md).
 
 ## Find a reference
 

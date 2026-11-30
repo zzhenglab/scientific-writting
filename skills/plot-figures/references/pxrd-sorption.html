@@ -1,38 +1,15 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PXRD and sorption figures | Scientific writing</title><link rel="stylesheet" href="../../../assets/handbook.css"></head><body class="guide"><nav aria-label="Handbook"><a href="../../../index.html">Scientific writing</a><a href="../../../SKILL.html">Agent skills</a><a href="../../../figure-examples/published-figures.html">Published figures</a><a href="../../../figure-examples/design-boards.html">Design boards</a><a href="../../../writing-examples/index.html">Writing</a><a href="../../../references/index.html">References</a><a href="https://github.com/zzhenglab/scientific-writting">GitHub</a></nav><main><h1 id="pxrd-and-sorption-figures">PXRD and sorption figures</h1>
-<p>For these two measurement families, follow the visual conventions in the cited Yaghi-group panels. Select the reference that answers the same scientific question. The physical stroke settings below are laboratory defaults for reproducing that hierarchy at publication size.</p>
-<h2 id="select-the-comparison">Select the comparison</h2>
-<table>
-<thead>
-<tr>
-  <th>Published figure</th>
-  <th>What the reader can distinguish</th>
-  <th>What to carry into a new drawing</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td><a href="https://yaghi.berkeley.edu/pdfPublications/24CarbonCOF.pdf#page=2">COF-284 and COF-285, Figure 2</a></td>
-  <td>Corresponding reflections in two Pawley refinements</td>
-  <td>Place equal-width frames side by side on a common angular scale. Overlay observed and calculated profiles, offset the difference below, and give Bragg ticks their own row. Label only indexed reflections used in the argument.</td>
-</tr>
-<tr>
-  <td><a href="https://doi.org/10.1021/acscentsci.2c00398">Hydrazine and hydrazide COFs, Figure 2</a></td>
-  <td>A shift in pore filling at one temperature</td>
-  <td>Overlay samples on the same axes. Keep one color per material across both branches. Filled circles denote adsorption and open circles denote desorption.</td>
-</tr>
-<tr>
-  <td><a href="https://yaghi.berkeley.edu/pdfPublications/26COF1000.pdf#page=2">COF-1000, Figure 2a–f</a></td>
-  <td>Crystal order, accessible porosity and dilute-gas uptake</td>
-  <td>Put the diffraction profile alongside the nitrogen isotherm. Use an inset for the low-pressure portion of the carbon dioxide isotherm. Give cycling its own axis because the independent variable changes.</td>
-</tr>
-</tbody>
-</table>
-<h2 id="draw-and-proof-at-publication-width">Draw and proof at publication width</h2>
-<p>Use a white field, a closed 0.7 pt frame, 3 pt major ticks and aligned plot interiors. Begin with 1.2 pt isotherm lines and 4 pt markers. In a dense refinement, try a 0.7 pt calculated profile and a 0.6 pt difference trace. Inspect the closest pair of peaks and an open desorption symbol at final size. Both the peak separation and the white marker center should survive export. Keep the legend in open space away from the uptake step. <a href="../../../examples/figure_style.py">Shared plotting settings</a></p>
-<p><strong>PXRD.</strong> Give the horizontal axis as 2θ in degrees and specify the radiation. State normalization or offsets when comparing patterns. In Scheme 1, an indigo experimental trace, dark calculated profile, teal difference trace and short mauve Bragg ticks provide four distinct roles. Experimental points over a continuous calculated profile can reveal small discrepancies. For a measured pattern compared with a simulation, identify the simulated model. Reserve fit statistics and refinement residuals for an actual fit.</p>
-<p><strong>Sorption.</strong> Preserve acquisition order within each measured branch. Label gas, temperature, uptake basis and the pressure variable. Water vapor commonly uses relative pressure; a dilute gas comparison may require absolute pressure in mbar. Connect points within each measured branch only. Plot isolated pressure calculations as individual symbols. Where the two materials nearly coincide, assign a second marker shape to one material and keep the filled/open branch convention. If comparing temperatures for one sample, give temperature the color channel and state it in the legend.</p>
-<h2 id="choose-the-sentence-that-the-figure-supports">Choose the sentence that the figure supports</h2>
-<p><strong>Results.</strong> “At 25 °C, oxidation shifted the water-filling step from approximately 52% to 42% relative humidity, while the plateau uptake decreased from 0.75 to 0.70 g g⁻¹.” The step position and the plateau describe different properties. Naming both gives the reader the chemical consequence of the modification. <a href="https://doi.org/10.1021/acscentsci.2c00398">Nguyen et al., Figure 2</a></p>
-<p><strong>Caption.</strong> “Water sorption isotherms of Py-COF-2D and COF-482-hydrazide at 25 °C, with filled and open circles denoting adsorption and desorption, respectively.” Use the Results paragraph for interpretation. For PXRD, name the preparation and fit in the caption and explain in the Results which reflections discriminate the structural models.</p>
+<p>Use the following published panels as the laboratory models for synthesis-series diffraction and sorption. Select the comparison first, then assign color to the experimental preparation consistently across its panels.</p>
+<h2 id="pxrd-across-a-synthesis-series">PXRD across a synthesis series</h2>
+<p><img loading="lazy" src="../../../assets/published/crystallinity-3.png" alt="Crystallinity search and stacked experimental diffraction profiles" /></p>
+<p>In Figure 3b, each selected experiment occupies one horizontal trace on a shared 2θ axis. Vertical offsets reveal weak reflections as well as changes in the dominant peak. Put the experiment identifier at the right of its own trace, away from the peaks. Use slender continuous strokes, a white interior, a closed frame and consistent angular limits. State the radiation, intensity basis and any normalization or offsets. Use the same preparation colors when returning to the crystallinity trajectory. Only introduce a calculated profile, residual or Bragg markers when the figure reports a structural fit. <a href="https://yaghi.berkeley.edu/pdfPublications/23GPTGroup.pdf#page=4">Zheng et al., Figure 3b</a></p>
+<h2 id="sorption-across-preparations">Sorption across preparations</h2>
+<p><img loading="lazy" src="../../../assets/published/crystallinity-5.png" alt="Nitrogen and water isotherms for two MOFs" /></p>
+<p>Figure 5 contains four aligned axes. Read a row across to compare nitrogen at 77 K with water at 298 K for preparations of one MOF. Read down a column to compare MOF-321 and MOF-322 for the same adsorbate. Overlay the measured preparations within each box, retain the experiment or crystallinity key and keep the adsorption and desorption symbols distinguishable. Match limits across panels comparing the same quantity. Label the uptake basis for each adsorbate. In the caption, state which materials occupy the rows and which measurements occupy the columns. <a href="https://doi.org/10.1021/acscentsci.3c01087">Zheng et al., Figure 5</a></p>
+<h2 id="water-harvesting-across-linker-compositions">Water harvesting across linker compositions</h2>
+<p>In the JACS LAMOF study, Figure 4a,b compares single-linker parents, an observed multivariate framework and a calculated physical mixture. Preserve the measured markers and give the calculated mixture a continuous line. A narrow, pale vertical band draws attention to the humidity interval over which pore filling changes. Place a verified rod-unit inset in an empty corner when its configuration explains the comparison. Figure 5a,b then separates capacity and operational humidity from heat of adsorption. Choose that second comparison when the chemical question concerns regeneration. <a href="https://yaghi.berkeley.edu/pdfPublications/23WaterGPT.pdf#page=7">Zheng et al., Figures 4 and 5</a></p>
+<h2 id="color-stroke-and-wording">Color, stroke and wording</h2>
+<p>For the laboratory adaptation start with a 0.7 pt four-sided frame, 3 pt ticks, 0.8 pt stacked diffraction traces and 1.2 pt isotherm lines with 4 pt markers. These are handbook settings. Inspect the weakest peak, open marker centers and right-hand experiment labels at the final 6.5-inch plate width. Use indigo and teal for two preparations, or distinct marker shapes and a darker outline when additional pastel series overlap. Keep a shaded humidity window lighter than the observations. <a href="../../../examples/figure_style.py">Shared plotting style</a> and <a href="../../../index.html#color-schemes-and-graphic-examples">color panels</a></p>
+<p><strong>Example Results wording.</strong> “Preparations with similar crystallinity indices gave different water uptakes, prompting a comparison of the pore volume accessible to nitrogen.” Use this wording when the paired measurements establish the comparison. <strong>Example caption wording.</strong> “Nitrogen and water sorption isotherms of MOF-321 and MOF-322 prepared under the indicated synthesis conditions.” Add the temperatures and branch key wherever the axes and legend leave them unspecified.</p>
 </main></body></html>
