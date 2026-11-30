@@ -5,6 +5,8 @@ description: Polish a chemistry manuscript or redesign its scientific graphics f
 
 # Revise the paper and its figures
 
+For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](../../figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
+
 Start with the author's latest saved edition. Locate the actual figure embedded in each document and compare it with the source export. An older Markdown draft may contain passages the author has already removed. For a graphics-only request, edit the specified artwork and update its caption when the figure changes the meaning of a panel.
 
 ## Choose the unit of revision

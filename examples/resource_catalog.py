@@ -15,7 +15,7 @@ INDEX = {"design": "design-boards", "published": "published-figures",
 
 SKILL_TOPICS = {
     "plot-figures": "paired CO NO loading adsorption isotherm populations heatmap distribution thresholds colors palettes confidence uncertainty",
-    "render-structures": "MOF COF CIF heme protein PDB pore cross-section organic building blocks reticular connectivity stacking COFdraw ChemDraw ACS Nature bond thickness atom labels continuation ports",
+    "render-structures": "MOF COF CIF heme protein PDB myoglobin axial carbon monoxide ligand camera projection pore cross-section organic building blocks reticular connectivity stacking COFdraw ChemDraw ACS Nature bond thickness atom labels continuation ports",
     "draw-schematics": "agent workflow experimental apparatus feedback instrument acquisition mechanism",
     "write-manuscript": "draft outline abstract introduction results concluding remarks Herein narrative",
     "revise-paper": "author revision preserve prose new data scientific claims",

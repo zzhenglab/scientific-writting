@@ -1,0 +1,34 @@
+# Where manuscript figures lost the laboratory style
+
+## Evidence from the manuscript and progress slides
+
+The supplied Word preprint contains four embedded figures. Each is placed at 6.5 inches, and each includes an explanatory heading inside the artwork. The separate figure PDF adds another layer of titles above its panels. The treatment comparison already has a sound scientific arrangement. Each of five solvent treatments sits above the corresponding diffraction trace. The paired crystal views also preserve an orientation that lets the reader compare packing. The private same-width correction retains the treatment sequence and plotted vectors, moves explanations into the caption and leaves short experimental identifiers on the artwork.
+
+The slide deck establishes the experiment order and illustrates how slide headings narrate a presentation. The supplied files establish what reached the manuscript. Their production history does not identify which program or author inserted each heading. Carryover from a slide or composition template is one plausible explanation. The gaps below were verified directly in the skill and its executable workflow.
+
+| Workflow step | Observed gap | Change and evidence |
+| --- | --- | --- |
+| Request and planning | The master route for a preprint led to prose examples. Figure guidance was easier to reach from an explicit plotting request. | Full-paper, revision and figure-only routes now open the same [composition procedure](manuscript-figures.md). The first decision is what the reader should be able to compare. |
+| Drawing and assembly | The earlier instruction addressed headlines inside plots. A centered panel title, a regular-weight subtitle or a new title above the assembled panels could pass a size check. | The shared exporter checks axes and figure titles, including nested figures. A figure record allows approved text removals to be checked in assembled SVG and in selectable text on the final page. |
+| Molecular drawing | The fragment plate sent 330 × 160 drawings to boxes with a different physical aspect ratio. Its nested SVG allowed independent scaling on both axes. | The molecular gallery now uses the Nature chemical scale across all 12 structures. Each nominal bond measures 10.8 pt, with a 0.60 pt ordinary stroke and 6 pt Arial atom labels. The two long pendant chains rotate together to fit. The compacted plate and its previews preserve ring geometry and comparable bond lengths. COF synthesis schemes follow the separately documented native COFdraw route. |
+| Revising a figure | Style choices could survive in one output without being available to the next editor. A broad redesign instruction supplied no record of which features the author approved. | Revision starts from the previous figure record. Named SVG marks carry testable color assignments. Orientation, meaning and scale are compared visually across successive placed proofs. |
+| Manuscript placement | Passing the SVG and PNG checks left room for another title, a crop or a different physical size in the compiled document. | The worked Word route checks source artwork before insertion and page width and aspect after compilation. An outer title introduced in the layout is reviewed on the page. |
+| Reference retrieval | Searching only published crops for a heme pocket could miss an applicable deposited structure in the worked collection. | Search the collection across media. The [coordinate example](../examples/heme.pml) is indexed under myoglobin, carbon monoxide and heme. For a facing comparison use the deposited [1DWR coordinates](https://www.rcsb.org/structure/1DWR) and its [two orthographic camera matrices](../examples/heme-camera.json). |
+
+## Three routine requests, tested on actual figures
+
+The [nine-page proof](../templates/figure-workflow-proofs.pdf) retains the native dimensions of every page. Open at actual size to compare the lettering and the space occupied by each scientific object. Page labels identifying the successive trials sit outside the figures.
+
+| Agent task | Pages | Result of inspecting the output |
+| --- | --- | --- |
+| Turn these data into a preprint | 1–2 | The agent built two composite figures from all 1,581 paired loading records. A full-range scatter and enlarged low-loading region show overlap. A second figure tests the effect of choosing a minimum absolute difference. Above 0.050 mmol/g, 61 preparations favor NO and seven favor CO. Each plate measures 6.5 inches in the manuscript. |
+| The figures are not impressive, followed by a second request to polish for submission | 3–6 | The first revision exposes the 1,451 preparations inside the chosen magnification and retains the tails of the paired-difference distribution. The second pass preserves the approved indigo and teal assignments, axes, four scientific identifiers and absence of headlines. Page 3 compares input and final at identical width. Pages 4–6 show each placed version individually. |
+| Illustrate the carbon monoxide binding site in myoglobin | 7 | Identical coordinates, crop, scale and selection of 55 atoms were shown face-on and with an 82° tilt. The projected Fe–C separation increases from 0.175 to 1.854 Å. The distance measured from the coordinates is 1.902 Å in both panels. The second view exposes the axial ligand. Final proofing also corrected a textual separator and moved the source from the caption to its own paragraph. |
+
+Pages 8–9 show the earlier and corrected molecular gallery from the same source graphs. Compare the carbon dioxide bonds with the chain bonds at the same physical width. Both plates were inspected after placement.
+
+The magnification limits, histogram bins and molecular tilt were decisions for these demonstrations. Future figures inherit the author's decisions for their own materials. Numerical settings copied from editable examples are identified in the [color and rendering guide](manuscript-figures.md#color-and-depth-at-final-size). Two choices still require a new reference if an exact visual match is essential: a publisher's lighting and transparency parameters for a particular raster rendering, and an approved opacity for a specified pore surface on its final background.
+
+## Recheck after editing the tools
+
+Run `python -m unittest discover -s examples -p "test_*.py"` with the [figure dependencies](../examples/requirements.txt) installed. The [regression tests](../examples/test_figure_revision.py) exercise regular and bold title slots, nested composition, approved mark colors, heading reappearance inside a PDF figure, caption exclusion and incorrect physical placement. The [worked report](../templates/worked-report.md) exercises the Word and compiled-PDF path. A reader must still examine the page for a newly paraphrased takeaway, a masked substituent or an annotation that disappears at print size.

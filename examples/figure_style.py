@@ -190,9 +190,23 @@ def normalize_text(fig):
             t.set_fontweight("bold")
 
 
+def check_manuscript_titles(fig):
+    """Reject visible titles in the composed figure, including nested subfigures."""
+    title = getattr(fig, "_suptitle", None)
+    if title is not None and title.get_visible() and title.get_text().strip():
+        raise ValueError("Move the figure title into its caption: " + title.get_text())
+    for nested in fig.subfigs:
+        check_manuscript_titles(nested)
+    for ax in fig.axes:
+        for artist in (ax.title, ax._left_title, ax._right_title):
+            if artist.get_visible() and artist.get_text().strip():
+                raise ValueError("Move the panel heading into its caption: " + artist.get_text())
+
+
 def save(fig, stem, pdf=True, close=True):
     """Export fixed-width, uncropped paired assets and verify their geometry."""
     set_style()
+    check_manuscript_titles(fig)
     width, height = fig.get_size_inches()
     if abs(width-WIDTH) > 1e-8:
         fig.set_size_inches(WIDTH, height*WIDTH/width, forward=True)

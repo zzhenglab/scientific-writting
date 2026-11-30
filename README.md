@@ -8,6 +8,8 @@ Give an agent the [master skill](SKILL.md), your latest manuscript, and the data
 
 The left image comes from the laboratory design collection. The right is Figure 2 of Zheng and colleagues, *ACS Central Science* (2023), reproduced under CC BY 4.0. [Original figure and article](https://doi.org/10.1021/acscentsci.3c01087).
 
+For “turn these data into a preprint” and “the figures are not impressive,” start with the [manuscript figure procedure](figure-examples/manuscript-figures.md). It follows a figure from the reader’s comparison through two revision passes and the printed page. See the [workflow audit](figure-examples/figure-workflow-audit.md) and [nine-page proof at publication width](templates/figure-workflow-proofs.pdf).
+
 ## Give the agent a task
 
 > Read the master skill. Preserve the author's edited prose. Trace each changed claim to the underlying result. Open a supplied design reference and a published figure suited to the chemistry, then rebuild the requested panels from my files. Inspect the editable artwork at publication width and in the compiled manuscript. Return the edited document, figures, sources, and any unresolved scientific discrepancy.

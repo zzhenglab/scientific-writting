@@ -6,6 +6,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from docx import Document
 from docx.shared import Inches, Pt
+from check_artwork import inspect
 from document_proof import compile_pdf
 from plot import render as render_paired
 from word_references import format_doc
@@ -60,6 +61,9 @@ def build(pdf=False):
             if "released data" in body:paragraph.add_run("1").font.superscript=True
     doc.add_page_break()
     def figure(name,title,description,ident):
+        issues = inspect((HERE/name).with_suffix(""), "ab")
+        if issues:
+            raise ValueError(f"Figure {ident}: " + ", ".join(issues))
         p=doc.add_paragraph();p.add_run().add_picture(str(HERE/name),width=Inches(6.5))
         p.paragraph_format.keep_with_next=True
         cap=doc.add_paragraph()
@@ -75,7 +79,7 @@ def build(pdf=False):
     doc.save(output)
     format_doc(output, output, "main")
     if pdf:
-        compile_pdf(output, [HERE / "paired-loadings.png", HERE / "effect-thresholds.png"])
+        compile_pdf(output, [HERE / "paired-loadings.png", HERE / "effect-thresholds.png"], placed_width=6.5)
     return output
 
 

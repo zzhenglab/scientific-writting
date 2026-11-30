@@ -5,6 +5,8 @@ description: Choose plots, draw scientific schematics, apply Scheme 1 and export
 
 # Plot selection and scientific schematics
 
+For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](../../figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
+
 Write the comparison and independent unit above the data table before opening a plotting tool. A scatter plot shows association, a paired plot shows change within a specimen, a spatial map locates an interaction, and an acquisition trajectory shows what was known after each round.
 
 | Scientific question | Figure and encoding | Verification |
@@ -15,7 +17,7 @@ Write the comparison and independent unit above the data table before opening a 
 | Does acquisition improve discovery? | Best objective or regret versus round or core-hours. Show faint individual trajectories, a clear aggregate and a translucent band when repeats exist. | Define the band and resampling unit. Align separate area and frontier-member panels horizontally on the same percentage scale. |
 | Where did the guest interact? | Spatial density map and a matched local structural view | Give the normalization, shell radius, orientation and coordinate source. |
 
-Use a white 6.5-inch canvas, Arial 8 pt text, independent bold lowercase 12 pt panel letters, 0.7 pt axis frames and 3 pt major ticks. Place letters at a consistent inset. Keep descriptive panel titles, explanatory headlines and decorative text out of plotting areas. Put measurement conditions in a legend or axis when they help interpretation. Align the actual plot boxes, including colorbars and marginal distributions. Use a common physical figure width across the article and SI.
+Use a white 6.5-inch canvas, Arial 8 pt text, independent bold lowercase 12 pt panel letters, 0.7 pt axis frames and 3 pt major ticks. Place letters at a consistent inset. Put measurement conditions in a legend or axis when they help interpretation. Align the actual plot boxes, including colorbars and marginal distributions. Use a common physical figure width across the article and SI.
 
 **Scheme 1** uses indigo #56669E, periwinkle #728AB9, lavender #9A9AB9, teal #50B9AE, mauve #CEA2B5, pink #F5B5BF, peach #F5CCBC and gold #F5DDB5. Retain MOF/COF marker identity across figures. In the GasoPhore example use NO indigo, CO mauve and H₂S teal. Small pale symbols need a darker edge. Check a grayscale print. Use gradients for subtle grouping or depth. Reserve uncertainty shading for a defined interval supported by data.
 

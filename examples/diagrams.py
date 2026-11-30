@@ -16,8 +16,8 @@ HERE=Path(__file__).resolve().parent
 IND,TEAL,PEACH,GOLD,MAUVE=[COLORS[s] for s in ("indigo","teal","peach","gold","mauve")]
 
 
-def canvas():
-    fig,axes=plt.subplots(3,2,figsize=(6.5,6.0))
+def canvas(height=6.0):
+    fig,axes=plt.subplots(3,2,figsize=(6.5,height))
     fig.subplots_adjust(left=.04,right=.975,bottom=.05,top=.955,hspace=.34,wspace=.12)
     for ax,l in zip(axes.flat,"abcdef"):
         ax.set(xlim=(0,10),ylim=(0,5));ax.axis("off");panel(ax,l,x=0,y=1.02)
@@ -38,14 +38,19 @@ def cell(ax,x,y,w,h,s,col):
                  fc=col,ec=IND,lw=.7,alpha=.75));label(ax,x+w/2,y+h/2,s)
 
 
-def molecular_graph(ax,smiles,box):
+def molecular_graph(ax,smiles,box,rotation_deg=0):
     """Use RDKit's 2D bond coordinates for editable SVG strokes and atom labels."""
     mol=Chem.MolFromSmiles(smiles)
     if mol is None:raise ValueError(smiles)
     rdDepictor.Compute2DCoords(mol)
     x,y,w,h=box
     from reticular_drawing import colored_graph, six_rings, PA_COLOR
-    svg=colored_graph(mol, (330,160), lambda molecule: [(ring,PA_COLOR) for ring in six_rings(molecule)], existing_coords=True)
+    # Draw into the physical aspect ratio of the placed box.
+    lower, upper = ax.transData.transform([(x, y), (x+w, y+h)])
+    box_width, box_height = (upper-lower) / ax.figure.dpi
+    size = (max(1, round(350*box_width)), max(1, round(350*box_height)))
+    svg=colored_graph(mol, size, lambda molecule: [(ring,PA_COLOR) for ring in six_rings(molecule)],
+                      existing_coords=True, nature_units_per_pt=350/72, rotation_deg=rotation_deg)
     with pymupdf.open(stream=svg.encode("utf8"),filetype="svg") as doc:
         pix=doc[0].get_pixmap(matrix=pymupdf.Matrix(3,3),alpha=True)
         with Image.open(BytesIO(pix.tobytes("png"))) as raster:
@@ -92,7 +97,7 @@ def process():
 
 def fragments():
     plt.rcParams["image.composite_image"]=False
-    f,axes=canvas()
+    f,axes=canvas(height=4.25)
     specs=[
         ("*OCCCCCCN=[N+]=[N-]","*OCCCCCCN","Pendant azide","Pendant amine"),
         ("N[C@@H](CCCCN)C(=O)O","N(CCCN)(CCCN)CCCN","L-lysine","TAPA"),
@@ -102,8 +107,10 @@ def fragments():
         ("OB(O)c1ccc(B(O)O)cc1","O=C(O)c1ccc(C(=O)O)cc1","Diboronic acid","Terephthalic acid")]
     vectors=[]
     for ax,(one,two,s1,s2) in zip(axes,specs):
-        for molecule,box in [(one,(.05,1.10,4.7,2.45)),(two,(5.20,1.10,4.7,2.45))]:
-            artist,xml,_=molecular_graph(ax,molecule,box)
+        for molecule,box in [(one,(.05,1.15,4.7,3.2)),(two,(5.20,1.15,4.7,3.2))]:
+            # Rotate the two pendant chains together to leave room for the terminal azide.
+            angle = 25 if s1 == "Pendant azide" else 0
+            artist,xml,_=molecular_graph(ax,molecule,box,rotation_deg=angle)
             key="chemical-fragment-"+str(len(vectors))
             artist.set_gid(key)
             vectors.append((ax,key,xml,box))
@@ -127,7 +134,7 @@ def save_with_molecular_graphs(f,stem,vectors):
         native=ET.fromstring(xml)
         (left,bottom),(right,top)=ax.transData.transform([(x,y),(x+w,y+h)])/f.dpi*72
         native.attrib.update(id=key,x=str(left),y=str(f.get_figheight()*72-top),width=str(right-left),
-                             height=str(top-bottom),preserveAspectRatio="none")
+                             height=str(top-bottom),preserveAspectRatio="xMidYMid meet")
         parent.insert(index,native)
     tree.write(base.with_suffix(".svg"),encoding="utf-8",xml_declaration=True)
     plt.close(f)

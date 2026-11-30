@@ -21,3 +21,5 @@ The sign of a paired difference describes which gas has the larger predicted inv
 ## Document and data
 
 [Word example](worked-report.docx), [compiled PDF](worked-report.pdf), [paired loading data](../examples/paired-loadings.csv) and [reproduction script](../examples/worked_report.py). Run `python examples/worked_report.py --pdf` from the repository root to regenerate the plots, the Word manuscript and its PDF proof. PDF export uses Microsoft Word on Windows or LibreOffice on PATH. Without `--pdf` the command regenerates both plots and the Word manuscript. The input results originate from simulations of dry framework preparations. The threshold analysis is a new descriptive calculation on the released data. The teaching document uses a data citation and has no connection to a personal Zotero library.
+
+When starting a different preprint, follow the [figure composition procedure](../figure-examples/manuscript-figures.md) with its actual data. This worked document contains conclusions specific to the paired loading table.

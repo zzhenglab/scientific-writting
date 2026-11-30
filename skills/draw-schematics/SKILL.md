@@ -5,6 +5,8 @@ description: Draw a scientific mechanism, synthesis pathway or agentic investiga
 
 # Draw an investigation
 
+For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](../../figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
+
 Identify what passes along each arrow. Molecular arrows represent a transformation under stated conditions. Process arrows carry a specimen, measurement or decision. Use the conventional equilibrium symbol only for an equilibrium. Label a proposed pathway and give its competing outcome in the caption or body.
 
 For an agent schematic, draw the question entering the reasoning model. Show the choice of skill, identity and applicability checks, retrieval or new execution, budget and provenance, and the external evaluator. Return the observed evidence to research memory and a named revision. Distinguish the human decision when present. A second panel earns its space when it shows which observation changes a specific experiment.

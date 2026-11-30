@@ -5,6 +5,8 @@ description: Draft a chemistry paper from research records, revise an author-edi
 
 # Scientific writing and visualization
 
+For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
+
 Start by identifying the requested deliverable, the strongest supported chemical finding and the evidence behind it. Preserve the latest author-approved wording, template and citation fields. Use the routes below independently or together.
 
 | Working material | First action | Open when needed |

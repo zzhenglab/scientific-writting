@@ -5,6 +5,8 @@ description: Write main and SI captions, prepare Word typography and verify edit
 
 # Captions, Supporting Information and Zotero
 
+For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](../../figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
+
 Start with **Figure Sx.** followed by one concise sentence naming the subject, usually a noun phrase. Follow it with individually identified **(a)**, **(b)** and later panels in reading order. Only the figure identifier is bold in the SI. Use the same logic for **Figure x.** in the article. A one-panel figure can often have a one-sentence caption. A multipanel figure needs enough panel clauses to be interpretable. Keep citations in the accompanying article or SI prose and provide image attribution wherever a reuse license requires it.
 
 > **Figure S4.** Temperature dependence of CO adsorption in IRMOF-1. (a) CO adsorption at 195 K over 16 pressures. (b) CO adsorption at 237 K over 10 pressures. (c) CO adsorption at 298 K over 17 pressures. Open squares denote volumetric measurements and filled circles denote mean GCMC loadings from two seeds.

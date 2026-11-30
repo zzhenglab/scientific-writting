@@ -5,6 +5,8 @@ description: Develop a chemistry manuscript from an evidence chain, draft the tw
 
 # From chemical question to manuscript
 
+For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](../../figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
+
 Start by writing the observation, its closest alternative explanation and the measurement that separates them. Keep these three entries beside the draft. A general reader should be able to name the material, perturbation and observable after the first Results paragraph.
 
 ## Abstract

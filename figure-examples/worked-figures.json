@@ -60,7 +60,7 @@
     "kind": "worked",
     "image": "assets/gallery/coordinate-views.png",
     "lesson": "Change the camera and representation to isolate coordination, a pore opening, stacked layers or a protein pocket.",
-    "inputs": "IRMOF-1, Cu-BTC, COF-1 CIFs and the 1DWR experimental entry.",
+    "inputs": "IRMOF-1, Cu-BTC, COF-1 CIFs and carbon monoxide bound to heme in myoglobin (1DWR).",
     "skill": "skills/render-structures/SKILL.md",
     "procedure": "examples/structures.py",
     "source": "examples/heme.pml"

@@ -21,7 +21,8 @@ O_INK = "#99465A"
 N_INK = "#276377"
 
 
-def colored_graph(mol, size, ring_colors, *, existing_coords=False, spotlight=False):
+def colored_graph(mol, size, ring_colors, *, existing_coords=False, spotlight=False,
+                  nature_units_per_pt=None, rotation_deg=0):
     """Keep atom and bond data intact. Ring fills are separate editable paths below the bonds."""
     molecule = Chem.Mol(mol)
     if not existing_coords:
@@ -37,7 +38,23 @@ def colored_graph(mol, size, ring_colors, *, existing_coords=False, spotlight=Fa
     opt.padding = .045
     opt.dummiesAreAttachments = True
     opt.addStereoAnnotation = False
+    if nature_units_per_pt is not None:
+        from matplotlib import font_manager
+        # Nature's nominal 10.8 pt bond uses the 1.5-unit RDKit depiction bond.
+        target_bond = 10.8 * nature_units_per_pt
+        opt.fixedBondLength = target_bond / 1.5
+        opt.fixedFontSize = round(6 * nature_units_per_pt)
+        opt.fontFile = font_manager.findfont("Arial", fallback_to_default=False)
+        opt.bondLineWidth = 0.60 * nature_units_per_pt
+        opt.padding = 0.02
+        opt.rotate = rotation_deg
     drawer.DrawMolecule(molecule)
+    if nature_units_per_pt is not None and molecule.GetNumBonds():
+        bond = molecule.GetBondWithIdx(0)
+        a = drawer.GetDrawCoords(bond.GetBeginAtomIdx())
+        b = drawer.GetDrawCoords(bond.GetEndAtomIdx())
+        if abs(np.hypot(a.x-b.x, a.y-b.y) - target_bond) > target_bond * .01:
+            raise ValueError("The molecular box cannot accommodate the selected bond length.")
     drawer.FinishDrawing()
     root = ET.fromstring(drawer.GetDrawingText())
     fills = ET.Element(SVG+"g", {"class":"building-unit-fills"})

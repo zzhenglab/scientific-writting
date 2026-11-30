@@ -7,7 +7,7 @@ import subprocess
 from tempfile import TemporaryDirectory
 
 
-def restore_figure_resolution(proof, figures, destination):
+def restore_figure_resolution(proof, figures, destination, placed_width=None):
     """Keep the office layout and substitute original artwork for downsampled images."""
     import fitz
     from PIL import Image, ImageChops, ImageStat
@@ -17,9 +17,14 @@ def restore_figure_resolution(proof, figures, destination):
         if len(placed) != len(figures):
             raise ValueError("The number of images in the proof differs from the supplied figure sequence.")
         for (page_number, item), figure in zip(placed, figures):
+            left, top, right, bottom = item["bbox"]
+            if placed_width is not None and abs(right-left-72*placed_width) > 0.5:
+                raise ValueError(f"Placed width differs from {placed_width:g} inches for {figure.name}.")
             with Image.open(figure) as image:
                 width, height = image.size
                 reduced = image.convert("RGB").resize((200, 100), Image.Resampling.LANCZOS)
+            if abs((right-left)*height/((bottom-top)*width)-1) > .01:
+                raise ValueError(f"Placed image is stretched for {figure.name}.")
             if abs(item["width"] * height / (item["height"] * width) - 1) > .01:
                 raise ValueError(f"Figure proportions differ in the exported proof for {figure.name}.")
             # The independent office raster identifies the figure before replacing its pixels.
@@ -33,7 +38,7 @@ def restore_figure_resolution(proof, figures, destination):
         pdf.save(destination, garbage=4, deflate=True)
 
 
-def compile_pdf(document, figures=()):
+def compile_pdf(document, figures=(), placed_width=None):
     document = Path(document).resolve()
     with TemporaryDirectory() as folder:
         work = Path(folder)
@@ -71,6 +76,6 @@ finally { $word.Quit([ref]0) }
             raise RuntimeError("The document converter did not produce a readable PDF.")
         if figures:
             full_size = work / "full-resolution.pdf"
-            restore_figure_resolution(proof, figures, full_size)
+            restore_figure_resolution(proof, figures, full_size, placed_width)
             proof = full_size
         shutil.copyfile(proof, document.with_suffix(".pdf"))

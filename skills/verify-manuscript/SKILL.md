@@ -5,6 +5,8 @@ description: Check scientific claims, source attribution, caption-to-panel corre
 
 # Verify the manuscript and artwork
 
+For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](../../figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
+
 Follow the two most consequential findings back to their measurements. Check other numerical claims against the corresponding table, pairing, units and uncertainty. Recalculate a reported comparison. Trace committee, model and investigator decisions to the actor that made them. Verify a deposited structure's component and chain identity against the input file.
 
 Run `python examples/check_manuscript.py manuscript.md` or pass a Word document. The checker produces line- or paragraph-level editorial leads. Resolve them against the science and author's wording. Run `python examples/check_artwork.py path/to/figure --panels ab` on the SVG and PNG pair. The graphic test checks physical dimensions, text, letters and output resolution. Inspect the actual artwork to judge overlap, cropping, chemistry and hierarchy.

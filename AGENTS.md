@@ -1,5 +1,7 @@
 # Editing instructions for agents
 
+For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
+
 Start with the [master skill](SKILL.md). Follow the route for drafting, revision or graphics. Open only the exemplars that answer the immediate editorial question. The author's latest saved manuscript governs wording, author order, citations and scientific meaning. Keep edits to personally polished text as small as the requested change permits.
 
 Use the actual submitted figure exports, structural files and underlying observations. Keep conditions, denominators, excluded preparations, uncertainty and the independence of the comparison traceable. Distinguish deposited structures, calculated quantities, measured responses and proposed experiments. Preserve live Zotero fields and inspect the compiled document. Use English throughout.

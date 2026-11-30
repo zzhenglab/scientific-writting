@@ -5,6 +5,8 @@ description: Prepare COFdraw building-block and pore schemes in ACS or Nature ch
 
 # From crystal coordinates to chemical illustrations
 
+For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](../../figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
+
 Start with the chemical comparison. Record the source DOI, CIF or PDB identifier, specimen preparation, occupancy or disorder choice, coordinate model, unit cell, assembly or chain, and the viewing direction. Save the selection and camera with the figure script. The same nominal material can have multiple coordinate models.
 
 ![Matched space-filling and chemical drawings of three COF pore fragments](../../assets/pore-wall.png)
