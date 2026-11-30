@@ -26,7 +26,7 @@ Carry a linker abbreviation from its molecular graph to the distribution of init
 
 **Required inputs.** Verified free linkers, conditions and starting outcomes before acquisition.
 
-Original figure region cropped from the source page. © 2025 the authors. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [PDF p. 4](https://yaghi.berkeley.edu/pdfPublications/25AIRES.pdf#page=4). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Original figure region cropped from the source page. © 2025 the authors. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [PDF p. 4](https://yaghi.berkeley.edu/pdfPublications/25AIRES.pdf#page=4). [Agent workflow](../skills/render-structures/SKILL.md).
 
 ### Figure 3. Discovery trajectories and the experiments that explain them
 
@@ -46,7 +46,7 @@ Pair the recognizable crystal, its solved framework and its abstract net while r
 
 **Required inputs.** Crystal identity, coordinates, coordination topology and source characterization.
 
-Original figure region cropped from the source page. © 2025 the authors. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [PDF p. 7](https://yaghi.berkeley.edu/pdfPublications/25AIRES.pdf#page=7). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Original figure region cropped from the source page. © 2025 the authors. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [PDF p. 7](https://yaghi.berkeley.edu/pdfPublications/25AIRES.pdf#page=7). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/structures.py).
 
 ## Pinpointing the Onset of Water Harvesting in Reticular Frameworks from Structure
 
@@ -60,7 +60,7 @@ Use a pore-normal projection to carry a chemically identified site from a bond d
 
 **Required inputs.** Framework coordinates, layer orientation and the chemical identity of the pore wall.
 
-Complete embedded figure. © 2025 the authors. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [PDF p. 2](https://yaghi.berkeley.edu/pdfPublications/25Pinpoint.pdf#page=2). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Complete embedded figure. © 2025 the authors. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [PDF p. 2](https://yaghi.berkeley.edu/pdfPublications/25Pinpoint.pdf#page=2). [Agent skill](../skills/render-structures/SKILL.md) and [drawing workflow](../skills/render-structures/references/cofdraw-schemes.md).
 
 ### Figure 2. Uptake steps compared across three water sorbents
 
@@ -158,7 +158,7 @@ Use corresponding views and color the same building unit consistently before com
 
 **Required inputs.** Periodic coordinates, equivalent viewing directions and identified water sites.
 
-Complete embedded figure. © 2023 the authors. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [PDF p. 2](https://yaghi.berkeley.edu/pdfPublications/23LAX.pdf#page=2). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Complete embedded figure. © 2023 the authors. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [PDF p. 2](https://yaghi.berkeley.edu/pdfPublications/23LAX.pdf#page=2). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/structures.py).
 
 ### Figure 2. Structural identity and the measured sorption response
 
@@ -192,7 +192,7 @@ Carry the changed atoms through the reaction and leave the rest of the building 
 
 **Required inputs.** Explicit precursor, incorporated linkage and product graphs.
 
-Complete embedded figure. © 2022 the authors. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). [PDF p. 1](https://yaghi.berkeley.edu/pdfPublications/22COFWater.pdf#page=1). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Complete embedded figure. © 2022 the authors. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). [PDF p. 1](https://yaghi.berkeley.edu/pdfPublications/22COFWater.pdf#page=1). [Agent skill](../skills/render-structures/SKILL.md) and [drawing workflow](../skills/render-structures/references/cofdraw-schemes.md).
 
 ### Scheme 2. One transformation across three network topologies
 
@@ -202,7 +202,7 @@ Trace the same chemical transformation across hcb, sql and dia networks at a com
 
 **Required inputs.** Building-block graphs, reported topology and connectivity for each network.
 
-Complete embedded figure. © 2022 the authors. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). [PDF p. 2](https://yaghi.berkeley.edu/pdfPublications/22COFWater.pdf#page=2). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Complete embedded figure. © 2022 the authors. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). [PDF p. 2](https://yaghi.berkeley.edu/pdfPublications/22COFWater.pdf#page=2). [Agent skill](../skills/render-structures/SKILL.md) and [drawing workflow](../skills/render-structures/references/cofdraw-schemes.md).
 
 ### Figure 1. Water adsorption and desorption at several temperatures
 
@@ -232,7 +232,7 @@ Carry the interpenetration model into the diffraction comparison before assignin
 
 **Required inputs.** Candidate periodic models, oxidation state, measured diffraction and calculated patterns.
 
-Complete embedded figure. © 2022 the authors. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). [PDF p. 5](https://yaghi.berkeley.edu/pdfPublications/22COFWater.pdf#page=5). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Complete embedded figure. © 2022 the authors. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). [PDF p. 5](https://yaghi.berkeley.edu/pdfPublications/22COFWater.pdf#page=5). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/structures.py).
 
 ## Standard Practices of Reticular Chemistry
 
@@ -276,7 +276,7 @@ Read the original paper's figure-specific Royal Society of Chemistry credit.
 
 **Required inputs.** Recorded samples, compositional map and original image credit.
 
-Original artwork and figure credit at the linked source. [PDF p. 8](https://yaghi.berkeley.edu/pdfPublications/20Standard.pdf#page=8). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Original artwork and figure credit at the linked source. [PDF p. 8](https://yaghi.berkeley.edu/pdfPublications/20Standard.pdf#page=8). [Agent workflow](../skills/render-structures/SKILL.md).
 
 ### Figure 5. Electron microscopy and simulated projections
 
@@ -284,7 +284,7 @@ Read the separate Royal Society of Chemistry image credit alongside the publishe
 
 **Required inputs.** Experimental image, crystal orientation, scale and source permission.
 
-Original artwork and figure credit at the linked source. [PDF p. 9](https://yaghi.berkeley.edu/pdfPublications/20Standard.pdf#page=9). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Original artwork and figure credit at the linked source. [PDF p. 9](https://yaghi.berkeley.edu/pdfPublications/20Standard.pdf#page=9). [Agent workflow](../skills/render-structures/SKILL.md).
 
 ### Figure 6. Adsorption data and selection of an analysis interval
 
@@ -304,7 +304,7 @@ Carry one color and attachment through the molecular building unit, extended str
 
 **Required inputs.** Typed building blocks, periodic coordinates and net assignment.
 
-Complete embedded figure. © 2020 American Chemical Society. [ACS AuthorChoice](https://pubs.acs.org/page/policy/authorchoice/index.html). [PDF p. 14](https://yaghi.berkeley.edu/pdfPublications/20Standard.pdf#page=14). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Complete embedded figure. © 2020 American Chemical Society. [ACS AuthorChoice](https://pubs.acs.org/page/policy/authorchoice/index.html). [PDF p. 14](https://yaghi.berkeley.edu/pdfPublications/20Standard.pdf#page=14). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/structures.py).
 
 ### Figure 8. Representations of a single ZIF framework
 
@@ -314,7 +314,7 @@ Choose a representation by the chemical question and hold the structure identity
 
 **Required inputs.** ZIF-8 coordinates, camera, atom-visibility rule and coordinated nodes.
 
-Complete embedded figure. © 2020 American Chemical Society. [ACS AuthorChoice](https://pubs.acs.org/page/policy/authorchoice/index.html). [PDF p. 15](https://yaghi.berkeley.edu/pdfPublications/20Standard.pdf#page=15). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Complete embedded figure. © 2020 American Chemical Society. [ACS AuthorChoice](https://pubs.acs.org/page/policy/authorchoice/index.html). [PDF p. 15](https://yaghi.berkeley.edu/pdfPublications/20Standard.pdf#page=15). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/structures.py).
 
 ## Metal–Organic Frameworks for Water Harvesting from Air, Anywhere, Anytime
 
@@ -512,7 +512,7 @@ See how a new ring closure is located in both a small-molecule model and a frame
 
 **Required inputs.** Confirmed precursor and transformed linkage graphs.
 
-Original artwork and figure credit at the linked source. [PDF p. 2](https://yaghi.berkeley.edu/pdfPublications/25Coumarin.pdf#page=2). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Original artwork and figure credit at the linked source. [PDF p. 2](https://yaghi.berkeley.edu/pdfPublications/25Coumarin.pdf#page=2). [Agent skill](../skills/render-structures/SKILL.md) and [drawing workflow](../skills/render-structures/references/cofdraw-schemes.md).
 
 ### Figure 2. Diffraction refinement and structural assignment
 
@@ -536,7 +536,7 @@ Keep common structural features aligned so the altered building unit is clearly 
 
 **Required inputs.** Building units, linkage identities and topology.
 
-Original artwork and figure credit at the linked source. [PDF p. 5](https://yaghi.berkeley.edu/pdfPublications/25Coumarin.pdf#page=5). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Original artwork and figure credit at the linked source. [PDF p. 5](https://yaghi.berkeley.edu/pdfPublications/25Coumarin.pdf#page=5). [Agent skill](../skills/render-structures/SKILL.md) and [drawing workflow](../skills/render-structures/references/cofdraw-schemes.md).
 
 ### Figure 5. Matched structural measurements across a COF series
 
@@ -556,7 +556,7 @@ Identify the discrete ring or polyhedron before tracing an interlock across neig
 
 **Required inputs.** Verified component graphs, network connectivity and structural model.
 
-Original artwork and figure credit at the linked source. [PDF p. 3](https://yaghi.berkeley.edu/pdfPublications/23catenatedCOF.pdf#page=3). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Original artwork and figure credit at the linked source. [PDF p. 3](https://yaghi.berkeley.edu/pdfPublications/23catenatedCOF.pdf#page=3). [Agent skill](../skills/render-structures/SKILL.md) and [drawing workflow](../skills/render-structures/references/cofdraw-schemes.md).
 
 ### Figure 2. Crystal structure of catena-COF-805 from several directions
 
@@ -564,7 +564,7 @@ Keep a local crossing identifiable as the viewing direction and extent change.
 
 **Required inputs.** Crystal structure, selected polyhedra and camera directions.
 
-Original artwork and figure credit at the linked source. [PDF p. 4](https://yaghi.berkeley.edu/pdfPublications/23catenatedCOF.pdf#page=4). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Original artwork and figure credit at the linked source. [PDF p. 4](https://yaghi.berkeley.edu/pdfPublications/23catenatedCOF.pdf#page=4). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/structures.py).
 
 ### Figure 3. Projections and microscopy of catena-COF-805
 
@@ -572,7 +572,7 @@ Match a recorded zone-axis image with the structural projection for that axis.
 
 **Required inputs.** Experimental images, scale and corresponding projections.
 
-Original artwork and figure credit at the linked source. [PDF p. 5](https://yaghi.berkeley.edu/pdfPublications/23catenatedCOF.pdf#page=5). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Original artwork and figure credit at the linked source. [PDF p. 5](https://yaghi.berkeley.edu/pdfPublications/23catenatedCOF.pdf#page=5). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/structures.py).
 
 ### Figure 4. Projections and microscopy of catena-COF-806
 
@@ -580,7 +580,7 @@ Compare the distinct material using the same rules for scale and projection.
 
 **Required inputs.** Experimental images, material identity, orientation and scale.
 
-Original artwork and figure credit at the linked source. [PDF p. 6](https://yaghi.berkeley.edu/pdfPublications/23catenatedCOF.pdf#page=6). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+Original artwork and figure credit at the linked source. [PDF p. 6](https://yaghi.berkeley.edu/pdfPublications/23catenatedCOF.pdf#page=6). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/structures.py).
 
 ### Figure 5. Refined diffraction profiles and 3D catenated models
 

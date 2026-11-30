@@ -58,7 +58,7 @@ A mauve node and blue edge persist through the reaction arrow into a complete po
 
 **Required inputs.** Free precursors, incorporated residue graphs and a structural model for any spacing or aperture. Recheck every quantity on this board.
 
-[Original supplied PNG](../assets/inspiration/cof-building-units.png). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+[Original supplied PNG](../assets/inspiration/cof-building-units.png). [Agent skill](../skills/render-structures/SKILL.md) and [drawing workflow](../skills/render-structures/references/cofdraw-schemes.md).
 
 [Related scientific publication](https://doi.org/10.1038/s41586-024-08080-x).
 
@@ -82,7 +82,7 @@ The same two precursor colors carry from feed to incorporated pore. A reaction-s
 
 **Required inputs.** An atom-mapped transformation, a reported reagent and an experimental linkage assignment. The triazine heading conflicts with the published olefin-linked COF-999.
 
-[Original supplied PNG](../assets/inspiration/cof-modification.png). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+[Original supplied PNG](../assets/inspiration/cof-modification.png). [Agent skill](../skills/render-structures/SKILL.md) and [drawing workflow](../skills/render-structures/references/cofdraw-schemes.md).
 
 [Related scientific publication](https://doi.org/10.1038/s41586-024-08080-x).
 
@@ -152,7 +152,7 @@ A shared orientation and selective halos make the changed bond legible. A charge
 
 **Required inputs.** Verified molecular graphs and conditions, calculated surface values with units and measured query outcomes. Treat the proposed material and scores here as illustrative.
 
-[Original supplied PNG](../assets/inspiration/site-transformation.png). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+[Original supplied PNG](../assets/inspiration/site-transformation.png). [Agent skill](../skills/render-structures/SKILL.md) and [drawing workflow](../skills/render-structures/references/cofdraw-schemes.md).
 
 ## Breakthrough, linked functional groups and cycling
 
@@ -186,6 +186,6 @@ Dark bonds and two ring fills preserve the origins of the network. Selected pend
 
 **Required inputs.** Source-resolved precursor and residue identities, reaction conditions, attachment points and the verified pore drawing. Obtain quantitative outcomes from the primary study.
 
-[Original supplied PNG](../assets/inspiration/cof999-route.png). [Agent skill](../skills/render-structures/SKILL.md) and [example implementation](../examples/reticular_drawing.py).
+[Original supplied PNG](../assets/inspiration/cof999-route.png). [Agent skill](../skills/render-structures/SKILL.md) and [drawing workflow](../skills/render-structures/references/cofdraw-schemes.md).
 
 [Related scientific publication](https://doi.org/10.1038/s41586-024-08080-x).

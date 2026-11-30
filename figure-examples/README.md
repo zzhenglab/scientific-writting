@@ -4,7 +4,7 @@ Choose a plate by the evidence in hand. Start with a [published figure](publishe
 
 ## Reproduce a plate
 
-Use Python 3.11 or newer and install the packages listed in [requirements](../examples/requirements.txt). For the gallery plots run `python examples/gallery_plots.py`. For the inferential examples run `python examples/statistics_plate.py`. For the workflow and small-molecule plates run `python examples/diagrams.py`. To draw the complete COF pore run `python examples/reticular_drawing.py`. For coordinate scenes run `python examples/structures.py --cache coordinates`. The last command fetches the source CIFs on its first run and reuses the local files thereafter. [Plotting style module](../examples/figure_style.py)
+Use Python 3.11 or newer and install the packages listed in [requirements](../examples/requirements.txt). For the gallery plots run `python examples/gallery_plots.py`. For the inferential examples run `python examples/statistics_plate.py`. For the workflow and small-molecule plates run `python examples/diagrams.py`. For a COF pore, run the [upstream COFdraw skill and inspect the chemistries at journal scale](../skills/render-structures/references/cofdraw-schemes.md). For coordinate scenes run `python examples/structures.py --cache coordinates`. The last command fetches the source CIFs on its first run and reuses the local files thereafter. [Plotting style module](../examples/figure_style.py)
 
 ## Plotting and atom colors
 
@@ -127,11 +127,17 @@ Coordinates come from the pinned RASPA2 prepared CIFs and deposited horse myoglo
 
 ## Molecular graphs and building blocks
 
-![Verified Tp and Pa precursors, a complete COFdraw TpPa pore and the linked ketoenamine junction](../assets/gallery/molecular-graphs.png)
+![A published COF linkage drawn before and after oxidation with the four continuation marks visible](../assets/published/hydrazide-s1.jpg)
 
-**Figure.** Building-unit connectivity in a TpPa-1 pore. (a) Triformylphloroglucinol and p-phenylenediamine supply the tritopic and ditopic units. (b) A representative pore drawn from the COFdraw graph retains six connections to the surrounding framework. (c) The enlarged junction preserves the carbonyl-bearing Tp residue and the enamine nitrogen bonded to the Pa ring. Mauve and blue fills track the two building units through the transformation.
+Nguyen and colleagues use the same skeletal scale for both structures. The carbonyl oxygens and N–H labels identify the product. Four wavy connection marks show where the two fragments continue into their frameworks. Scheme 1, © 2022 the authors, reproduced in full. [Article](https://doi.org/10.1021/acscentsci.2c00398) and [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
-The reference graph distinguishes free aldehyde and amine precursors from the ketoenamine groups in the product. Use the dark bonds to trace a closed pore and the wavy bonds to find its drawing boundary. Each ring fill is a separate vector object. The same graph provides the local junction. Use an independently sourced CIF for a claim about layer spacing or guest positions. [Editable plate](../assets/gallery/molecular-graphs.svg), [MOL graph](../examples/tppa-pore.mol), [rendering source](../examples/reticular_drawing.py), [COFdraw implementation](https://github.com/zzhenglab/COFdraw/tree/fd0f658538d86988e2214d3b99b2710ed2c9c969), [TpPa-1 chemistry](https://doi.org/10.1021/ja308278w) and [preparative conditions, Supporting Information p. 2](https://doi.org/10.1021/acscatal.3c03857).
+In the published COF-999 scheme, a reader can follow each building unit from the free precursor to the pore and locate the pendant group after conversion. Use that figure to judge the balance of dark skeletal bonds, pale ring fills and selective color. [Zhou et al., Figure 1](https://www.nature.com/articles/s41586-024-08080-x/figures/1) and [Nguyen et al., Scheme 1](https://yaghi.berkeley.edu/pdfPublications/22COFWater.pdf#page=1)
+
+For a new drawing, select the source recipe or construct an explicit design in COFdraw. Compare the native chemical export with the final journal-size placement. [Agent workflow and journal settings](../skills/render-structures/references/cofdraw-schemes.md)
+
+### Counterexample in the earlier TpPa plate
+
+The earlier plate used a COFdraw pore graph, then redrew its bonds and atom symbols with RDKit and sized each panel separately. The precursor labels remained readable while the pore nitrogens and internal double lines became faint. Its connectivity is useful for checking the chemistry. Use the two published schemes above as visual references. [Inspect the rejected rendering](../assets/gallery/molecular-graphs.png) and [inspect its source graph](../examples/tppa-pore.mol).
 
 ### Matched small-molecule structures
 

@@ -46,7 +46,7 @@
 </tr>
 <tr>
   <td>Graphs, CIFs, PDBs or instrument records</td>
-  <td><a href="skills/render-structures/SKILL.html">Structures</a>, <a href="skills/draw-schematics/SKILL.html">schematics</a>, <a href="assets/gallery/molecular-graphs.svg">TpPa pore drawing</a></td>
+  <td><a href="skills/render-structures/SKILL.html">Structures</a>, <a href="skills/draw-schematics/SKILL.html">schematics</a>, <a href="skills/render-structures/references/cofdraw-schemes.html">COFdraw workflow and ACS/Nature settings</a></td>
   <td>Identifiable molecules, crystals, local environments or a research workflow</td>
 </tr>
 <tr>
@@ -57,8 +57,9 @@
 </tbody>
 </table>
 <h2 id="find-a-reference">Find a reference</h2>
-<p>Browse <a href="figure-examples/design-boards.html">16 original design boards</a>, <a href="figure-examples/published-figures.html">published figures with page-level credits</a>, <a href="figure-examples/submissions.html">earlier supplied references</a>, <a href="reading/index.html">35 published writing examples</a>, or <a href="writing-examples/index.html">before-and-after sentences</a>. Each visual entry identifies its scientific purpose, required inputs and relevant code. Search the collection offline from the repository root.</p>
-<pre><code class="language-sh">python examples/resource_catalog.py &quot;COF pore cross-section&quot; --kind published --limit 3
+<p>Browse <a href="figure-examples/design-boards.html">16 original design boards</a>, <a href="figure-examples/published-figures.html">published figures with page-level credits</a>, <a href="figure-examples/submissions.html">earlier supplied references</a>, <a href="reading/index.html">35 published writing examples</a>, or <a href="writing-examples/index.html">before-and-after sentences</a>. Each visual entry identifies its scientific purpose, required inputs and reproduction workflow. Search the collection offline from the repository root. Use <code>--kind counterexample</code> to examine a rejected rendering and its diagnosis.</p>
+<pre><code class="language-sh">python examples/resource_catalog.py &quot;COFdraw ChemDraw bond thickness&quot; --kind skill --limit 1
+python examples/resource_catalog.py &quot;COF pore cross-section&quot; --kind published --limit 3
 python examples/resource_catalog.py &quot;paired CO NO loading&quot; --kind worked --limit 2
 python examples/resource_catalog.py &quot;reactivity&quot; --kind design --json
 python examples/check_manuscript.py templates/worked-report.md --full-article

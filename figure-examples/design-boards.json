@@ -50,7 +50,7 @@
     "lesson": "A mauve node and blue edge persist through the reaction arrow into a complete pore. The orthogonal side view supplies the stacking direction.",
     "inputs": "Free precursors, incorporated residue graphs and a structural model for any spacing or aperture. Recheck every quantity on this board.",
     "skill": "skills/render-structures/SKILL.md",
-    "procedure": "examples/reticular_drawing.py",
+    "procedure": "skills/render-structures/references/cofdraw-schemes.md",
     "related_article": "https://doi.org/10.1038/s41586-024-08080-x"
   },
   {
@@ -72,7 +72,7 @@
     "lesson": "The same two precursor colors carry from feed to incorporated pore. A reaction-site inset directs attention to the pendant group.",
     "inputs": "An atom-mapped transformation, a reported reagent and an experimental linkage assignment. The triazine heading conflicts with the published olefin-linked COF-999.",
     "skill": "skills/render-structures/SKILL.md",
-    "procedure": "examples/reticular_drawing.py",
+    "procedure": "skills/render-structures/references/cofdraw-schemes.md",
     "related_article": "https://doi.org/10.1038/s41586-024-08080-x"
   },
   {
@@ -138,7 +138,7 @@
     "lesson": "A shared orientation and selective halos make the changed bond legible. A charged surface and an acquisition plot use different color semantics.",
     "inputs": "Verified molecular graphs and conditions, calculated surface values with units and measured query outcomes. Treat the proposed material and scores here as illustrative.",
     "skill": "skills/render-structures/SKILL.md",
-    "procedure": "examples/reticular_drawing.py"
+    "procedure": "skills/render-structures/references/cofdraw-schemes.md"
   },
   {
     "id": "breakthrough-comparison",
@@ -170,7 +170,7 @@
     "lesson": "Dark bonds and two ring fills preserve the origins of the network. Selected pendant groups retain a separate accent through successive transformations.",
     "inputs": "Source-resolved precursor and residue identities, reaction conditions, attachment points and the verified pore drawing. Obtain quantitative outcomes from the primary study.",
     "skill": "skills/render-structures/SKILL.md",
-    "procedure": "examples/reticular_drawing.py",
+    "procedure": "skills/render-structures/references/cofdraw-schemes.md",
     "related_article": "https://doi.org/10.1038/s41586-024-08080-x"
   }
 ]

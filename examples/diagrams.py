@@ -134,5 +134,6 @@ def save_with_molecular_graphs(f,stem,vectors):
 
 
 if __name__=="__main__":
-    from reticular_drawing import render
-    set_style();process();fragments();render()
+    set_style()
+    process()
+    fragments()

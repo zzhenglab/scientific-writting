@@ -34,13 +34,13 @@
   },
   {
     "id": "reticular-connectivity",
-    "title": "From Tp and Pa building blocks to a complete COF pore",
-    "kind": "worked",
+    "title": "TpPa-1 at inconsistent chemical drawing scales",
+    "kind": "counterexample",
     "image": "assets/gallery/molecular-graphs.png",
-    "lesson": "Carry each monomer's pale ring fill into the repeating pore. Check the actual ketoenamine linkage in its enlarged chemical environment.",
-    "inputs": "Verified precursor graphs, COFdraw connectivity and source-supported conditions.",
+    "lesson": "The COFdraw pore was redrawn and scaled separately from the precursors. Compare bond weights and nitrogen lettering at the placed width.",
+    "inputs": "Earlier TpPa-1 plate, source molecular graph and the target journal’s chemical drawing settings.",
     "skill": "skills/render-structures/SKILL.md",
-    "procedure": "examples/reticular_drawing.py",
+    "procedure": "skills/render-structures/references/cofdraw-schemes.md",
     "source": "examples/tppa-pore.mol"
   },
   {

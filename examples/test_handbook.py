@@ -27,8 +27,23 @@ class Handbook(unittest.TestCase):
         self.assertTrue((ROOT / board["image"]).is_file())
         self.assertEqual(search("Zotero", "skill", 1)[0]["id"], "manage-references")
 
+    def test_cof_drawings_route_to_the_native_skill_and_counterexamples_are_opt_in(self):
+        query = "COFdraw ChemDraw bond thickness"
+        self.assertEqual(search(query, "skill", 1)[0]["id"], "render-structures")
+        guide = "skills/render-structures/references/cofdraw-schemes.md"
+        example = search("COF-999 building unit synthetic route", "design", 1)[0]
+        self.assertEqual(example["procedure"], guide)
+        rejected = search("TpPa COF pore", "counterexample", 1)[0]
+        self.assertEqual(rejected["id"], "reticular-connectivity")
+        self.assertEqual(rejected["procedure"], guide)
+        for mode in (None, "worked"):
+            self.assertNotIn(rejected["id"], [r["id"] for r in search("TpPa COF pore", mode, 1000)])
+        for kind in ("worked", "published", "design"):
+            self.assertNotIn("examples/reticular_drawing.py", [r["procedure"] for r in figure_rows(kind)])
+
     def test_distributed_images_and_external_pages_are_distinguishable(self):
-        rows = figure_rows("published") + figure_rows("design") + figure_rows("worked")
+        rows = [row for kind in ("published", "design", "worked", "counterexample")
+                for row in figure_rows(kind)]
         self.assertEqual(len({r["id"] for r in rows}), len(rows))
         for row in rows:
             with self.subTest(figure=row["id"]):

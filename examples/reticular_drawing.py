@@ -1,4 +1,4 @@
-"""Draw the Tp and Pa precursors, a COFdraw pore and the incorporated ketoenamine linkage."""
+"""Reproduce the archived TpPa style counterexample. For new figures, use the COFdraw workflow in the structure skill."""
 from io import BytesIO
 from pathlib import Path
 import xml.etree.ElementTree as ET

@@ -9,12 +9,13 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 FIGURES = ROOT / "figure-examples"
-INDEX = {"design": "design-boards", "published": "published-figures", "worked": "worked-figures"}
+INDEX = {"design": "design-boards", "published": "published-figures",
+         "worked": "worked-figures", "counterexample": "worked-figures"}
 
 
 SKILL_TOPICS = {
     "plot-figures": "paired CO NO loading adsorption isotherm populations heatmap distribution thresholds colors palettes confidence uncertainty",
-    "render-structures": "MOF COF CIF heme protein PDB pore cross-section organic building blocks reticular connectivity stacking",
+    "render-structures": "MOF COF CIF heme protein PDB pore cross-section organic building blocks reticular connectivity stacking COFdraw ChemDraw ACS Nature bond thickness atom labels continuation ports",
     "draw-schematics": "agent workflow experimental apparatus feedback instrument acquisition mechanism",
     "write-manuscript": "draft outline abstract introduction results concluding remarks Herein narrative",
     "revise-paper": "author revision preserve prose new data scientific claims",
@@ -26,7 +27,8 @@ SKILL_TOPICS = {
 
 
 def figure_rows(kind):
-    return json.loads((FIGURES / (INDEX[kind] + ".json")).read_text(encoding="utf8"))
+    rows = json.loads((FIGURES / (INDEX[kind] + ".json")).read_text(encoding="utf8"))
+    return [row for row in rows if row["kind"] == kind]
 
 
 def skill_rows():
@@ -66,8 +68,10 @@ def save_page(name, paragraphs):
 
 
 def resource_links(row):
-    return (f'[Agent skill](../{row["skill"]}) and '
-            f'[example implementation](../{row["procedure"]}).')
+    if row["procedure"] == row["skill"]:
+        return f'[Agent workflow](../{row["skill"]}).'
+    label = "drawing workflow" if row["procedure"].endswith(".md") else "example implementation"
+    return f'[Agent skill](../{row["skill"]}) and [{label}](../{row["procedure"]}).'
 
 
 def design_gallery():
@@ -119,7 +123,8 @@ def main():
         sys.stdout.reconfigure(encoding="utf8")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("query", nargs="*", help="For example, pore cross-section or diffraction")
-    parser.add_argument("--kind", choices=("published", "design", "skill", "worked"))
+    parser.add_argument("--kind", choices=("published", "design", "skill", "worked", "counterexample"),
+                        help="Counterexamples are returned only when requested explicitly.")
     parser.add_argument("--limit", default=8, type=int)
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--build", action="store_true", help="Regenerate the two Markdown gallery pages")
@@ -139,7 +144,8 @@ def main():
             print(f'{r["kind"]:9} {r["id"]:24} {r["title"]}\n          {location}')
             print("          Skill: " + r["skill"])
             if "procedure" in r:
-                print("          Code: " + r["procedure"])
+                label = "Workflow" if r["procedure"].endswith(".md") else "Code"
+                print(f"          {label}: {r['procedure']}")
             if "source" in r:
                 print("          Input: "+r["source"])
     if not rows:

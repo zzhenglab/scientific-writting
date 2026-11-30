@@ -63,9 +63,6 @@ def main():
     for number,items in mapping.items():
         card=strip([tile(*item) for item in items],width=360 if len(items)==1 else 760,height=255)
         card.save(GALLERY/f"companion-{number:02}.png",optimize=True)
-    # The homepage preview uses complete plates, preserving their chemical context.
-    images = [Image.open(GALLERY/"molecular-graphs.png"), Image.open(GALLERY/"coordination-environments.png")]
-    strip(images, width=1200, height=400).save(GALLERY/"collection-preview.png",optimize=True)
 
 
 if __name__=="__main__":main()
