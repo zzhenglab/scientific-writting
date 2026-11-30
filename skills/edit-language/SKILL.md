@@ -1,0 +1,24 @@
+---
+name: edit-language
+description: Edit scientific sentences for agency, evidence, register and the lab’s recurring language preferences.
+---
+
+# Verbs, transitions and scientific tone
+
+Choose the verb from the evidence. **Measured** refers to an instrument reading. **Calculated** identifies an output under a stated model. **Digitized** identifies values recovered from a published graph. **Predicted** requires a forecast made before the observation. **Observed** needs an identifiable observer or measurement. **Proposed** describes a design awaiting a test. “The framework released CO” and “myoglobin accumulated bound CO” require different measurements.
+
+| Intended relationship | Expression to consider | What the next clause must supply |
+| --- | --- | --- |
+| Mechanism | by virtue of, attributable to, ascribed to | A chemical feature and evidence linking it to the effect |
+| Evidence enabling a decision | having … in hand, in light of, accordingly | A preceding result and the next decision |
+| Unresolved interpretation | the extent to which, it remains unclear whether, it is plausible that | A measurable ambiguity or competing explanation |
+| Scope or comparison | with respect to, whereas, albeit | An explicit basis for comparison |
+| A proposed test | to this end, one can consider, it is instructive to | A specific measurement and its discriminating outcome |
+
+These are options in the lab’s editorial vocabulary. Use a distinctive expression once per manuscript when it earns its place. An occasional second use can be justified by context. Read the [published passages](../../reading/README.md) to see how chemical nouns and evidence carry the argument.
+
+Additional options include *hitherto, herein, yet, indeed, hence, thereby, considering, conceptually, nevertheless, in response to, empirically, subtle, adaptive, anisotropic, rendering, amenable, stochastic, augmented, aligned, post hoc,* and *a previously unrecognized role of*. Reserve *unambiguously* for an observation that actually resolves the alternatives. Replace *synergistic* with a defined comparison whenever the study measures an interaction. A *path-dependent* effect requires evidence that changing the order of operations changes the outcome.
+
+In new manuscript prose, use sentences of at least seven words and avoid consecutive sentences shorter than ten. Vary sentence length through the science. Keep the first sentence of a Results paragraph connected to its argument. Avoid question marks, em dashes, stacked qualifications, promotional adjectives and chronological lab-log narration. Omit the stock constructions “neither … nor,” “not only … but also,” “not … but,” “rather,” and “rather than” as contrast devices. Section headings, axis labels, units and panel identifiers follow their own shorter forms.
+
+**Line edit.** Draft wording might read “Interestingly, the remarkable system was able to successfully validate the surprising result.” Replace it with “An independent seed reproduced the ordering of the two framework loadings.” If the intervals overlap, state which ordering the data can resolve. Give the qualification once at the point where it changes the claim.

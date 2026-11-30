@@ -1,0 +1,48 @@
+---
+name: render-structures
+description: Render MOF, COF, molecular and biomolecular evidence from verified structures.
+---
+
+# From crystal coordinates to chemical illustrations
+
+Start with the chemical comparison. Record the source DOI, CIF or PDB identifier, specimen preparation, occupancy or disorder choice, coordinate model, unit cell, assembly or chain, and the viewing direction. Save the selection and camera with the figure script. The same nominal material can have multiple coordinate models.
+
+![Matched space-filling and chemical drawings of three COF pore fragments](../../assets/pore-wall.png)
+
+**Same pore, two representations.** In Nguyen and colleagues’ Figure 1, the upper row shows the surface encountered by a guest. The lower row exposes the bonds and donor or acceptor groups responsible for that environment. The three columns preserve material identity. For a student figure, draw the bond network first, align the space-filling projection, and check that the distinctive group occupies the same sector in both views. [Original Figure 1](https://yaghi.berkeley.edu/pdfPublications/25Pinpoint.pdf) · [Credits](../../assets/CREDITS.md)
+
+![Precursors and coordination units connected to MOF and COF products](../../assets/chemical-synthesis.png)
+
+**Show the bond that creates the framework.** In Zheng and colleagues’ Figure 1, discrete linkers and coordination units sit above the extended MOF products, while the COF row traces the transformation between organic precursors and the product pore. Before adding a synthesis arrow, check denticity, orientation, stoichiometry and the state of the drawn functional group. [Original Figure 1](https://yaghi.berkeley.edu/pdfPublications/23GPTGroup.pdf)
+
+**MOFs.** Inspect the CIF in Mercury, VESTA or a periodic viewer. Expand the lattice through the adjacent cells before cropping coordination shells. Verify bond lengths and coordination number against the source. Draw the metal polyhedron and one complete secondary building unit. Use an aperture-normal camera for the pore cross-section. Fade the surrounding periodic network and retain full opacity on the local site. Label a distance only between atoms actually present in that coordinate set.
+
+**COFs.** Use COFdraw for the building-block or framework diagram and an identified CIF for a three-dimensional layer. Show the precursor and the incorporated linkage with their respective bonds. For stacked layers, use an oblique projection, one opaque front layer and paler rear layers. Match camera and scale across variants. For an electrostatic intervention show the original atoms, affected bonds and direction of charge change. Keep equivalent nitrogens the same size. Derive guest positions from simulation frames or insertion maps, identifying the selection rule.
+
+![Local COF charge environments](../../assets/cof-fragments.png)
+
+**Molecules.** Generate a two-dimensional depiction from a verified molecular graph with RDKit. Check bond order, formal charge, isotope, radical and stereochemistry. A SMILES for a free linker precursor and a periodic residue represent different species. Use ball-and-stick for coordination geometry, space filling for steric access and an ordinary chemical drawing for a covalent transformation.
+
+**Proteins.** Select the experimental PDB model, chain, heme, iron, deposited ligand and proximal coordinating residue. Check alternate conformers and occupancies. In PyMOL or ChimeraX render a pale ribbon surrounding a detailed binding pocket. Align comparable sites by porphyrin atoms, keep the camera and atomic radii consistent, and annotate the measured ligand–iron distance. State the probe radius for an accessibility calculation. A coordination distance describes geometry. Binding affinity requires its own evidence.
+
+![Three deposited heme environments](../../assets/heme-sites.png)
+
+For new structures the lab often uses light gray carbon, pink oxygen, green nitrogen and yellow sulfur. Give every additional metal its actual displayed color. Specify which hydrogens were hidden. Retain explicit hydrogen atoms when they explain the orientation of a gas. Preserve deposited identities, drawing scale and annotations when cropping an image. Export the artwork on a white or transparent background with enough surrounding space to keep a complete chemical object.
+
+
+The [PyMOL scene](../../examples/heme.pml) fetches the deposited 1DWR structure and selects the heme and its local coordination environment. Inspect the deposited residue and chain labels before adding a distance. For a comparative panel, save the aligned camera and use the same crop for each site. [PDB entry 1DWR](https://www.rcsb.org/structure/1DWR) · [COFdraw](https://github.com/zzhenglab/COFdraw)
+
+
+## From chemical structure to a spatial result
+
+![Calculated adsorption sites in three chemically identified COFs](../../assets/guest-sites.png)
+
+In Nguyen and colleagues’ Figure 3 the reader can count and locate computed sites within each pore. The associated onset humidity is a separate experimental observable. Preserve that distinction when annotating a site with a measured material property. [Original Figure 3](https://yaghi.berkeley.edu/pdfPublications/25Pinpoint.pdf)
+
+![Two selected guest configurations with distances to a nitro oxygen](../../assets/guest-pair.png)
+
+The two local views use the same host, camera and atom radii. The selection rule is the Boltzmann-weighted median insertion energy within the nitro shell. A distance joins the guest center of mass to its nearest nitro oxygen. Pale framework atoms retain context while the guest and nitro group stay legible.
+
+![H₂S and CO insertion density in the same pore section](../../assets/pore-map.png)
+
+A configuration illustrates one placement. The map summarizes many insertions relative to uniform density. Read the shared length scale and normalization before comparing the two guests. Placing the map beside the molecular view gives the reader a way to distinguish local geometry from the distribution of sampled states.
