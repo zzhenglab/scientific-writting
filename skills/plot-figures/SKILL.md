@@ -61,3 +61,5 @@ In a ball-and-stick scene, distinguish categorical chart colors from elemental c
 ## Applying a palette
 
 Select one of the [seven registered schemes](../../examples/palettes.json) for the scientific comparison. Scheme 1 is the default, Schemes 2–4 offer alternative contrasts, and Schemes 5–7 cover automation, reaction selectivity and reticular building units. Call `set_style(scheme=4)` and `palette(4)` from the [shared style module](../../examples/figure_style.py). The [seven worked editions](../../figure-examples/README.md#the-same-chemistry-in-seven-palettes) show identical data, a process, a molecular graph and a real metal coordination shell under each scheme. Preserve line and marker distinctions in grayscale. Keep colored atom identities fixed when a categorical fill changes. The [supplied boards](../../figure-examples/design-boards.md) preserve the examples exactly as delivered.
+
+For PXRD and sorption, apply the [published figure conventions and laboratory stroke settings](references/pxrd-sorption.md). Proof the measured and calculated traces, marker interiors, pressure units and panel alignment at final size.

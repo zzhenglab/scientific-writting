@@ -20,6 +20,16 @@ The left image comes from the laboratory design collection. The right is Figure 
 | Graphs, CIFs, PDBs or instrument records | [Structures](skills/render-structures/SKILL.md), [schematics](skills/draw-schematics/SKILL.md), [COFdraw workflow and ACS/Nature settings](skills/render-structures/references/cofdraw-schemes.md) | Identifiable molecules, crystals, local environments or a research workflow |
 | Word article, SI and references | [Captions](skills/caption-and-cite/SKILL.md), [Zotero](skills/manage-references/SKILL.md), [Word templates](templates/supporting-information.md) | Linked citations, section contents, callouts and publication proofs |
 
+## PXRD, sorption and color choice
+
+| Laboratory Scheme 1 in use | Published water sorption comparison |
+| --- | --- |
+| ![Soft pastel palette applied to scientific graphics](assets/gallery/palette-example-1.png) | ![Water sorption branches of two frameworks at 25 °C](assets/published/hydrazide-2.jpg) |
+
+For a diffraction refinement, give the measured profile, fit, difference and Bragg positions distinct visual roles. For sorption, use color for material identity and marker fill for branch. The published example at right uses this distinction to reveal a shift in pore filling. [Nguyen et al., Figure 2](https://doi.org/10.1021/acscentsci.2c00398) and [image credits](assets/CREDITS.md).
+
+Use Scheme 1 indigo and teal for two materials. For a third series in a crowded panel, add a distinct marker and reserve pale colors for supporting marks. For comparisons against a neutral reference, Scheme 4 pairs orange and teal with gray. [Scheme 4 examples](assets/gallery/palette-example-4.png) and [PXRD and sorption drawing guide with wording examples](skills/plot-figures/references/pxrd-sorption.md).
+
 ## Find a reference
 
 Browse [16 original design boards](figure-examples/design-boards.md), [published figures with page-level credits](figure-examples/published-figures.md), [earlier supplied references](figure-examples/submissions.md), [35 published writing examples](reading/README.md), or [before-and-after sentences](writing-examples/README.md). Each visual entry identifies its scientific purpose, required inputs and reproduction workflow. Search the collection offline from the repository root. Use `--kind counterexample` to examine a rejected rendering and its diagnosis.
