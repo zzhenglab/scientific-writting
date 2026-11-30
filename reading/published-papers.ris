@@ -680,3 +680,474 @@ EP  - 10191
 DO  - 10.1073/pnas.0602439103
 UR  - https://doi.org/10.1073/pnas.0602439103
 ER  -
+
+TY  - JOUR
+TI  - Image and data mining in reticular chemistry powered by GPT-4V
+AU  - Zheng, Zhiling
+AU  - He, Zhiguo
+AU  - Khattab, Omar
+AU  - Rampal, Nakul
+AU  - Zaharia, Matei A.
+AU  - Borgs, Christian
+AU  - Chayes, Jennifer T.
+AU  - Yaghi, Omar M.
+JO  - Digital Discovery
+PY  - 2024
+VL  - 3
+SP  - 491
+EP  - 501
+DO  - 10.1039/d3dd00239j
+UR  - https://doi.org/10.1039/d3dd00239j
+ER  -
+
+TY  - JOUR
+TI  - Directing Molecular Weaving of Covalent Organic Frameworks and Their Dimensionality by Angular Control
+AU  - Han, Xing
+AU  - Neumann, S. Ephraim
+AU  - Nannenga, Brent L.
+AU  - Wang, Kaiyu
+AU  - Li, Kelvin Kam-Yun
+AU  - Mirzaei, Saber
+AU  - Yao, Xuan
+AU  - Zhu, Chenhui
+AU  - Gao, Mei-Yan
+AU  - Zhang, Yue-Biao
+AU  - Cui, Yong
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2023
+VL  - 145
+SP  - 22885
+EP  - 22889
+DO  - 10.1021/jacs.3c09691
+UR  - https://doi.org/10.1021/jacs.3c09691
+ER  -
+
+TY  - JOUR
+TI  - A GPT‐4 Reticular Chemist for Guiding MOF Discovery**
+AU  - Zheng, Zhiling
+AU  - Rong, Zichao
+AU  - Rampal, Nakul
+AU  - Borgs, Christian
+AU  - Chayes, Jennifer T.
+AU  - Yaghi, Omar M.
+JO  - Angewandte Chemie International Edition
+PY  - 2023
+VL  - 62
+SP  - e202311983
+DO  - 10.1002/anie.202311983
+UR  - https://doi.org/10.1002/anie.202311983
+ER  -
+
+TY  - JOUR
+TI  - ChatGPT Chemistry Assistant for Text Mining and the Prediction of MOF Synthesis
+AU  - Zheng, Zhiling
+AU  - Zhang, Oufan
+AU  - Borgs, Christian
+AU  - Chayes, Jennifer T.
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2023
+VL  - 145
+SP  - 18048
+EP  - 18062
+DO  - 10.1021/jacs.3c05819
+UR  - https://doi.org/10.1021/jacs.3c05819
+ER  -
+
+TY  - JOUR
+TI  - A Porous Crystalline Nitrone‐Linked Covalent Organic Framework**
+AU  - Kurandina, Daria
+AU  - Huang, Banruo
+AU  - Xu, Wentao
+AU  - Hanikel, Nikita
+AU  - Darù, Andrea
+AU  - Stroscio, Gautam D.
+AU  - Wang, Kaiyu
+AU  - Gagliardi, Laura
+AU  - Toste, F. Dean
+AU  - Yaghi, Omar M.
+JO  - Angewandte Chemie International Edition
+PY  - 2023
+VL  - 62
+SP  - e202307674
+DO  - 10.1002/anie.202307674
+UR  - https://doi.org/10.1002/anie.202307674
+ER  -
+
+TY  - JOUR
+TI  - Covalent Organic Frameworks for Carbon Dioxide Capture from Air
+AU  - Lyu, Hao
+AU  - Li, Haozhe
+AU  - Hanikel, Nikita
+AU  - Wang, Kaiyu
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2022
+VL  - 144
+SP  - 12989
+EP  - 12995
+DO  - 10.1021/jacs.2c05382
+UR  - https://doi.org/10.1021/jacs.2c05382
+ER  -
+
+TY  - JOUR
+TI  - Carbon Dioxide Capture Chemistry of Amino Acid Functionalized Metal–Organic Frameworks in Humid Flue Gas
+AU  - Lyu, Hao
+AU  - Chen, Oscar Iu-Fan
+AU  - Hanikel, Nikita
+AU  - Hossain, Mohammad I.
+AU  - Flaig, Robinson W.
+AU  - Pei, Xiaokun
+AU  - Amin, Ameer
+AU  - Doherty, Mark D.
+AU  - Impastato, Rebekah K.
+AU  - Glover, T. Grant
+AU  - Moore, David R.
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2022
+VL  - 144
+SP  - 2387
+EP  - 2396
+DO  - 10.1021/jacs.1c13368
+UR  - https://doi.org/10.1021/jacs.1c13368
+ER  -
+
+TY  - JOUR
+TI  - Entanglement of Square Nets in Covalent Organic Frameworks
+AU  - Jin, Fangying
+AU  - Nguyen, Ha L.
+AU  - Zhong, Zhiye
+AU  - Han, Xing
+AU  - Zhu, Chenhui
+AU  - Pei, Xiaokun
+AU  - Ma, Yanhang
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2022
+VL  - 144
+SP  - 1539
+EP  - 1544
+DO  - 10.1021/jacs.1c13468
+UR  - https://doi.org/10.1021/jacs.1c13468
+ER  -
+
+TY  - JOUR
+TI  - 3D Covalent Organic Frameworks Selectively Crystallized through Conformational Design
+AU  - Nguyen, Ha L.
+AU  - Gropp, Cornelius
+AU  - Ma, Yanhang
+AU  - Zhu, Chenhui
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2020
+VL  - 142
+SP  - 20335
+EP  - 20339
+DO  - 10.1021/jacs.0c11064
+UR  - https://doi.org/10.1021/jacs.0c11064
+ER  -
+
+TY  - JOUR
+TI  - Design of higher valency in covalent organic frameworks
+AU  - Gropp, Cornelius
+AU  - Ma, Tianqiong
+AU  - Hanikel, Nikita
+AU  - Yaghi, Omar M.
+JO  - Science
+PY  - 2020
+VL  - 370
+SP  - eabd6406
+DO  - 10.1126/science.abd6406
+UR  - https://doi.org/10.1126/science.abd6406
+ER  -
+
+TY  - JOUR
+TI  - Ester-Linked Crystalline Covalent Organic Frameworks
+AU  - Zhao, Chenfei
+AU  - Lyu, Hao
+AU  - Ji, Zhe
+AU  - Zhu, Chenhui
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2020
+VL  - 142
+SP  - 14450
+EP  - 14454
+DO  - 10.1021/jacs.0c07015
+UR  - https://doi.org/10.1021/jacs.0c07015
+ER  -
+
+TY  - JOUR
+TI  - Multistep Solid-State Organic Synthesis of Carbamate-Linked Covalent Organic Frameworks
+AU  - Lyle, Steven J.
+AU  - Osborn Popp, Thomas M.
+AU  - Waller, Peter J.
+AU  - Pei, Xiaokun
+AU  - Reimer, Jeffrey A.
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2019
+VL  - 141
+SP  - 11253
+EP  - 11258
+DO  - 10.1021/jacs.9b04731
+UR  - https://doi.org/10.1021/jacs.9b04731
+ER  -
+
+TY  - JOUR
+TI  - Porous Crystalline Olefin-Linked Covalent Organic Frameworks
+AU  - Lyu, Hao
+AU  - Diercks, Christian S.
+AU  - Zhu, Chenhui
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2019
+VL  - 141
+SP  - 6848
+EP  - 6852
+DO  - 10.1021/jacs.9b02848
+UR  - https://doi.org/10.1021/jacs.9b02848
+ER  -
+
+TY  - JOUR
+TI  - Urea-Linked Covalent Organic Frameworks
+AU  - Zhao, Chenfei
+AU  - Diercks, Christian S.
+AU  - Zhu, Chenhui
+AU  - Hanikel, Nikita
+AU  - Pei, Xiaokun
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2018
+VL  - 140
+SP  - 16438
+EP  - 16441
+DO  - 10.1021/jacs.8b10612
+UR  - https://doi.org/10.1021/jacs.8b10612
+ER  -
+
+TY  - JOUR
+TI  - Crystalline Dioxin-Linked Covalent Organic Frameworks from Irreversible Reactions
+AU  - Zhang, Bing
+AU  - Wei, Mufeng
+AU  - Mao, Haiyan
+AU  - Pei, Xiaokun
+AU  - Alshmimri, Sultan A.
+AU  - Reimer, Jeffrey A.
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2018
+VL  - 140
+SP  - 12715
+EP  - 12719
+DO  - 10.1021/jacs.8b08374
+UR  - https://doi.org/10.1021/jacs.8b08374
+ER  -
+
+TY  - JOUR
+TI  - Conversion of Imine to Oxazole and Thiazole Linkages in Covalent Organic Frameworks
+AU  - Waller, Peter J.
+AU  - AlFaraj, Yasmeen S.
+AU  - Diercks, Christian S.
+AU  - Jarenwattananon, Nanette N.
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2018
+VL  - 140
+SP  - 9099
+EP  - 9103
+DO  - 10.1021/jacs.8b05830
+UR  - https://doi.org/10.1021/jacs.8b05830
+ER  -
+
+TY  - JOUR
+TI  - Synthesis and Characterization of Metal–Organic Framework-74 Containing 2, 4, 6, 8, and 10 Different Metals
+AU  - Wang, Lisa J.
+AU  - Deng, Hexiang
+AU  - Furukawa, Hiroyasu
+AU  - Gándara, Felipe
+AU  - Cordova, Kyle E.
+AU  - Peri, Dani
+AU  - Yaghi, Omar M.
+JO  - Inorganic Chemistry
+PY  - 2014
+VL  - 53
+SP  - 5881
+EP  - 5883
+DO  - 10.1021/ic500434a
+UR  - https://doi.org/10.1021/ic500434a
+ER  -
+
+TY  - JOUR
+TI  - Storage of Hydrogen, Methane, and Carbon Dioxide in Highly Porous Covalent Organic Frameworks for Clean Energy Applications
+AU  - Furukawa, Hiroyasu
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2009
+VL  - 131
+SP  - 8875
+EP  - 8883
+DO  - 10.1021/ja9015765
+UR  - https://doi.org/10.1021/ja9015765
+ER  -
+
+TY  - JOUR
+TI  - A Porous Covalent Organic Framework with Voided Square Grid Topology for Atmospheric Water Harvesting
+AU  - Nguyen, Ha L.
+AU  - Hanikel, Nikita
+AU  - Lyle, Steven J.
+AU  - Zhu, Chenhui
+AU  - Proserpio, Davide M.
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2020
+VL  - 142
+SP  - 2218
+EP  - 2221
+DO  - 10.1021/jacs.9b13094
+UR  - https://doi.org/10.1021/jacs.9b13094
+ER  -
+
+TY  - JOUR
+TI  - Evolution of water structures in metal-organic frameworks for improved atmospheric water harvesting
+AU  - Hanikel, Nikita
+AU  - Pei, Xiaokun
+AU  - Chheda, Saumil
+AU  - Lyu, Hao
+AU  - Jeong, WooSeok
+AU  - Sauer, Joachim
+AU  - Gagliardi, Laura
+AU  - Yaghi, Omar M.
+JO  - Science
+PY  - 2021
+VL  - 374
+SP  - 454
+EP  - 459
+DO  - 10.1126/science.abj0890
+UR  - https://doi.org/10.1126/science.abj0890
+ER  -
+
+TY  - JOUR
+TI  - Hydrazine-Hydrazide-Linked Covalent Organic Frameworks for Water Harvesting
+AU  - Nguyen, Ha L.
+AU  - Gropp, Cornelius
+AU  - Hanikel, Nikita
+AU  - Möckel, Anna
+AU  - Lund, Alicia
+AU  - Yaghi, Omar M.
+JO  - ACS Central Science
+PY  - 2022
+VL  - 8
+SP  - 926
+EP  - 932
+DO  - 10.1021/acscentsci.2c00398
+UR  - https://doi.org/10.1021/acscentsci.2c00398
+ER  -
+
+TY  - JOUR
+TI  - Single-crystal x-ray diffraction structures of covalent organic frameworks
+AU  - Ma, Tianqiong
+AU  - Kapustin, Eugene A.
+AU  - Yin, Shawn X.
+AU  - Liang, Lin
+AU  - Zhou, Zhengyang
+AU  - Niu, Jing
+AU  - Li, Li-Hua
+AU  - Wang, Yingying
+AU  - Su, Jie
+AU  - Li, Jian
+AU  - Wang, Xiaoge
+AU  - Wang, Wei David
+AU  - Wang, Wei
+AU  - Sun, Junliang
+AU  - Yaghi, Omar M.
+JO  - Science
+PY  - 2018
+VL  - 361
+SP  - 48
+EP  - 52
+DO  - 10.1126/science.aat7679
+UR  - https://doi.org/10.1126/science.aat7679
+ER  -
+
+TY  - JOUR
+TI  - Single-Crystal Structure of a Covalent Organic Framework
+AU  - Zhang, Yue-Biao
+AU  - Su, Jie
+AU  - Furukawa, Hiroyasu
+AU  - Yun, Yifeng
+AU  - Gándara, Felipe
+AU  - Duong, Adam
+AU  - Zou, Xiaodong
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2013
+VL  - 135
+SP  - 16336
+EP  - 16339
+DO  - 10.1021/ja409033p
+UR  - https://doi.org/10.1021/ja409033p
+ER  -
+
+TY  - JOUR
+TI  - Molecular weaving of chicken-wire covalent organic frameworks
+AU  - Han, Xing
+AU  - Ma, Tianqiong
+AU  - Nannenga, Brent L.
+AU  - Yao, Xuan
+AU  - Neumann, S. Ephraim
+AU  - Kumar, Punit
+AU  - Kwon, Junpyo
+AU  - Rong, Zichao
+AU  - Wang, Kaiyu
+AU  - Zhang, Yuebiao
+AU  - Navarro, Jorge A.R.
+AU  - Ritchie, Robert O.
+AU  - Cui, Yong
+AU  - Yaghi, Omar M.
+JO  - Chem
+PY  - 2023
+VL  - 9
+SP  - 2509
+EP  - 2517
+DO  - 10.1016/j.chempr.2023.07.015
+UR  - https://doi.org/10.1016/j.chempr.2023.07.015
+ER  -
+
+TY  - JOUR
+TI  - A Synthetic Route for Crystals of Woven Structures, Uniform Nanocrystals, and Thin Films of Imine Covalent Organic Frameworks
+AU  - Zhao, Yingbo
+AU  - Guo, Lei
+AU  - Gándara, Felipe
+AU  - Ma, Yanhang
+AU  - Liu, Zheng
+AU  - Zhu, Chenhui
+AU  - Lyu, Hao
+AU  - Trickett, Christopher A.
+AU  - Kapustin, Eugene A.
+AU  - Terasaki, Osamu
+AU  - Yaghi, Omar M.
+JO  - Journal of the American Chemical Society
+PY  - 2017
+VL  - 139
+SP  - 13166
+EP  - 13172
+DO  - 10.1021/jacs.7b07457
+UR  - https://doi.org/10.1021/jacs.7b07457
+ER  -
+
+TY  - JOUR
+TI  - Sequencing of metals in multivariate metal-organic frameworks
+AU  - Ji, Zhe
+AU  - Li, Tong
+AU  - Yaghi, Omar M.
+JO  - Science
+PY  - 2020
+VL  - 369
+SP  - 674
+EP  - 680
+DO  - 10.1126/science.aaz4304
+UR  - https://doi.org/10.1126/science.aaz4304
+ER  -

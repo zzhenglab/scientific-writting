@@ -11,6 +11,8 @@ Apply this standard to an original full-length chemistry research article. An au
 | Results and Discussion | Move from observation through interpretation to a discriminating comparison. Carry a chemical entity, preparation, variable or unresolved mechanism into the next paragraph. | Use one or two further formal enumerations across a full article when the science warrants them. At the outset of a study, state the initial premise. When that premise changes, give the measurement that changes it. |
 | Concluding Remarks | Use this exact heading. Use **hitherto** in its prose, ordinarily once, with a specific earlier state of knowledge. Open with the chemistry and the evidence, preserving *Conceptually* for another context. | Usually one or two paragraphs suffice. Identify what becomes experimentally accessible and the conditions under which the conclusion holds. |
 
+Choose an abstract opening suited to the paper. Work through the [chemical question, discriminating observation and paired writing examples](chemical-judgment.md). A full article ordinarily supports the parallel Herein triplet. Where the evidence yields fewer independent contributions, retain them, flag the mismatch and leave the third claim unwritten. If the earlier comparator for *hitherto* cannot be documented, flag the gap in the editorial note.
+
 ## Diction, confidence and continuity
 
 Use chemical nouns and active scientific verbs. An instrument measures a response. A simulation calculates an inventory under stated conditions. A hypothesis predicts a change before the experiment. A calibrated model estimates a quantity from a separate observable. A literature report records the original authors' observation. Keep these subjects and objects identifiable throughout the article.

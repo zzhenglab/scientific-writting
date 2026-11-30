@@ -11,7 +11,8 @@ from lxml import etree
 
 from check_manuscript import inspect
 from word_references import audit_doc, format_doc, W
-from word_templates import native_field
+from word_templates import native_field, master, start_pair
+from word_pair_check import check_pair
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -97,6 +98,69 @@ class DocumentRules(unittest.TestCase):
             format_doc(path, path, "main")
             self.assertTrue(any("Supporting Information, Section S10" in s for s in audit_doc(path, "main")))
 
+    def test_immutable_masters_and_distinct_document_roles(self):
+        from hashlib import sha256
+        before = [sha256(master(k).read_bytes()).hexdigest() for k in ("main", "si")]
+        with TemporaryDirectory() as td:
+            main, si = start_pair(Path(td) / "new")
+            self.assertEqual(main.read_bytes(), master("main").read_bytes())
+            self.assertEqual(si.read_bytes(), master("si").read_bytes())
+            with self.assertRaises(FileExistsError):
+                start_pair(main.parent)
+            delivered = ROOT / "examples/word"
+            article = delivered / "Main_Text.docx"
+            supplement = delivered / "Supporting_Information.docx"
+            self.assertEqual(check_pair(article, supplement, proofs=True), [])
+            self.assertTrue(check_pair(supplement, article))
+            self.assertEqual(before, [sha256(master(k).read_bytes()).hexdigest() for k in ("main", "si")])
+
+    def test_pair_catches_damage_hidden_by_good_looking_pdf(self):
+        from docx.enum.text import WD_ALIGN_PARAGRAPH
+        from docx.shared import Pt
+        saved = ROOT / "examples/word"
+        with TemporaryDirectory() as td:
+            article, supplement = start_pair(td, saved / "Main_Text.docx", saved / "Supporting_Information.docx")
+            a = Document(article)
+            title = next(p for p in a.paragraphs if p.style.style_id == "BATitle")
+            title.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+            title.runs[0].font.size = Pt(8)
+            byline = next(p for p in a.paragraphs if p.style.style_id == "BBAuthorName")
+            byline._p.getparent().remove(byline._p)
+            a.save(article)
+            si = Document(supplement)
+            entry = next(p for p in si.paragraphs if p.style.style_id == "SIContentsEntry")
+            entry.text = entry.text
+            si.save(supplement)
+            issues = check_pair(article, supplement)
+            for expectation in ("title size", "BBAuthorName", "native title and page references"):
+                self.assertTrue(any(expectation in issue for issue in issues), issues)
+
+    def test_author_copy_and_second_pass_preserve_fields_and_art(self):
+        with TemporaryDirectory() as td:
+            folder = Path(td)
+            example = ROOT / "examples/word"
+            src = example / "Main_Text.docx"
+            src_si = example / "Supporting_Information.docx"
+            edited = folder / "author.docx"
+            doc = Document(src)
+            p = next(p for p in doc.paragraphs if p.text.startswith("At a relative pressure"))
+            p.add_run(" The pressure grid contains 22 sampled conditions per configuration.")
+            native_field(p, 'ADDIN ZOTERO_ITEM CSL_CITATION {"citationID":"synthetic-regression"}', "1")
+            doc.save(edited)
+            main, si = start_pair(folder / "revision", edited, src_si)
+            self.assertEqual(main.read_bytes(), edited.read_bytes())
+            main2, si2 = start_pair(folder / "polish", main, si)
+            format_doc(main2, main2, "main")
+            self.assertEqual(si2.read_bytes(), src_si.read_bytes())
+            for tag in ("instrText", "t", "drawing"):
+                a, b = (list(part(path).iter(W+tag)) for path in (edited, main2))
+                self.assertEqual([n.text for n in a], [n.text for n in b])
+            with ZipFile(edited) as a, ZipFile(main2) as b:
+                for name in a.namelist():
+                    if name.startswith("word/media/") or name=="word/styles.xml":
+                        self.assertEqual(a.read(name), b.read(name))
+            self.assertEqual(check_pair(main2, si2), [])
+
     def test_templates_have_real_fields_and_end_matter(self):
         si_path = ROOT / "templates/supporting-information.docx"
         si = part(si_path)
@@ -104,7 +168,7 @@ class DocumentRules(unittest.TestCase):
         for n in range(1, 11):
             self.assertIn(f"REF SISection{n} \\h", codes)
             self.assertIn(f"PAGEREF SISection{n} \\h", codes)
-        self.assertEqual([n.text.strip() for n in part(si_path, "word/footer1.xml").iter(W+"instrText")], ["PAGE"])
+        self.assertIn("PAGE", " ".join(n.text or "" for n in part(si_path, "word/footer1.xml").iter(W+"instrText")).split())
         self.assertEqual(len(list(si.iter(W+"bookmarkStart"))), 10)
         self.assertFalse(list(audit_doc(si_path, "si")))
         article_path = ROOT / "templates/acs-manuscript.docx"

@@ -44,7 +44,7 @@ def paragraphs(path):
             text="".join(n.text or "" for n in p.iter(W+"t")).strip()
             code=" ".join(n.text or "" for n in p.iter(W+"instrText"))
             code+=" "+" ".join(n.get(W+"instr","") for n in p.iter(W+"fldSimple"))
-            heading=name.startswith(("heading","title","subtitle")) or heading_text(text) in HEADINGS
+            heading=name.startswith(("heading","title","subtitle")) or name in {"bdabstract","faauthorinfosubtitle"} or heading_text(text) in HEADINGS
             yield i,text,"heading" if heading else name,("ZOTERO_ITEM" in code)
     else:
         fence=False;body=[];start=0
@@ -88,6 +88,7 @@ def inspect(path):
             prev=None
             continue
         plain=raw.replace("**","").strip()
+        if role in {"batitle","bbauthorname","bcauthoraddress","facorrespondingauthorfootnote","sititle","siauthors","siaffiliations"}:continue
         if role.startswith(("caption","quotation","quote","reference","bibliography")) or CAPTION.match(plain):continue
         if plain.startswith(("“","\"")) and plain.endswith(("”",'\"')):continue
         if plain.startswith("$") or re.match(r"^\(?[A-Z][a-z]?\d*(?:\([^)]+\))?\s*=",plain):continue
@@ -204,7 +205,19 @@ def main():
     parser.add_argument("--full-article", action="store_true",
                         help="Apply full-article section and enumeration requirements")
     parser.add_argument("--continuity", action="store_true", help="Print adjacent Results paragraph boundaries")
+    parser.add_argument("--si", type=Path, help="Check both saved Word files against their own masters")
+    parser.add_argument("--proofs", action="store_true", help="Check the saved contents against the rendered SI PDF")
     args = parser.parse_args()
+    if args.proofs and not args.si:
+        parser.error("--proofs requires --si")
+    if args.si:
+        from word_pair_check import check_pair
+        issues = check_pair(args.manuscript, args.si, args.proofs)
+        for issue in issues:
+            print(issue)
+        if issues:
+            raise SystemExit(1)
+        print("Article/SI Word pair checks passed.")
     findings = inspect(args.manuscript)
     sections = article_sections(args.manuscript)
     if args.full_article:

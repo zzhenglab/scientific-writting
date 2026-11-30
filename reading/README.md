@@ -1,5 +1,7 @@
 # Published writing examples
 
+The [41-paper reading set](chemical-arguments.md) pairs an opening choice with a closing inference for each paper and identifies the PI’s coauthored work. Its DOI records share the Zotero library with this collection.
+
 These 35 publications span reticular design, molecular transformations, adsorption, field devices and scientific AI. Use these linked passages to find an experimental comparison, a paragraph transition or a conclusion. Page numbers count from the start of the linked PDF. Each entry pairs a conventional draft with an original revision and connects an opening premise to a later interpretation. The example wording belongs to this guide. The [first-page excerpts](exercises.md) are optional. Import the [bibliography](published-papers.ris) into Zotero or consult the [group publication index](https://yaghi.berkeley.edu/publications.html).
 
 ## Foundations and synthesis

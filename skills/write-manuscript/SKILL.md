@@ -5,6 +5,8 @@ description: Develop a chemistry manuscript from an evidence chain, draft the tw
 
 # From chemical question to manuscript
 
+Before drafting, follow the [chemical judgment examples](../../writing-examples/chemical-judgment.md) and select the opening suited to the investigation. For a preprint or editable article/SI, initialize both files through the [Word workflow](../../templates/supporting-information.md). Place the artwork in those files before judging legibility or completing the captions.
+
 For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](../../figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
 
 Start by writing the observation, its closest alternative explanation and the measurement that separates them. Keep these three entries beside the draft. A general reader should be able to name the material, perturbation and observable after the first Results paragraph.

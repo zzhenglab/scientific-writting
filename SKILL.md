@@ -5,6 +5,8 @@ description: Draft a chemistry paper from research records, revise an author-edi
 
 # Scientific writing and visualization
 
+For a preprint, manuscript revision or Word delivery, follow the [paired Word workflow](templates/supporting-information.md) from the first draft. A new article starts from the committed main and SI masters. A revision starts from the latest author-edited file for each role. Define the chemical question, discriminating observation, strongest evidence and inference boundary privately before drafting. Apply the [chemical writing examples](writing-examples/chemical-judgment.md) to the evidence in hand.
+
 For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
 
 Start by identifying the requested deliverable, the strongest supported chemical finding and the evidence behind it. Preserve the latest author-approved wording, template and citation fields. Use the routes below independently or together.

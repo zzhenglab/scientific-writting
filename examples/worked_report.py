@@ -5,7 +5,9 @@ from pathlib import Path
 import numpy as np
 import matplotlib.pyplot as plt
 from docx import Document
-from docx.shared import Inches, Pt
+from docx.shared import Inches
+from word_templates import clear_scaffold, master
+from docx.enum.text import WD_ALIGN_PARAGRAPH
 from check_artwork import inspect
 from document_proof import compile_pdf
 from plot import render as render_paired
@@ -39,25 +41,17 @@ def build(pdf=False):
     axes[1].set(xlabel="Threshold (mmol/g)",ylabel="Fraction favoring CO",ylim=(-.02,1))
     save(fig,HERE/"effect-thresholds",pdf=False)
 
-    doc=Document()
-    section=doc.sections[0]
-    section.page_width=Inches(8.5);section.page_height=Inches(11)
-    section.left_margin=section.right_margin=Inches(1)
-    section.top_margin=section.bottom_margin=Inches(.8)
-    for st in ["Normal","Title","Heading 1","Caption"]:
-        doc.styles[st].font.name="Arial"
-    doc.styles["Normal"].font.size=Pt(10)
-    doc.styles["Normal"].paragraph_format.space_after=Pt(5)
-    doc.styles["Normal"].paragraph_format.line_spacing=1.10
-    doc.styles["Title"].font.size=Pt(19)
-    doc.styles["Heading 1"].font.size=Pt(13)
+    doc=Document(master("main"))
+    clear_scaffold(doc)
     md=TEMPLATES.joinpath("worked-report.md").read_text(encoding="utf8").split("## Document and data")[0]
     for block in md.strip().split("\n\n"):
-        if block.startswith("# "):doc.add_heading(block[2:],0)
-        elif block.startswith("## "):doc.add_heading(block[3:],1)
+        if block.startswith("# "):
+            title=doc.add_paragraph(block[2:],"BA_Title")
+            title.alignment=WD_ALIGN_PARAGRAPH.LEFT
+        elif block.startswith("## "):doc.add_paragraph(block[3:],"BD_Abstract")
         else:
             body=re.sub(r"\[([^\]]+)\]\([^)]+\)",r"\1",block)
-            paragraph=doc.add_paragraph(body)
+            paragraph=doc.add_paragraph(body,"TA_Main_Text")
             if "released data" in body:paragraph.add_run("1").font.superscript=True
     doc.add_page_break()
     def figure(name,title,description,ident):
@@ -66,9 +60,9 @@ def build(pdf=False):
             raise ValueError(f"Figure {ident}: " + ", ".join(issues))
         p=doc.add_paragraph();p.add_run().add_picture(str(HERE/name),width=Inches(6.5))
         p.paragraph_format.keep_with_next=True
-        cap=doc.add_paragraph()
+        cap=doc.add_paragraph(style=next(st for st in doc.styles if st.style_id=="VAFigureCaption0"))
         cap.add_run("Figure "+str(ident)+". ").bold=True
-        cap.add_run(title+" "+description)
+        cap.add_run(title+" "+description).bold=False
     figure("paired-loadings.png","Paired inventories at 298 K and 0.30 bar.",
            "(a) Calculated NO and CO loadings for each preparation. (b) Distribution of CO minus NO loading.",1)
     figure("effect-thresholds.png","Magnitude and direction of the loading contrast.",

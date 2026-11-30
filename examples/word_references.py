@@ -14,9 +14,9 @@ ITEM = r"S?\d+(?:[a-z](?![a-z]))?"
 RANGE = rf"{ITEM}(?:\s*[-–−]\s*(?:{ITEM}|[a-z]\b))?"
 CALLOUT = re.compile(
     rf"\(Supporting Information,\s+Section S\d+(?:\.\d+)*\)"
-    rf"|\b(?:Figures?|Figs?\.|Tables?)\s+{RANGE}(?:\s*(?:,\s*(?:and\s+)?|\s+and\s+|&\s*){RANGE})*"
+    rf"|\b(?:Figures?|Figs?\.|Tables?|Schemes?)\s+{RANGE}(?:\s*(?:,\s*(?:and\s+)?|\s+and\s+|&\s*){RANGE})*"
     r"|\bSection S\d+(?:\.\d+)*", re.IGNORECASE)
-IDENTIFIER = re.compile(r"^\s*(?:Figure|Fig\.|Table)\s+S?\d+[a-z]?\s*\.", re.I)
+IDENTIFIER = re.compile(r"^\s*(?:Figure|Fig\.|Table|Scheme)\s+S?\d+[a-z]?\s*\.", re.I)
 
 
 def paint(run, color):

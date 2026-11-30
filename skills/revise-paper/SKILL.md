@@ -5,6 +5,8 @@ description: Polish a chemistry manuscript or redesign its scientific graphics f
 
 # Revise the paper and its figures
 
+For Word revisions, copy the author's most recent article and SI with the [paired Word workflow](../../templates/supporting-information.md). Edit the affected runs, artwork and native fields in those copies. A later request to polish preserves approved sentences, molecular views, color assignments and the original section geometry. Keep tracked changes when requested.
+
 For any manuscript figure, including a short preprint or redesign request, apply the [figure composition, revision and placed-page procedure](../../figure-examples/manuscript-figures.md) before choosing the layout and after assembly.
 
 Start with the author's latest saved edition. Locate the actual figure embedded in each document and compare it with the source export. An older Markdown draft may contain passages the author has already removed. For a graphics-only request, edit the specified artwork and update its caption when the figure changes the meaning of a panel.

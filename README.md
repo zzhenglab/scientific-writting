@@ -92,4 +92,6 @@ python examples/resource_catalog.py "reactivity" --kind design --json
 python examples/check_manuscript.py templates/worked-report.md --full-article
 ```
 
-For a complete practice run, use `python examples/worked_report.py --pdf` to rebuild both plots, Word article and PDF from the [worked report](templates/worked-report.md) and its [paired adsorption data](examples/paired-loadings.csv). The [credits](assets/CREDITS.md) give reuse terms for the artwork.
+For editable Word delivery, start with the [main article master](templates/acs-manuscript.docx) and [SI master](templates/supporting-information.docx). Run the [paired Word workflow](templates/supporting-information.md) and inspect the [completed main article](examples/word/Main_Text.docx) and [completed SI](examples/word/Supporting_Information.docx). Use the [41-paper annotated collection](reading/chemical-arguments.md) to choose a comparison and the [original writing examples](writing-examples/chemical-judgment.md) to develop it.
+
+For the earlier single-article example, use `python examples/worked_report.py --pdf` to rebuild both plots, Word article and PDF from the [worked report](templates/worked-report.md) and its [paired adsorption data](examples/paired-loadings.csv). The [credits](assets/CREDITS.md) give reuse terms for the artwork.

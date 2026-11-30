@@ -1,0 +1,16 @@
+{
+  "main": {
+    "file": "acs-manuscript.docx",
+    "source": "261004_Predictive Synthesis_MS.docx",
+    "source_sha256": "e32928d6087d58b9a649bd72a8cbbe178ab48bbf94b3b178efad62abe2d47995",
+    "sha256": "56ab7c0ee7feba11361400974b2ca0219892527d9b655b42662590040eb837cb",
+    "role": "Lab ACS-style main article"
+  },
+  "si": {
+    "file": "supporting-information.docx",
+    "source": "261101_MOFinder_SI.docx",
+    "source_sha256": "a151ca01b15dec1c7aed615a4533a799fce514fffcc168ba627d7f6a3772cbc4",
+    "sha256": "0dd6b1b598e55044b6504f93044fb37653d722a7263ce42805f3fe42bb4bb734",
+    "role": "Lab MOFinder-style Supporting Information"
+  }
+}
